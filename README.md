@@ -7,11 +7,16 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0001-two-sum/) | Easy |
+| [1233-remove-sub-folders-from-the-filesystem](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1233-remove-sub-folders-from-the-filesystem/) | Medium |
 | [2163-minimum-difference-in-sums-after-removal-of-elements](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2163-minimum-difference-in-sums-after-removal-of-elements/) | Hard |
 | [2402-meeting-rooms-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2402-meeting-rooms-iii/) | Hard |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2410-maximum-matching-of-players-with-trainers/) | Medium |
 | [3201-find-the-maximum-length-of-valid-subsequence-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3201-find-the-maximum-length-of-valid-subsequence-i/) | Medium |
 | [3202-find-the-maximum-length-of-valid-subsequence-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3202-find-the-maximum-length-of-valid-subsequence-ii/) | Medium |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1233-remove-sub-folders-from-the-filesystem](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1233-remove-sub-folders-from-the-filesystem/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -57,8 +62,13 @@ My LeetCode solutions in C++
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1233-remove-sub-folders-from-the-filesystem](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1233-remove-sub-folders-from-the-filesystem/) | Medium |
 | [3136-valid-word](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3136-valid-word/) | Easy |
 | [3330-find-the-original-typed-string-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3330-find-the-original-typed-string-i/) | Easy |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1233-remove-sub-folders-from-the-filesystem](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1233-remove-sub-folders-from-the-filesystem/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
