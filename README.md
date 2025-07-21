@@ -72,6 +72,7 @@ My LeetCode solutions in C++
 | ------- | ------- |
 | [1233-remove-sub-folders-from-the-filesystem](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1233-remove-sub-folders-from-the-filesystem/) | Medium |
 | [1948-delete-duplicate-folders-in-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1948-delete-duplicate-folders-in-system/) | Hard |
+| [1957-delete-characters-to-make-fancy-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1957-delete-characters-to-make-fancy-string/) | Easy |
 | [3136-valid-word](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3136-valid-word/) | Easy |
 | [3330-find-the-original-typed-string-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3330-find-the-original-typed-string-i/) | Easy |
 ## Trie
