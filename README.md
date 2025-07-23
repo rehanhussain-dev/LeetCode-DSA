@@ -30,6 +30,7 @@ My LeetCode solutions in C++
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1717-maximum-score-from-removing-substrings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1717-maximum-score-from-removing-substrings/) | Medium |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2410-maximum-matching-of-players-with-trainers/) | Medium |
 ## Hash Function
 | Problem Name | Difficulty |
@@ -73,10 +74,15 @@ My LeetCode solutions in C++
 | [1948-delete-duplicate-folders-in-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1948-delete-duplicate-folders-in-system/) | Hard |
 | [2402-meeting-rooms-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2402-meeting-rooms-iii/) | Hard |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2410-maximum-matching-of-players-with-trainers/) | Medium |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1717-maximum-score-from-removing-substrings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1717-maximum-score-from-removing-substrings/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1233-remove-sub-folders-from-the-filesystem](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1233-remove-sub-folders-from-the-filesystem/) | Medium |
+| [1717-maximum-score-from-removing-substrings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1717-maximum-score-from-removing-substrings/) | Medium |
 | [1948-delete-duplicate-folders-in-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1948-delete-duplicate-folders-in-system/) | Hard |
 | [1957-delete-characters-to-make-fancy-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1957-delete-characters-to-make-fancy-string/) | Easy |
 | [3136-valid-word](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3136-valid-word/) | Easy |
