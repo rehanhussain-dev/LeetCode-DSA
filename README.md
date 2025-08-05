@@ -25,6 +25,7 @@ My LeetCode solutions in C++
 | [2561-rearranging-fruits](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2561-rearranging-fruits/) | Hard |
 | [3201-find-the-maximum-length-of-valid-subsequence-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3201-find-the-maximum-length-of-valid-subsequence-i/) | Medium |
 | [3202-find-the-maximum-length-of-valid-subsequence-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3202-find-the-maximum-length-of-valid-subsequence-ii/) | Medium |
+| [3477-fruits-into-baskets-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 | [3480-maximize-subarrays-after-removing-one-conflicting-pair](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3480-maximize-subarrays-after-removing-one-conflicting-pair/) | Hard |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3487-maximum-unique-subarray-sum-after-deletion/) | Easy |
 ## Backtracking
@@ -36,6 +37,7 @@ My LeetCode solutions in C++
 | ------- | ------- |
 | [2106-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2106-maximum-fruits-harvested-after-at-most-k-steps/) | Hard |
 | [2411-smallest-subarrays-with-maximum-bitwise-or](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2411-smallest-subarrays-with-maximum-bitwise-or/) | Medium |
+| [3477-fruits-into-baskets-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -106,6 +108,10 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1900-the-earliest-and-latest-rounds-where-players-compete](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1900-the-earliest-and-latest-rounds-where-players-compete/) | Hard |
+## Ordered Set
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3477-fruits-into-baskets-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -114,11 +120,13 @@ My LeetCode solutions in C++
 ## Segment Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [3477-fruits-into-baskets-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 | [3480-maximize-subarrays-after-removing-one-conflicting-pair](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3480-maximize-subarrays-after-removing-one-conflicting-pair/) | Hard |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2402-meeting-rooms-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2402-meeting-rooms-iii/) | Hard |
+| [3477-fruits-into-baskets-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
