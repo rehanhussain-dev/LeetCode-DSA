@@ -63,6 +63,7 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0118-pascals-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0118-pascals-triangle/) | Easy |
+| [0808-soup-servings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0808-soup-servings/) | Medium |
 | [0898-bitwise-ors-of-subarrays](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0898-bitwise-ors-of-subarrays/) | Medium |
 | [1900-the-earliest-and-latest-rounds-where-players-compete](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1900-the-earliest-and-latest-rounds-where-players-compete/) | Hard |
 | [2163-minimum-difference-in-sums-after-removal-of-elements](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2163-minimum-difference-in-sums-after-removal-of-elements/) | Hard |
@@ -107,6 +108,7 @@ My LeetCode solutions in C++
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0808-soup-servings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0808-soup-servings/) | Medium |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
@@ -126,6 +128,10 @@ My LeetCode solutions in C++
 | ------- | ------- |
 | [2106-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2106-maximum-fruits-harvested-after-at-most-k-steps/) | Hard |
 | [3480-maximize-subarrays-after-removing-one-conflicting-pair](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3480-maximize-subarrays-after-removing-one-conflicting-pair/) | Hard |
+## Probability and Statistics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0808-soup-servings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0808-soup-servings/) | Medium |
 ## Segment Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
