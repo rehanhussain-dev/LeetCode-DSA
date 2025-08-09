@@ -44,6 +44,7 @@ My LeetCode solutions in C++
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0231-power-of-two](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0231-power-of-two/) | Easy |
 | [0898-bitwise-ors-of-subarrays](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0898-bitwise-ors-of-subarrays/) | Medium |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2044-count-number-of-maximum-bitwise-or-subsets/) | Medium |
 | [2322-minimum-score-after-removals-on-a-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2322-minimum-score-after-removals-on-a-tree/) | Hard |
@@ -108,6 +109,7 @@ My LeetCode solutions in C++
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0231-power-of-two](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0231-power-of-two/) | Easy |
 | [0808-soup-servings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0808-soup-servings/) | Medium |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 ## Matrix
@@ -132,6 +134,10 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0808-soup-servings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0808-soup-servings/) | Medium |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0231-power-of-two](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0231-power-of-two/) | Easy |
 ## Segment Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
