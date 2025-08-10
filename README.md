@@ -54,6 +54,10 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2419-longest-subarray-with-maximum-bitwise-and/) | Medium |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0869-reordered-power-of-2](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0869-reordered-power-of-2/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -74,6 +78,7 @@ My LeetCode solutions in C++
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0869-reordered-power-of-2](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0869-reordered-power-of-2/) | Medium |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2044-count-number-of-maximum-bitwise-or-subsets/) | Medium |
 | [3480-maximize-subarrays-after-removing-one-conflicting-pair](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3480-maximize-subarrays-after-removing-one-conflicting-pair/) | Hard |
 ## Greedy
@@ -91,6 +96,7 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0001-two-sum/) | Easy |
+| [0869-reordered-power-of-2](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0869-reordered-power-of-2/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0904-fruit-into-baskets/) | Medium |
 | [1695-maximum-erasure-value](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1695-maximum-erasure-value/) | Medium |
 | [1948-delete-duplicate-folders-in-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1948-delete-duplicate-folders-in-system/) | Hard |
@@ -111,6 +117,7 @@ My LeetCode solutions in C++
 | ------- | ------- |
 | [0231-power-of-two](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0231-power-of-two/) | Easy |
 | [0808-soup-servings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0808-soup-servings/) | Medium |
+| [0869-reordered-power-of-2](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0869-reordered-power-of-2/) | Medium |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
@@ -163,6 +170,7 @@ My LeetCode solutions in C++
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0869-reordered-power-of-2](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0869-reordered-power-of-2/) | Medium |
 | [1948-delete-duplicate-folders-in-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1948-delete-duplicate-folders-in-system/) | Hard |
 | [2402-meeting-rooms-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2402-meeting-rooms-iii/) | Hard |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2410-maximum-matching-of-players-with-trainers/) | Medium |
