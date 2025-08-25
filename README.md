@@ -9,6 +9,7 @@ My LeetCode solutions in C++
 | [0001-two-sum](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0001-two-sum/) | Easy |
 | [0014-longest-common-prefix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0014-longest-common-prefix/) | Easy |
 | [0118-pascals-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0118-pascals-triangle/) | Easy |
+| [0498-diagonal-traverse](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0498-diagonal-traverse/) | Medium |
 | [0679-24-game](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0679-24-game/) | Hard |
 | [0875-koko-eating-bananas](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0898-bitwise-ors-of-subarrays](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0898-bitwise-ors-of-subarrays/) | Medium |
@@ -150,6 +151,7 @@ My LeetCode solutions in C++
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0498-diagonal-traverse](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0498-diagonal-traverse/) | Medium |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
 | [1504-count-submatrices-with-all-ones](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1504-count-submatrices-with-all-ones/) | Medium |
 | [3195-find-the-minimum-area-to-cover-all-ones-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3195-find-the-minimum-area-to-cover-all-ones-i/) | Medium |
@@ -194,6 +196,7 @@ My LeetCode solutions in C++
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0498-diagonal-traverse](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0498-diagonal-traverse/) | Medium |
 | [2402-meeting-rooms-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2402-meeting-rooms-iii/) | Hard |
 | [3477-fruits-into-baskets-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 ## Sliding Window
