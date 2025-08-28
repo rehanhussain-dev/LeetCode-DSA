@@ -150,6 +150,7 @@ My LeetCode solutions in C++
 | [0869-reordered-power-of-2](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0869-reordered-power-of-2/) | Medium |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 | [1323-maximum-69-number](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1323-maximum-69-number/) | Easy |
+| [1922-count-good-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1922-count-good-numbers/) | Medium |
 | [2348-number-of-zero-filled-subarrays](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2348-number-of-zero-filled-subarrays/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
@@ -192,6 +193,7 @@ My LeetCode solutions in C++
 | [0231-power-of-two](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0231-power-of-two/) | Easy |
 | [0326-power-of-three](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0326-power-of-three/) | Easy |
 | [0342-power-of-four](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0342-power-of-four/) | Easy |
+| [1922-count-good-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1922-count-good-numbers/) | Medium |
 ## Segment Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
