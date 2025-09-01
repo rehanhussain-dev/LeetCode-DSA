@@ -55,6 +55,7 @@ My LeetCode solutions in C++
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0022-generate-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0022-generate-parentheses/) | Medium |
 | [0037-sudoku-solver](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0037-sudoku-solver/) | Hard |
 | [0078-subsets](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0078-subsets/) | Medium |
 | [0679-24-game](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0679-24-game/) | Hard |
@@ -79,6 +80,10 @@ My LeetCode solutions in C++
 | [2411-smallest-subarrays-with-maximum-bitwise-or](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2411-smallest-subarrays-with-maximum-bitwise-or/) | Medium |
 | [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2419-longest-subarray-with-maximum-bitwise-and/) | Medium |
 | [2438-range-product-queries-of-powers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2438-range-product-queries-of-powers/) | Medium |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0022-generate-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0022-generate-parentheses/) | Medium |
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -100,6 +105,7 @@ My LeetCode solutions in C++
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0022-generate-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0022-generate-parentheses/) | Medium |
 | [0118-pascals-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0118-pascals-triangle/) | Easy |
 | [0808-soup-servings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0808-soup-servings/) | Medium |
 | [0837-new-21-game](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0837-new-21-game/) | Medium |
@@ -262,6 +268,7 @@ My LeetCode solutions in C++
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0014-longest-common-prefix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0014-longest-common-prefix/) | Easy |
+| [0022-generate-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0022-generate-parentheses/) | Medium |
 | [1233-remove-sub-folders-from-the-filesystem](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1233-remove-sub-folders-from-the-filesystem/) | Medium |
 | [1717-maximum-score-from-removing-substrings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1717-maximum-score-from-removing-substrings/) | Medium |
 | [1948-delete-duplicate-folders-in-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1948-delete-duplicate-folders-in-system/) | Hard |
