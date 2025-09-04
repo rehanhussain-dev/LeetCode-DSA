@@ -192,6 +192,7 @@ My LeetCode solutions in C++
 | [3021-alice-and-bob-playing-flower-game](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3021-alice-and-bob-playing-flower-game/) | Medium |
 | [3025-find-the-number-of-ways-to-place-people-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3025-find-the-number-of-ways-to-place-people-i/) | Medium |
 | [3027-find-the-number-of-ways-to-place-people-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3027-find-the-number-of-ways-to-place-people-ii/) | Hard |
+| [3516-find-closest-person](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3516-find-closest-person/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
