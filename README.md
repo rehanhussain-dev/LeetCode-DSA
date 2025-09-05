@@ -14,6 +14,7 @@ My LeetCode solutions in C++
 | [0014-longest-common-prefix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0014-longest-common-prefix/) | Easy |
 | [0036-valid-sudoku](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0036-valid-sudoku/) | Medium |
 | [0037-sudoku-solver](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0037-sudoku-solver/) | Hard |
+| [0039-combination-sum](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0040-combination-sum-ii/) | Medium |
 | [0078-subsets](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0078-subsets/) | Medium |
 | [0118-pascals-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0118-pascals-triangle/) | Easy |
@@ -60,6 +61,7 @@ My LeetCode solutions in C++
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0022-generate-parentheses/) | Medium |
 | [0037-sudoku-solver](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0037-sudoku-solver/) | Hard |
+| [0039-combination-sum](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0040-combination-sum-ii/) | Medium |
 | [0078-subsets](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0078-subsets/) | Medium |
 | [0679-24-game](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0679-24-game/) | Hard |
