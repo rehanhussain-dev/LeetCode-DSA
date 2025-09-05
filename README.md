@@ -84,6 +84,7 @@ My LeetCode solutions in C++
 | [2411-smallest-subarrays-with-maximum-bitwise-or](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2411-smallest-subarrays-with-maximum-bitwise-or/) | Medium |
 | [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2419-longest-subarray-with-maximum-bitwise-and/) | Medium |
 | [2438-range-product-queries-of-powers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2438-range-product-queries-of-powers/) | Medium |
+| [2749-minimum-operations-to-make-the-integer-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2749-minimum-operations-to-make-the-integer-zero/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -92,6 +93,7 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2419-longest-subarray-with-maximum-bitwise-and/) | Medium |
+| [2749-minimum-operations-to-make-the-integer-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2749-minimum-operations-to-make-the-integer-zero/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -129,6 +131,7 @@ My LeetCode solutions in C++
 | ------- | ------- |
 | [0869-reordered-power-of-2](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0869-reordered-power-of-2/) | Medium |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2044-count-number-of-maximum-bitwise-or-subsets/) | Medium |
+| [2749-minimum-operations-to-make-the-integer-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2749-minimum-operations-to-make-the-integer-zero/) | Medium |
 | [3025-find-the-number-of-ways-to-place-people-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3025-find-the-number-of-ways-to-place-people-i/) | Medium |
 | [3027-find-the-number-of-ways-to-place-people-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3027-find-the-number-of-ways-to-place-people-ii/) | Hard |
 | [3197-find-the-minimum-area-to-cover-all-ones-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3197-find-the-minimum-area-to-cover-all-ones-ii/) | Hard |
