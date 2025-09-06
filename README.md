@@ -7,6 +7,7 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0037-sudoku-solver](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0037-sudoku-solver/) | Hard |
+| [0051-n-queens](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0051-n-queens/) | Hard |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -16,6 +17,7 @@ My LeetCode solutions in C++
 | [0037-sudoku-solver](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0037-sudoku-solver/) | Hard |
 | [0039-combination-sum](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0040-combination-sum-ii/) | Medium |
+| [0051-n-queens](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0051-n-queens/) | Hard |
 | [0078-subsets](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0078-subsets/) | Medium |
 | [0118-pascals-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0118-pascals-triangle/) | Easy |
 | [0498-diagonal-traverse](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0498-diagonal-traverse/) | Medium |
@@ -63,6 +65,7 @@ My LeetCode solutions in C++
 | [0037-sudoku-solver](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0037-sudoku-solver/) | Hard |
 | [0039-combination-sum](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0040-combination-sum-ii/) | Medium |
+| [0051-n-queens](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0051-n-queens/) | Hard |
 | [0078-subsets](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0078-subsets/) | Medium |
 | [0679-24-game](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0679-24-game/) | Hard |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2044-count-number-of-maximum-bitwise-or-subsets/) | Medium |
