@@ -27,6 +27,7 @@ My LeetCode solutions in C++
 | [0904-fruit-into-baskets](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0904-fruit-into-baskets/) | Medium |
 | [1233-remove-sub-folders-from-the-filesystem](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1233-remove-sub-folders-from-the-filesystem/) | Medium |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
+| [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1304-find-n-unique-integers-sum-up-to-zero/) | Easy |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium |
 | [1504-count-submatrices-with-all-ones](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1504-count-submatrices-with-all-ones/) | Medium |
 | [1695-maximum-erasure-value](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1695-maximum-erasure-value/) | Medium |
@@ -196,6 +197,7 @@ My LeetCode solutions in C++
 | [0837-new-21-game](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0837-new-21-game/) | Medium |
 | [0869-reordered-power-of-2](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0869-reordered-power-of-2/) | Medium |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
+| [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1304-find-n-unique-integers-sum-up-to-zero/) | Easy |
 | [1323-maximum-69-number](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1323-maximum-69-number/) | Easy |
 | [1922-count-good-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1922-count-good-numbers/) | Medium |
 | [2348-number-of-zero-filled-subarrays](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2348-number-of-zero-filled-subarrays/) | Medium |
