@@ -198,6 +198,7 @@ My LeetCode solutions in C++
 | [0869-reordered-power-of-2](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0869-reordered-power-of-2/) | Medium |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1304-find-n-unique-integers-sum-up-to-zero/) | Easy |
+| [1317-convert-integer-to-the-sum-of-two-no-zero-integers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1317-convert-integer-to-the-sum-of-two-no-zero-integers/) | Easy |
 | [1323-maximum-69-number](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1323-maximum-69-number/) | Easy |
 | [1922-count-good-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1922-count-good-numbers/) | Medium |
 | [2348-number-of-zero-filled-subarrays](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2348-number-of-zero-filled-subarrays/) | Medium |
