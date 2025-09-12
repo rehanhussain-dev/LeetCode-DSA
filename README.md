@@ -104,6 +104,7 @@ My LeetCode solutions in C++
 | ------- | ------- |
 | [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2419-longest-subarray-with-maximum-bitwise-and/) | Medium |
 | [2749-minimum-operations-to-make-the-integer-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2749-minimum-operations-to-make-the-integer-zero/) | Medium |
+| [3227-vowels-game-in-a-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3227-vowels-game-in-a-string/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -147,6 +148,10 @@ My LeetCode solutions in C++
 | [3027-find-the-number-of-ways-to-place-people-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3027-find-the-number-of-ways-to-place-people-ii/) | Hard |
 | [3197-find-the-minimum-area-to-cover-all-ones-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3197-find-the-minimum-area-to-cover-all-ones-ii/) | Hard |
 | [3480-maximize-subarrays-after-removing-one-conflicting-pair](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3480-maximize-subarrays-after-removing-one-conflicting-pair/) | Hard |
+## Game Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3227-vowels-game-in-a-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3227-vowels-game-in-a-string/) | Medium |
 ## Geometry
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -210,6 +215,7 @@ My LeetCode solutions in C++
 | [3021-alice-and-bob-playing-flower-game](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3021-alice-and-bob-playing-flower-game/) | Medium |
 | [3025-find-the-number-of-ways-to-place-people-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3025-find-the-number-of-ways-to-place-people-i/) | Medium |
 | [3027-find-the-number-of-ways-to-place-people-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3027-find-the-number-of-ways-to-place-people-ii/) | Hard |
+| [3227-vowels-game-in-a-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3227-vowels-game-in-a-string/) | Medium |
 | [3495-minimum-operations-to-make-array-elements-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3495-minimum-operations-to-make-array-elements-zero/) | Hard |
 | [3516-find-closest-person](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3516-find-closest-person/) | Easy |
 ## Matrix
@@ -319,6 +325,7 @@ My LeetCode solutions in C++
 | [2264-largest-3-same-digit-number-in-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2264-largest-3-same-digit-number-in-string/) | Easy |
 | [2785-sort-vowels-in-a-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2785-sort-vowels-in-a-string/) | Medium |
 | [3136-valid-word](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3136-valid-word/) | Easy |
+| [3227-vowels-game-in-a-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3227-vowels-game-in-a-string/) | Medium |
 | [3330-find-the-original-typed-string-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3330-find-the-original-typed-string-i/) | Easy |
 ## Tree
 | Problem Name | Difficulty |
