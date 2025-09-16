@@ -40,6 +40,7 @@ My LeetCode solutions in C++
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2044-count-number-of-maximum-bitwise-or-subsets/) | Medium |
 | [2106-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2106-maximum-fruits-harvested-after-at-most-k-steps/) | Hard |
 | [2163-minimum-difference-in-sums-after-removal-of-elements](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2163-minimum-difference-in-sums-after-removal-of-elements/) | Hard |
+| [2197-replace-non-coprime-numbers-in-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2197-replace-non-coprime-numbers-in-array/) | Hard |
 | [2210-count-hills-and-valleys-in-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2210-count-hills-and-valleys-in-an-array/) | Easy |
 | [2322-minimum-score-after-removals-on-a-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2322-minimum-score-after-removals-on-a-tree/) | Hard |
 | [2348-number-of-zero-filled-subarrays](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2348-number-of-zero-filled-subarrays/) | Medium |
@@ -161,6 +162,10 @@ My LeetCode solutions in C++
 | ------- | ------- |
 | [3025-find-the-number-of-ways-to-place-people-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3025-find-the-number-of-ways-to-place-people-i/) | Medium |
 | [3027-find-the-number-of-ways-to-place-people-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3027-find-the-number-of-ways-to-place-people-ii/) | Hard |
+## Greatest Common Divisor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2197-replace-non-coprime-numbers-in-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2197-replace-non-coprime-numbers-in-array/) | Hard |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -199,6 +204,10 @@ My LeetCode solutions in C++
 | [1792-maximum-average-pass-ratio](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1792-maximum-average-pass-ratio/) | Medium |
 | [2163-minimum-difference-in-sums-after-removal-of-elements](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2163-minimum-difference-in-sums-after-removal-of-elements/) | Hard |
 | [2402-meeting-rooms-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2402-meeting-rooms-iii/) | Hard |
+## Least Common Multiple
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2197-replace-non-coprime-numbers-in-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2197-replace-non-coprime-numbers-in-array/) | Hard |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -218,6 +227,7 @@ My LeetCode solutions in C++
 | [1317-convert-integer-to-the-sum-of-two-no-zero-integers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1317-convert-integer-to-the-sum-of-two-no-zero-integers/) | Easy |
 | [1323-maximum-69-number](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1323-maximum-69-number/) | Easy |
 | [1922-count-good-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1922-count-good-numbers/) | Medium |
+| [2197-replace-non-coprime-numbers-in-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2197-replace-non-coprime-numbers-in-array/) | Hard |
 | [2348-number-of-zero-filled-subarrays](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2348-number-of-zero-filled-subarrays/) | Medium |
 | [3021-alice-and-bob-playing-flower-game](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3021-alice-and-bob-playing-flower-game/) | Medium |
 | [3025-find-the-number-of-ways-to-place-people-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3025-find-the-number-of-ways-to-place-people-i/) | Medium |
@@ -247,6 +257,10 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1504-count-submatrices-with-all-ones](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1504-count-submatrices-with-all-ones/) | Medium |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2197-replace-non-coprime-numbers-in-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2197-replace-non-coprime-numbers-in-array/) | Hard |
 ## Ordered Set
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -321,6 +335,7 @@ My LeetCode solutions in C++
 | ------- | ------- |
 | [1504-count-submatrices-with-all-ones](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1504-count-submatrices-with-all-ones/) | Medium |
 | [1717-maximum-score-from-removing-substrings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1717-maximum-score-from-removing-substrings/) | Medium |
+| [2197-replace-non-coprime-numbers-in-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2197-replace-non-coprime-numbers-in-array/) | Hard |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
