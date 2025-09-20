@@ -67,6 +67,7 @@ My LeetCode solutions in C++
 | [3484-design-spreadsheet](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3484-design-spreadsheet/) | Medium |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3487-maximum-unique-subarray-sum-after-deletion/) | Easy |
 | [3495-minimum-operations-to-make-array-elements-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3495-minimum-operations-to-make-array-elements-zero/) | Hard |
+| [3508-implement-router](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3508-implement-router/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -87,6 +88,7 @@ My LeetCode solutions in C++
 | [2411-smallest-subarrays-with-maximum-bitwise-or](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2411-smallest-subarrays-with-maximum-bitwise-or/) | Medium |
 | [3477-fruits-into-baskets-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 | [3479-fruits-into-baskets-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3479-fruits-into-baskets-iii/) | Medium |
+| [3508-implement-router](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3508-implement-router/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -132,6 +134,7 @@ My LeetCode solutions in C++
 | [2353-design-a-food-rating-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2353-design-a-food-rating-system/) | Medium |
 | [3408-design-task-manager](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3408-design-task-manager/) | Medium |
 | [3484-design-spreadsheet](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3484-design-spreadsheet/) | Medium |
+| [3508-implement-router](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3508-implement-router/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -208,6 +211,7 @@ My LeetCode solutions in C++
 | [3408-design-task-manager](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3408-design-task-manager/) | Medium |
 | [3484-design-spreadsheet](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3484-design-spreadsheet/) | Medium |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3487-maximum-unique-subarray-sum-after-deletion/) | Easy |
+| [3508-implement-router](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3508-implement-router/) | Medium |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -282,6 +286,7 @@ My LeetCode solutions in C++
 | [3408-design-task-manager](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3408-design-task-manager/) | Medium |
 | [3477-fruits-into-baskets-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 | [3479-fruits-into-baskets-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3479-fruits-into-baskets-iii/) | Medium |
+| [3508-implement-router](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3508-implement-router/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -299,6 +304,7 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2327-number-of-people-aware-of-a-secret](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2327-number-of-people-aware-of-a-secret/) | Medium |
+| [3508-implement-router](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3508-implement-router/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
