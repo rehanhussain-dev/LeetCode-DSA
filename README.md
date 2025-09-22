@@ -53,6 +53,7 @@ My LeetCode solutions in C++
 | [2438-range-product-queries-of-powers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2438-range-product-queries-of-powers/) | Medium |
 | [2561-rearranging-fruits](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2561-rearranging-fruits/) | Hard |
 | [3000-maximum-area-of-longest-diagonal-rectangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3000-maximum-area-of-longest-diagonal-rectangle/) | Easy |
+| [3005-count-elements-with-maximum-frequency](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3025-find-the-number-of-ways-to-place-people-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3025-find-the-number-of-ways-to-place-people-i/) | Medium |
 | [3027-find-the-number-of-ways-to-place-people-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3027-find-the-number-of-ways-to-place-people-ii/) | Hard |
 | [3195-find-the-minimum-area-to-cover-all-ones-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3195-find-the-minimum-area-to-cover-all-ones-i/) | Medium |
@@ -118,6 +119,7 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0869-reordered-power-of-2](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0869-reordered-power-of-2/) | Medium |
+| [3005-count-elements-with-maximum-frequency](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 ## Dancing Links
 | Problem Name | Difficulty |
@@ -211,6 +213,7 @@ My LeetCode solutions in C++
 | [2353-design-a-food-rating-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2353-design-a-food-rating-system/) | Medium |
 | [2402-meeting-rooms-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2402-meeting-rooms-iii/) | Hard |
 | [2561-rearranging-fruits](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2561-rearranging-fruits/) | Hard |
+| [3005-count-elements-with-maximum-frequency](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3408-design-task-manager](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3408-design-task-manager/) | Medium |
 | [3484-design-spreadsheet](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3484-design-spreadsheet/) | Medium |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3487-maximum-unique-subarray-sum-after-deletion/) | Easy |
