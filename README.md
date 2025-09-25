@@ -21,6 +21,7 @@ My LeetCode solutions in C++
 | [0078-subsets](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0078-subsets/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0118-pascals-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0118-pascals-triangle/) | Easy |
+| [0120-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0120-triangle/) | Medium |
 | [0498-diagonal-traverse](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0498-diagonal-traverse/) | Medium |
 | [0679-24-game](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0679-24-game/) | Hard |
 | [0875-koko-eating-bananas](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0875-koko-eating-bananas/) | Medium |
@@ -145,6 +146,7 @@ My LeetCode solutions in C++
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0022-generate-parentheses/) | Medium |
 | [0118-pascals-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0118-pascals-triangle/) | Easy |
+| [0120-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0120-triangle/) | Medium |
 | [0808-soup-servings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0808-soup-servings/) | Medium |
 | [0837-new-21-game](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0837-new-21-game/) | Medium |
 | [0898-bitwise-ors-of-subarrays](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0898-bitwise-ors-of-subarrays/) | Medium |
