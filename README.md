@@ -23,6 +23,7 @@ My LeetCode solutions in C++
 | [0118-pascals-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0118-pascals-triangle/) | Easy |
 | [0120-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0120-triangle/) | Medium |
 | [0498-diagonal-traverse](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0498-diagonal-traverse/) | Medium |
+| [0611-valid-triangle-number](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0611-valid-triangle-number/) | Medium |
 | [0679-24-game](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0679-24-game/) | Hard |
 | [0875-koko-eating-bananas](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0898-bitwise-ors-of-subarrays](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0898-bitwise-ors-of-subarrays/) | Medium |
@@ -86,6 +87,7 @@ My LeetCode solutions in C++
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0611-valid-triangle-number](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0611-valid-triangle-number/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0875-koko-eating-bananas/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [2106-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2106-maximum-fruits-harvested-after-at-most-k-steps/) | Hard |
@@ -187,6 +189,7 @@ My LeetCode solutions in C++
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0611-valid-triangle-number](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0611-valid-triangle-number/) | Medium |
 | [1323-maximum-69-number](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1323-maximum-69-number/) | Easy |
 | [1717-maximum-score-from-removing-substrings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1717-maximum-score-from-removing-substrings/) | Medium |
 | [1733-minimum-number-of-people-to-teach](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1733-minimum-number-of-people-to-teach/) | Medium |
@@ -362,6 +365,7 @@ My LeetCode solutions in C++
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0611-valid-triangle-number](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0611-valid-triangle-number/) | Medium |
 | [0869-reordered-power-of-2](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0869-reordered-power-of-2/) | Medium |
 | [1948-delete-duplicate-folders-in-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1948-delete-duplicate-folders-in-system/) | Hard |
 | [2402-meeting-rooms-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2402-meeting-rooms-iii/) | Hard |
@@ -413,5 +417,6 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0165-compare-version-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0165-compare-version-numbers/) | Medium |
+| [0611-valid-triangle-number](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0611-valid-triangle-number/) | Medium |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2410-maximum-matching-of-players-with-trainers/) | Medium |
 <!---LeetCode Topics End-->
