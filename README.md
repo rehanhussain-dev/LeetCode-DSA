@@ -41,6 +41,7 @@ My LeetCode solutions in C++
 | [1277-count-square-submatrices-with-all-ones](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1304-find-n-unique-integers-sum-up-to-zero/) | Easy |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
+| [1488-avoid-flood-in-the-city](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1488-avoid-flood-in-the-city/) | Medium |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium |
 | [1504-count-submatrices-with-all-ones](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1504-count-submatrices-with-all-ones/) | Medium |
 | [1695-maximum-erasure-value](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1695-maximum-erasure-value/) | Medium |
@@ -99,6 +100,7 @@ My LeetCode solutions in C++
 | [0778-swim-in-rising-water](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0778-swim-in-rising-water/) | Hard |
 | [0875-koko-eating-bananas](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0875-koko-eating-bananas/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1488-avoid-flood-in-the-city](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1488-avoid-flood-in-the-city/) | Medium |
 | [2106-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2106-maximum-fruits-harvested-after-at-most-k-steps/) | Hard |
 | [2411-smallest-subarrays-with-maximum-bitwise-or](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2411-smallest-subarrays-with-maximum-bitwise-or/) | Medium |
 | [3477-fruits-into-baskets-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3477-fruits-into-baskets-ii/) | Easy |
@@ -220,6 +222,7 @@ My LeetCode solutions in C++
 | [0611-valid-triangle-number](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0611-valid-triangle-number/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1323-maximum-69-number](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1323-maximum-69-number/) | Easy |
+| [1488-avoid-flood-in-the-city](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1488-avoid-flood-in-the-city/) | Medium |
 | [1717-maximum-score-from-removing-substrings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1717-maximum-score-from-removing-substrings/) | Medium |
 | [1733-minimum-number-of-people-to-teach](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1733-minimum-number-of-people-to-teach/) | Medium |
 | [1792-maximum-average-pass-ratio](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1792-maximum-average-pass-ratio/) | Medium |
@@ -241,6 +244,7 @@ My LeetCode solutions in C++
 | [0869-reordered-power-of-2](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0869-reordered-power-of-2/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0966-vowel-spellchecker](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0966-vowel-spellchecker/) | Medium |
+| [1488-avoid-flood-in-the-city](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1488-avoid-flood-in-the-city/) | Medium |
 | [1695-maximum-erasure-value](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1695-maximum-erasure-value/) | Medium |
 | [1733-minimum-number-of-people-to-teach](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1733-minimum-number-of-people-to-teach/) | Medium |
 | [1912-design-movie-rental-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1912-design-movie-rental-system/) | Hard |
@@ -260,6 +264,7 @@ My LeetCode solutions in C++
 | ------- | ------- |
 | [0407-trapping-rain-water-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0407-trapping-rain-water-ii/) | Hard |
 | [0778-swim-in-rising-water](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0778-swim-in-rising-water/) | Hard |
+| [1488-avoid-flood-in-the-city](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1488-avoid-flood-in-the-city/) | Medium |
 | [1792-maximum-average-pass-ratio](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1792-maximum-average-pass-ratio/) | Medium |
 | [1912-design-movie-rental-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1912-design-movie-rental-system/) | Hard |
 | [2163-minimum-difference-in-sums-after-removal-of-elements](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2163-minimum-difference-in-sums-after-removal-of-elements/) | Hard |
