@@ -69,6 +69,7 @@ My LeetCode solutions in C++
 | [3005-count-elements-with-maximum-frequency](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3025-find-the-number-of-ways-to-place-people-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3025-find-the-number-of-ways-to-place-people-i/) | Medium |
 | [3027-find-the-number-of-ways-to-place-people-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3027-find-the-number-of-ways-to-place-people-ii/) | Hard |
+| [3147-taking-maximum-energy-from-the-mystic-dungeon](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3147-taking-maximum-energy-from-the-mystic-dungeon/) | Medium |
 | [3195-find-the-minimum-area-to-cover-all-ones-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3195-find-the-minimum-area-to-cover-all-ones-i/) | Medium |
 | [3197-find-the-minimum-area-to-cover-all-ones-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3197-find-the-minimum-area-to-cover-all-ones-ii/) | Hard |
 | [3201-find-the-maximum-length-of-valid-subsequence-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3201-find-the-maximum-length-of-valid-subsequence-i/) | Medium |
@@ -190,6 +191,7 @@ My LeetCode solutions in C++
 | [2163-minimum-difference-in-sums-after-removal-of-elements](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2163-minimum-difference-in-sums-after-removal-of-elements/) | Hard |
 | [2327-number-of-people-aware-of-a-secret](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2327-number-of-people-aware-of-a-secret/) | Medium |
 | [2787-ways-to-express-an-integer-as-sum-of-powers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2787-ways-to-express-an-integer-as-sum-of-powers/) | Medium |
+| [3147-taking-maximum-energy-from-the-mystic-dungeon](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3147-taking-maximum-energy-from-the-mystic-dungeon/) | Medium |
 | [3201-find-the-maximum-length-of-valid-subsequence-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3201-find-the-maximum-length-of-valid-subsequence-i/) | Medium |
 | [3202-find-the-maximum-length-of-valid-subsequence-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3202-find-the-maximum-length-of-valid-subsequence-ii/) | Medium |
 | [3363-find-the-maximum-number-of-fruits-collected](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3363-find-the-maximum-number-of-fruits-collected/) | Hard |
@@ -369,6 +371,7 @@ My LeetCode solutions in C++
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 | [2106-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2106-maximum-fruits-harvested-after-at-most-k-steps/) | Hard |
 | [2438-range-product-queries-of-powers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2438-range-product-queries-of-powers/) | Medium |
+| [3147-taking-maximum-energy-from-the-mystic-dungeon](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3147-taking-maximum-energy-from-the-mystic-dungeon/) | Medium |
 | [3480-maximize-subarrays-after-removing-one-conflicting-pair](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3480-maximize-subarrays-after-removing-one-conflicting-pair/) | Hard |
 | [3494-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3494-find-the-minimum-amount-of-time-to-brew-potions/) | Medium |
 ## Probability and Statistics
