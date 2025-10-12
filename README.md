@@ -86,6 +86,7 @@ My LeetCode solutions in C++
 | [3494-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3494-find-the-minimum-amount-of-time-to-brew-potions/) | Medium |
 | [3495-minimum-operations-to-make-array-elements-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3495-minimum-operations-to-make-array-elements-zero/) | Hard |
 | [3508-implement-router](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3508-implement-router/) | Medium |
+| [3539-find-sum-of-array-product-of-magical-sequences](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3539-find-sum-of-array-product-of-magical-sequences/) | Hard |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -126,6 +127,11 @@ My LeetCode solutions in C++
 | [2438-range-product-queries-of-powers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2438-range-product-queries-of-powers/) | Medium |
 | [2749-minimum-operations-to-make-the-integer-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2749-minimum-operations-to-make-the-integer-zero/) | Medium |
 | [3495-minimum-operations-to-make-array-elements-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3495-minimum-operations-to-make-array-elements-zero/) | Hard |
+| [3539-find-sum-of-array-product-of-magical-sequences](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3539-find-sum-of-array-product-of-magical-sequences/) | Hard |
+## Bitmask
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3539-find-sum-of-array-product-of-magical-sequences](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3539-find-sum-of-array-product-of-magical-sequences/) | Hard |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -146,6 +152,7 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2221-find-triangular-sum-of-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
+| [3539-find-sum-of-array-product-of-magical-sequences](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3539-find-sum-of-array-product-of-magical-sequences/) | Hard |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -200,6 +207,7 @@ My LeetCode solutions in C++
 | [3202-find-the-maximum-length-of-valid-subsequence-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3202-find-the-maximum-length-of-valid-subsequence-ii/) | Medium |
 | [3363-find-the-maximum-number-of-fruits-collected](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3363-find-the-maximum-number-of-fruits-collected/) | Hard |
 | [3459-length-of-longest-v-shaped-diagonal-segment](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3459-length-of-longest-v-shaped-diagonal-segment/) | Hard |
+| [3539-find-sum-of-array-product-of-magical-sequences](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3539-find-sum-of-array-product-of-magical-sequences/) | Hard |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -318,6 +326,7 @@ My LeetCode solutions in C++
 | [3227-vowels-game-in-a-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3227-vowels-game-in-a-string/) | Medium |
 | [3495-minimum-operations-to-make-array-elements-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3495-minimum-operations-to-make-array-elements-zero/) | Hard |
 | [3516-find-closest-person](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3516-find-closest-person/) | Easy |
+| [3539-find-sum-of-array-product-of-magical-sequences](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3539-find-sum-of-array-product-of-magical-sequences/) | Hard |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
