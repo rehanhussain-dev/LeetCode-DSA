@@ -55,6 +55,7 @@ My LeetCode solutions in C++
 | [2197-replace-non-coprime-numbers-in-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2197-replace-non-coprime-numbers-in-array/) | Hard |
 | [2210-count-hills-and-valleys-in-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2210-count-hills-and-valleys-in-an-array/) | Easy |
 | [2221-find-triangular-sum-of-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
 | [2322-minimum-score-after-removals-on-a-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2322-minimum-score-after-removals-on-a-tree/) | Hard |
 | [2348-number-of-zero-filled-subarrays](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2348-number-of-zero-filled-subarrays/) | Medium |
@@ -267,6 +268,7 @@ My LeetCode solutions in C++
 | [1912-design-movie-rental-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1912-design-movie-rental-system/) | Hard |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1935-maximum-number-of-words-you-can-type/) | Easy |
 | [1948-delete-duplicate-folders-in-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1948-delete-duplicate-folders-in-system/) | Hard |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 | [2353-design-a-food-rating-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2353-design-a-food-rating-system/) | Medium |
 | [2402-meeting-rooms-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2402-meeting-rooms-iii/) | Hard |
 | [2561-rearranging-fruits](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2561-rearranging-fruits/) | Hard |
@@ -453,6 +455,7 @@ My LeetCode solutions in C++
 | [0869-reordered-power-of-2](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0869-reordered-power-of-2/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1948-delete-duplicate-folders-in-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1948-delete-duplicate-folders-in-system/) | Hard |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
 | [2402-meeting-rooms-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2402-meeting-rooms-iii/) | Hard |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2410-maximum-matching-of-players-with-trainers/) | Medium |
@@ -483,6 +486,7 @@ My LeetCode solutions in C++
 | [1948-delete-duplicate-folders-in-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1948-delete-duplicate-folders-in-system/) | Hard |
 | [1957-delete-characters-to-make-fancy-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1957-delete-characters-to-make-fancy-string/) | Easy |
 | [2264-largest-3-same-digit-number-in-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2264-largest-3-same-digit-number-in-string/) | Easy |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 | [2353-design-a-food-rating-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2353-design-a-food-rating-system/) | Medium |
 | [2785-sort-vowels-in-a-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2785-sort-vowels-in-a-string/) | Medium |
 | [3136-valid-word](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3136-valid-word/) | Easy |
