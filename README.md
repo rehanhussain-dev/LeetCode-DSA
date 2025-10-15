@@ -77,6 +77,7 @@ My LeetCode solutions in C++
 | [3201-find-the-maximum-length-of-valid-subsequence-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3201-find-the-maximum-length-of-valid-subsequence-i/) | Medium |
 | [3202-find-the-maximum-length-of-valid-subsequence-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3202-find-the-maximum-length-of-valid-subsequence-ii/) | Medium |
 | [3349-adjacent-increasing-subarrays-detection-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3349-adjacent-increasing-subarrays-detection-i/) | Easy |
+| [3350-adjacent-increasing-subarrays-detection-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3350-adjacent-increasing-subarrays-detection-ii/) | Medium |
 | [3363-find-the-maximum-number-of-fruits-collected](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3363-find-the-maximum-number-of-fruits-collected/) | Hard |
 | [3446-sort-matrix-by-diagonals](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3446-sort-matrix-by-diagonals/) | Medium |
 | [3459-length-of-longest-v-shaped-diagonal-segment](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3459-length-of-longest-v-shaped-diagonal-segment/) | Hard |
@@ -112,6 +113,7 @@ My LeetCode solutions in C++
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
 | [2411-smallest-subarrays-with-maximum-bitwise-or](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2411-smallest-subarrays-with-maximum-bitwise-or/) | Medium |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3186-maximum-total-damage-with-spell-casting/) | Medium |
+| [3350-adjacent-increasing-subarrays-detection-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3350-adjacent-increasing-subarrays-detection-ii/) | Medium |
 | [3477-fruits-into-baskets-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 | [3479-fruits-into-baskets-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3479-fruits-into-baskets-iii/) | Medium |
 | [3508-implement-router](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3508-implement-router/) | Medium |
