@@ -77,6 +77,7 @@ My LeetCode solutions in C++
 | [3197-find-the-minimum-area-to-cover-all-ones-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3197-find-the-minimum-area-to-cover-all-ones-ii/) | Hard |
 | [3201-find-the-maximum-length-of-valid-subsequence-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3201-find-the-maximum-length-of-valid-subsequence-i/) | Medium |
 | [3202-find-the-maximum-length-of-valid-subsequence-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3202-find-the-maximum-length-of-valid-subsequence-ii/) | Medium |
+| [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
 | [3349-adjacent-increasing-subarrays-detection-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3349-adjacent-increasing-subarrays-detection-i/) | Easy |
 | [3350-adjacent-increasing-subarrays-detection-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3350-adjacent-increasing-subarrays-detection-ii/) | Medium |
 | [3363-find-the-maximum-number-of-fruits-collected](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3363-find-the-maximum-number-of-fruits-collected/) | Hard |
@@ -287,6 +288,7 @@ My LeetCode solutions in C++
 | [2598-smallest-missing-non-negative-integer-after-operations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2598-smallest-missing-non-negative-integer-after-operations/) | Medium |
 | [3005-count-elements-with-maximum-frequency](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3186-maximum-total-damage-with-spell-casting/) | Medium |
+| [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
 | [3408-design-task-manager](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3408-design-task-manager/) | Medium |
 | [3484-design-spreadsheet](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3484-design-spreadsheet/) | Medium |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3487-maximum-unique-subarray-sum-after-deletion/) | Easy |
@@ -312,6 +314,7 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
+| [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
