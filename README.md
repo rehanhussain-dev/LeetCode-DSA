@@ -78,6 +78,7 @@ My LeetCode solutions in C++
 | [3201-find-the-maximum-length-of-valid-subsequence-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3201-find-the-maximum-length-of-valid-subsequence-i/) | Medium |
 | [3202-find-the-maximum-length-of-valid-subsequence-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3202-find-the-maximum-length-of-valid-subsequence-ii/) | Medium |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
+| [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3318-find-x-sum-of-all-k-long-subarrays-i/) | Easy |
 | [3349-adjacent-increasing-subarrays-detection-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3349-adjacent-increasing-subarrays-detection-i/) | Easy |
 | [3350-adjacent-increasing-subarrays-detection-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3350-adjacent-increasing-subarrays-detection-ii/) | Medium |
 | [3363-find-the-maximum-number-of-fruits-collected](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3363-find-the-maximum-number-of-fruits-collected/) | Hard |
@@ -289,6 +290,7 @@ My LeetCode solutions in C++
 | [3005-count-elements-with-maximum-frequency](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3186-maximum-total-damage-with-spell-casting/) | Medium |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
+| [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3318-find-x-sum-of-all-k-long-subarrays-i/) | Easy |
 | [3408-design-task-manager](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3408-design-task-manager/) | Medium |
 | [3484-design-spreadsheet](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3484-design-spreadsheet/) | Medium |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3487-maximum-unique-subarray-sum-after-deletion/) | Easy |
@@ -305,6 +307,7 @@ My LeetCode solutions in C++
 | [2163-minimum-difference-in-sums-after-removal-of-elements](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2163-minimum-difference-in-sums-after-removal-of-elements/) | Hard |
 | [2353-design-a-food-rating-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2353-design-a-food-rating-system/) | Medium |
 | [2402-meeting-rooms-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2402-meeting-rooms-iii/) | Hard |
+| [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3318-find-x-sum-of-all-k-long-subarrays-i/) | Easy |
 | [3408-design-task-manager](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3408-design-task-manager/) | Medium |
 ## Least Common Multiple
 | Problem Name | Difficulty |
@@ -462,6 +465,7 @@ My LeetCode solutions in C++
 | [1695-maximum-erasure-value](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1695-maximum-erasure-value/) | Medium |
 | [2106-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2106-maximum-fruits-harvested-after-at-most-k-steps/) | Hard |
 | [2411-smallest-subarrays-with-maximum-bitwise-or](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2411-smallest-subarrays-with-maximum-bitwise-or/) | Medium |
+| [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3318-find-x-sum-of-all-k-long-subarrays-i/) | Easy |
 ## Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
