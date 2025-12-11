@@ -92,6 +92,7 @@ My LeetCode solutions in C++
 | [3494-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3494-find-the-minimum-amount-of-time-to-brew-potions/) | Medium |
 | [3495-minimum-operations-to-make-array-elements-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3495-minimum-operations-to-make-array-elements-zero/) | Hard |
 | [3508-implement-router](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3508-implement-router/) | Medium |
+| [3531-count-covered-buildings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3531-count-covered-buildings/) | Medium |
 | [3539-find-sum-of-array-product-of-magical-sequences](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3539-find-sum-of-array-product-of-magical-sequences/) | Hard |
 ## Backtracking
 | Problem Name | Difficulty |
@@ -295,6 +296,7 @@ My LeetCode solutions in C++
 | [3484-design-spreadsheet](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3484-design-spreadsheet/) | Medium |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3487-maximum-unique-subarray-sum-after-deletion/) | Easy |
 | [3508-implement-router](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3508-implement-router/) | Medium |
+| [3531-count-covered-buildings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3531-count-covered-buildings/) | Medium |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -486,6 +488,7 @@ My LeetCode solutions in C++
 | [3027-find-the-number-of-ways-to-place-people-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3027-find-the-number-of-ways-to-place-people-ii/) | Hard |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3186-maximum-total-damage-with-spell-casting/) | Medium |
 | [3446-sort-matrix-by-diagonals](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3446-sort-matrix-by-diagonals/) | Medium |
+| [3531-count-covered-buildings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3531-count-covered-buildings/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
