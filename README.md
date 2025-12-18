@@ -237,6 +237,7 @@ My LeetCode solutions in C++
 | ------- | ------- |
 | [0869-reordered-power-of-2](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0869-reordered-power-of-2/) | Medium |
 | [1625-lexicographically-smallest-string-after-applying-operations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1625-lexicographically-smallest-string-after-applying-operations/) | Medium |
+| [1925-count-square-sum-triples](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1925-count-square-sum-triples/) | Easy |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2044-count-number-of-maximum-bitwise-or-subsets/) | Medium |
 | [2749-minimum-operations-to-make-the-integer-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2749-minimum-operations-to-make-the-integer-zero/) | Medium |
 | [3025-find-the-number-of-ways-to-place-people-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3025-find-the-number-of-ways-to-place-people-i/) | Medium |
@@ -351,6 +352,7 @@ My LeetCode solutions in C++
 | [1518-water-bottles](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1518-water-bottles/) | Easy |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1716-calculate-money-in-leetcode-bank/) | Easy |
 | [1922-count-good-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1922-count-good-numbers/) | Medium |
+| [1925-count-square-sum-triples](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1925-count-square-sum-triples/) | Easy |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2110-number-of-smooth-descent-periods-of-a-stock/) | Medium |
 | [2197-replace-non-coprime-numbers-in-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2197-replace-non-coprime-numbers-in-array/) | Hard |
 | [2221-find-triangular-sum-of-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
