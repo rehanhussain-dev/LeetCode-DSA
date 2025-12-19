@@ -166,6 +166,7 @@ My LeetCode solutions in C++
 | [0417-pacific-atlantic-water-flow](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
 | [0778-swim-in-rising-water](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0778-swim-in-rising-water/) | Hard |
 | [1625-lexicographically-smallest-string-after-applying-operations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1625-lexicographically-smallest-string-after-applying-operations/) | Medium |
+| [2092-find-all-people-with-secret](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2092-find-all-people-with-secret/) | Hard |
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -190,6 +191,7 @@ My LeetCode solutions in C++
 | [1233-remove-sub-folders-from-the-filesystem](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1233-remove-sub-folders-from-the-filesystem/) | Medium |
 | [1625-lexicographically-smallest-string-after-applying-operations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1625-lexicographically-smallest-string-after-applying-operations/) | Medium |
 | [1948-delete-duplicate-folders-in-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1948-delete-duplicate-folders-in-system/) | Hard |
+| [2092-find-all-people-with-secret](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2092-find-all-people-with-secret/) | Hard |
 | [2322-minimum-score-after-removals-on-a-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2322-minimum-score-after-removals-on-a-tree/) | Hard |
 | [3562-maximum-profit-from-trading-stocks-with-discounts](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3562-maximum-profit-from-trading-stocks-with-discounts/) | Hard |
 ## Design
@@ -254,6 +256,10 @@ My LeetCode solutions in C++
 | [0812-largest-triangle-area](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0812-largest-triangle-area/) | Easy |
 | [3025-find-the-number-of-ways-to-place-people-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3025-find-the-number-of-ways-to-place-people-i/) | Medium |
 | [3027-find-the-number-of-ways-to-place-people-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3027-find-the-number-of-ways-to-place-people-ii/) | Hard |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2092-find-all-people-with-secret](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2092-find-all-people-with-secret/) | Hard |
 ## Greatest Common Divisor
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -498,6 +504,7 @@ My LeetCode solutions in C++
 | [0869-reordered-power-of-2](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0869-reordered-power-of-2/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1948-delete-duplicate-folders-in-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1948-delete-duplicate-folders-in-system/) | Hard |
+| [2092-find-all-people-with-secret](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2092-find-all-people-with-secret/) | Hard |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
 | [2402-meeting-rooms-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2402-meeting-rooms-iii/) | Hard |
@@ -574,4 +581,5 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0778-swim-in-rising-water](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0778-swim-in-rising-water/) | Hard |
+| [2092-find-all-people-with-secret](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2092-find-all-people-with-secret/) | Hard |
 <!---LeetCode Topics End-->
