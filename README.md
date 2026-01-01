@@ -19,6 +19,7 @@ My LeetCode solutions in C++
 | [0039-combination-sum](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0040-combination-sum-ii/) | Medium |
 | [0051-n-queens](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0051-n-queens/) | Hard |
+| [0066-plus-one](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0066-plus-one/) | Easy |
 | [0078-subsets](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0078-subsets/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0118-pascals-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0118-pascals-triangle/) | Easy |
@@ -369,6 +370,7 @@ My LeetCode solutions in C++
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0066-plus-one](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0066-plus-one/) | Easy |
 | [0166-fraction-to-recurring-decimal](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0166-fraction-to-recurring-decimal/) | Medium |
 | [0231-power-of-two](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0231-power-of-two/) | Easy |
 | [0326-power-of-three](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0326-power-of-three/) | Easy |
