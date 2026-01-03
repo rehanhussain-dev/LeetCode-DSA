@@ -236,6 +236,7 @@ My LeetCode solutions in C++
 | [0960-delete-columns-to-make-sorted-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0960-delete-columns-to-make-sorted-iii/) | Hard |
 | [1039-minimum-score-triangulation-of-polygon](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1039-minimum-score-triangulation-of-polygon/) | Medium |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
+| [1411-number-of-ways-to-paint-n-3-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1411-number-of-ways-to-paint-n-3-grid/) | Hard |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium |
 | [1504-count-submatrices-with-all-ones](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1504-count-submatrices-with-all-ones/) | Medium |
 | [1900-the-earliest-and-latest-rounds-where-players-compete](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1900-the-earliest-and-latest-rounds-where-players-compete/) | Hard |
@@ -276,6 +277,10 @@ My LeetCode solutions in C++
 | [0812-largest-triangle-area](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0812-largest-triangle-area/) | Easy |
 | [3025-find-the-number-of-ways-to-place-people-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3025-find-the-number-of-ways-to-place-people-i/) | Medium |
 | [3027-find-the-number-of-ways-to-place-people-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3027-find-the-number-of-ways-to-place-people-ii/) | Hard |
+## Graph Coloring
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1411-number-of-ways-to-paint-n-3-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1411-number-of-ways-to-paint-n-3-grid/) | Hard |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
