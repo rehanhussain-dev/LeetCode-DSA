@@ -126,6 +126,10 @@ My LeetCode solutions in C++
 | [0679-24-game](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0679-24-game/) | Hard |
 | [0756-pyramid-transition-matrix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0756-pyramid-transition-matrix/) | Medium |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2044-count-number-of-maximum-bitwise-or-subsets/) | Medium |
+## Binary Lifting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0865-smallest-subtree-with-all-the-deepest-nodes/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -148,6 +152,7 @@ My LeetCode solutions in C++
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0865-smallest-subtree-with-all-the-deepest-nodes/) | Medium |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1339-maximum-product-of-splitted-binary-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1339-maximum-product-of-splitted-binary-tree/) | Medium |
 ## Bit Manipulation
@@ -189,6 +194,7 @@ My LeetCode solutions in C++
 | [0407-trapping-rain-water-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0407-trapping-rain-water-ii/) | Hard |
 | [0417-pacific-atlantic-water-flow](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
 | [0778-swim-in-rising-water](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0778-swim-in-rising-water/) | Hard |
+| [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0865-smallest-subtree-with-all-the-deepest-nodes/) | Medium |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1625-lexicographically-smallest-string-after-applying-operations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1625-lexicographically-smallest-string-after-applying-operations/) | Medium |
 | [1970-last-day-where-you-can-still-cross](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1970-last-day-where-you-can-still-cross/) | Hard |
@@ -205,6 +211,10 @@ My LeetCode solutions in C++
 | [3005-count-elements-with-maximum-frequency](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3186-maximum-total-damage-with-spell-casting/) | Medium |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
+## DP on Trees
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0865-smallest-subtree-with-all-the-deepest-nodes/) | Medium |
 ## Dancing Links
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -214,6 +224,7 @@ My LeetCode solutions in C++
 | ------- | ------- |
 | [0417-pacific-atlantic-water-flow](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
 | [0778-swim-in-rising-water](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0778-swim-in-rising-water/) | Hard |
+| [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0865-smallest-subtree-with-all-the-deepest-nodes/) | Medium |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1233-remove-sub-folders-from-the-filesystem](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1233-remove-sub-folders-from-the-filesystem/) | Medium |
 | [1339-maximum-product-of-splitted-binary-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1339-maximum-product-of-splitted-binary-tree/) | Medium |
@@ -334,6 +345,7 @@ My LeetCode solutions in C++
 | [0166-fraction-to-recurring-decimal](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0166-fraction-to-recurring-decimal/) | Medium |
 | [0756-pyramid-transition-matrix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0756-pyramid-transition-matrix/) | Medium |
 | [0840-magic-squares-in-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0840-magic-squares-in-grid/) | Medium |
+| [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0865-smallest-subtree-with-all-the-deepest-nodes/) | Medium |
 | [0869-reordered-power-of-2](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0869-reordered-power-of-2/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0961-n-repeated-element-in-size-2n-array/) | Easy |
@@ -391,6 +403,10 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0944-delete-columns-to-make-sorted](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0944-delete-columns-to-make-sorted/) | Easy |
+## Lowest Common Ancestor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0865-smallest-subtree-with-all-the-deepest-nodes/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -636,6 +652,7 @@ My LeetCode solutions in C++
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0865-smallest-subtree-with-all-the-deepest-nodes/) | Medium |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1339-maximum-product-of-splitted-binary-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1339-maximum-product-of-splitted-binary-tree/) | Medium |
 | [2322-minimum-score-after-removals-on-a-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2322-minimum-score-after-removals-on-a-tree/) | Hard |
