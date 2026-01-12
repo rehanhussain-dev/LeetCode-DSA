@@ -45,6 +45,7 @@ My LeetCode solutions in C++
 | [1004-max-consecutive-ones-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1039-minimum-score-triangulation-of-polygon](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1039-minimum-score-triangulation-of-polygon/) | Medium |
 | [1233-remove-sub-folders-from-the-filesystem](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1233-remove-sub-folders-from-the-filesystem/) | Medium |
+| [1266-minimum-time-visiting-all-points](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1266-minimum-time-visiting-all-points/) | Easy |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1304-find-n-unique-integers-sum-up-to-zero/) | Easy |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
@@ -301,6 +302,7 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0812-largest-triangle-area](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0812-largest-triangle-area/) | Easy |
+| [1266-minimum-time-visiting-all-points](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1266-minimum-time-visiting-all-points/) | Easy |
 | [3025-find-the-number-of-ways-to-place-people-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3025-find-the-number-of-ways-to-place-people-i/) | Medium |
 | [3027-find-the-number-of-ways-to-place-people-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3027-find-the-number-of-ways-to-place-people-ii/) | Hard |
 ## Graph Coloring
@@ -426,6 +428,7 @@ My LeetCode solutions in C++
 | [0840-magic-squares-in-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0840-magic-squares-in-grid/) | Medium |
 | [0869-reordered-power-of-2](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0869-reordered-power-of-2/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0976-largest-perimeter-triangle/) | Easy |
+| [1266-minimum-time-visiting-all-points](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1266-minimum-time-visiting-all-points/) | Easy |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1304-find-n-unique-integers-sum-up-to-zero/) | Easy |
 | [1317-convert-integer-to-the-sum-of-two-no-zero-integers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1317-convert-integer-to-the-sum-of-two-no-zero-integers/) | Easy |
