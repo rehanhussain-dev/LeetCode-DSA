@@ -83,6 +83,7 @@ My LeetCode solutions in C++
 | [2561-rearranging-fruits](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2561-rearranging-fruits/) | Hard |
 | [2598-smallest-missing-non-negative-integer-after-operations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2598-smallest-missing-non-negative-integer-after-operations/) | Medium |
 | [2943-maximize-area-of-square-hole-in-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2943-maximize-area-of-square-hole-in-grid/) | Medium |
+| [2975-maximum-square-area-by-removing-fences-from-a-field](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2975-maximum-square-area-by-removing-fences-from-a-field/) | Medium |
 | [3000-maximum-area-of-longest-diagonal-rectangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3000-maximum-area-of-longest-diagonal-rectangle/) | Easy |
 | [3005-count-elements-with-maximum-frequency](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3025-find-the-number-of-ways-to-place-people-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3025-find-the-number-of-ways-to-place-people-i/) | Medium |
@@ -295,6 +296,7 @@ My LeetCode solutions in C++
 | [1925-count-square-sum-triples](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1925-count-square-sum-triples/) | Easy |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2044-count-number-of-maximum-bitwise-or-subsets/) | Medium |
 | [2749-minimum-operations-to-make-the-integer-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2749-minimum-operations-to-make-the-integer-zero/) | Medium |
+| [2975-maximum-square-area-by-removing-fences-from-a-field](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2975-maximum-square-area-by-removing-fences-from-a-field/) | Medium |
 | [3025-find-the-number-of-ways-to-place-people-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3025-find-the-number-of-ways-to-place-people-i/) | Medium |
 | [3027-find-the-number-of-ways-to-place-people-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3027-find-the-number-of-ways-to-place-people-ii/) | Hard |
 | [3197-find-the-minimum-area-to-cover-all-ones-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3197-find-the-minimum-area-to-cover-all-ones-ii/) | Hard |
@@ -371,6 +373,7 @@ My LeetCode solutions in C++
 | [2402-meeting-rooms-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2402-meeting-rooms-iii/) | Hard |
 | [2561-rearranging-fruits](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2561-rearranging-fruits/) | Hard |
 | [2598-smallest-missing-non-negative-integer-after-operations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2598-smallest-missing-non-negative-integer-after-operations/) | Medium |
+| [2975-maximum-square-area-by-removing-fences-from-a-field](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2975-maximum-square-area-by-removing-fences-from-a-field/) | Medium |
 | [3005-count-elements-with-maximum-frequency](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3186-maximum-total-damage-with-spell-casting/) | Medium |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
