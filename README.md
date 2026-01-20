@@ -100,6 +100,7 @@ My LeetCode solutions in C++
 | [3201-find-the-maximum-length-of-valid-subsequence-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3201-find-the-maximum-length-of-valid-subsequence-i/) | Medium |
 | [3202-find-the-maximum-length-of-valid-subsequence-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3202-find-the-maximum-length-of-valid-subsequence-ii/) | Medium |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
+| [3314-construct-the-minimum-bitwise-array-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3314-construct-the-minimum-bitwise-array-i/) | Easy |
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3318-find-x-sum-of-all-k-long-subarrays-i/) | Easy |
 | [3349-adjacent-increasing-subarrays-detection-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3349-adjacent-increasing-subarrays-detection-i/) | Easy |
 | [3350-adjacent-increasing-subarrays-detection-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3350-adjacent-increasing-subarrays-detection-ii/) | Medium |
@@ -182,6 +183,7 @@ My LeetCode solutions in C++
 | [2438-range-product-queries-of-powers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2438-range-product-queries-of-powers/) | Medium |
 | [2749-minimum-operations-to-make-the-integer-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2749-minimum-operations-to-make-the-integer-zero/) | Medium |
 | [3003-maximize-the-number-of-partitions-after-operations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3003-maximize-the-number-of-partitions-after-operations/) | Hard |
+| [3314-construct-the-minimum-bitwise-array-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3314-construct-the-minimum-bitwise-array-i/) | Easy |
 | [3495-minimum-operations-to-make-array-elements-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3495-minimum-operations-to-make-array-elements-zero/) | Hard |
 | [3539-find-sum-of-array-product-of-magical-sequences](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3539-find-sum-of-array-product-of-magical-sequences/) | Hard |
 ## Bitmask
