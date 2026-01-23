@@ -120,6 +120,7 @@ My LeetCode solutions in C++
 | [3495-minimum-operations-to-make-array-elements-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3495-minimum-operations-to-make-array-elements-zero/) | Hard |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 | [3508-implement-router](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3508-implement-router/) | Medium |
+| [3510-minimum-pair-removal-to-sort-array-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3510-minimum-pair-removal-to-sort-array-ii/) | Hard |
 | [3531-count-covered-buildings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3531-count-covered-buildings/) | Medium |
 | [3539-find-sum-of-array-product-of-magical-sequences](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3539-find-sum-of-array-product-of-magical-sequences/) | Hard |
 | [3562-maximum-profit-from-trading-stocks-with-discounts](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3562-maximum-profit-from-trading-stocks-with-discounts/) | Hard |
@@ -267,6 +268,7 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
+| [3510-minimum-pair-removal-to-sort-array-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3510-minimum-pair-removal-to-sort-array-ii/) | Hard |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -397,6 +399,7 @@ My LeetCode solutions in C++
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3487-maximum-unique-subarray-sum-after-deletion/) | Easy |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 | [3508-implement-router](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3508-implement-router/) | Medium |
+| [3510-minimum-pair-removal-to-sort-array-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3510-minimum-pair-removal-to-sort-array-ii/) | Hard |
 | [3531-count-covered-buildings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3531-count-covered-buildings/) | Medium |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 | [3606-coupon-code-validator](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3606-coupon-code-validator/) | Easy |
@@ -415,6 +418,7 @@ My LeetCode solutions in C++
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3318-find-x-sum-of-all-k-long-subarrays-i/) | Easy |
 | [3408-design-task-manager](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3408-design-task-manager/) | Medium |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
+| [3510-minimum-pair-removal-to-sort-array-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3510-minimum-pair-removal-to-sort-array-ii/) | Hard |
 ## Least Common Multiple
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -425,6 +429,7 @@ My LeetCode solutions in C++
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
+| [3510-minimum-pair-removal-to-sort-array-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3510-minimum-pair-removal-to-sort-array-ii/) | Hard |
 ## Longest Common Subsequence
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -532,6 +537,7 @@ My LeetCode solutions in C++
 | [3479-fruits-into-baskets-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3479-fruits-into-baskets-iii/) | Medium |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 | [3508-implement-router](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3508-implement-router/) | Medium |
+| [3510-minimum-pair-removal-to-sort-array-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3510-minimum-pair-removal-to-sort-array-ii/) | Hard |
 ## Pigeonhole Principle
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -609,6 +615,7 @@ My LeetCode solutions in C++
 | [3477-fruits-into-baskets-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 | [3494-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3494-find-the-minimum-amount-of-time-to-brew-potions/) | Medium |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
+| [3510-minimum-pair-removal-to-sort-array-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3510-minimum-pair-removal-to-sort-array-ii/) | Hard |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
