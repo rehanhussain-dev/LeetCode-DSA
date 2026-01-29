@@ -89,6 +89,7 @@ My LeetCode solutions in C++
 | [2598-smallest-missing-non-negative-integer-after-operations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2598-smallest-missing-non-negative-integer-after-operations/) | Medium |
 | [2943-maximize-area-of-square-hole-in-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2943-maximize-area-of-square-hole-in-grid/) | Medium |
 | [2975-maximum-square-area-by-removing-fences-from-a-field](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2975-maximum-square-area-by-removing-fences-from-a-field/) | Medium |
+| [2976-minimum-cost-to-convert-string-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2976-minimum-cost-to-convert-string-i/) | Medium |
 | [3000-maximum-area-of-longest-diagonal-rectangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3000-maximum-area-of-longest-diagonal-rectangle/) | Easy |
 | [3005-count-elements-with-maximum-frequency](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3025-find-the-number-of-ways-to-place-people-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3025-find-the-number-of-ways-to-place-people-i/) | Medium |
@@ -341,6 +342,7 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2092-find-all-people-with-secret](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2092-find-all-people-with-secret/) | Hard |
+| [2976-minimum-cost-to-convert-string-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2976-minimum-cost-to-convert-string-i/) | Medium |
 | [3650-minimum-cost-path-with-edge-reversals](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3650-minimum-cost-path-with-edge-reversals/) | Medium |
 ## Greatest Common Divisor
 | Problem Name | Difficulty |
@@ -610,6 +612,7 @@ My LeetCode solutions in C++
 ## Shortest Path
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2976-minimum-cost-to-convert-string-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2976-minimum-cost-to-convert-string-i/) | Medium |
 | [3650-minimum-cost-path-with-edge-reversals](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3650-minimum-cost-path-with-edge-reversals/) | Medium |
 ## Sieve Theory
 | Problem Name | Difficulty |
@@ -711,6 +714,7 @@ My LeetCode solutions in C++
 | [2353-design-a-food-rating-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2353-design-a-food-rating-system/) | Medium |
 | [2483-minimum-penalty-for-a-shop](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2483-minimum-penalty-for-a-shop/) | Medium |
 | [2785-sort-vowels-in-a-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2785-sort-vowels-in-a-string/) | Medium |
+| [2976-minimum-cost-to-convert-string-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2976-minimum-cost-to-convert-string-i/) | Medium |
 | [3003-maximize-the-number-of-partitions-after-operations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3003-maximize-the-number-of-partitions-after-operations/) | Hard |
 | [3136-valid-word](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3136-valid-word/) | Easy |
 | [3227-vowels-game-in-a-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3227-vowels-game-in-a-string/) | Medium |
