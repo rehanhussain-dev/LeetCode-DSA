@@ -95,6 +95,7 @@ My LeetCode solutions in C++
 | [3000-maximum-area-of-longest-diagonal-rectangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3000-maximum-area-of-longest-diagonal-rectangle/) | Easy |
 | [3005-count-elements-with-maximum-frequency](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3010-divide-an-array-into-subarrays-with-minimum-cost-i/) | Easy |
+| [3013-divide-an-array-into-subarrays-with-minimum-cost-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3013-divide-an-array-into-subarrays-with-minimum-cost-ii/) | Hard |
 | [3025-find-the-number-of-ways-to-place-people-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3025-find-the-number-of-ways-to-place-people-i/) | Medium |
 | [3027-find-the-number-of-ways-to-place-people-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3027-find-the-number-of-ways-to-place-people-ii/) | Hard |
 | [3047-find-the-largest-area-of-square-inside-two-rectangles](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3047-find-the-largest-area-of-square-inside-two-rectangles/) | Medium |
@@ -407,6 +408,7 @@ My LeetCode solutions in C++
 | [2598-smallest-missing-non-negative-integer-after-operations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2598-smallest-missing-non-negative-integer-after-operations/) | Medium |
 | [2975-maximum-square-area-by-removing-fences-from-a-field](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2975-maximum-square-area-by-removing-fences-from-a-field/) | Medium |
 | [3005-count-elements-with-maximum-frequency](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
+| [3013-divide-an-array-into-subarrays-with-minimum-cost-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3013-divide-an-array-into-subarrays-with-minimum-cost-ii/) | Hard |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3186-maximum-total-damage-with-spell-casting/) | Medium |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3318-find-x-sum-of-all-k-long-subarrays-i/) | Easy |
@@ -431,6 +433,7 @@ My LeetCode solutions in C++
 | [2163-minimum-difference-in-sums-after-removal-of-elements](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2163-minimum-difference-in-sums-after-removal-of-elements/) | Hard |
 | [2353-design-a-food-rating-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2353-design-a-food-rating-system/) | Medium |
 | [2402-meeting-rooms-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2402-meeting-rooms-iii/) | Hard |
+| [3013-divide-an-array-into-subarrays-with-minimum-cost-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3013-divide-an-array-into-subarrays-with-minimum-cost-ii/) | Hard |
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3318-find-x-sum-of-all-k-long-subarrays-i/) | Easy |
 | [3408-design-task-manager](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3408-design-task-manager/) | Medium |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
@@ -654,6 +657,7 @@ My LeetCode solutions in C++
 | [2106-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2106-maximum-fruits-harvested-after-at-most-k-steps/) | Hard |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2110-number-of-smooth-descent-periods-of-a-stock/) | Medium |
 | [2411-smallest-subarrays-with-maximum-bitwise-or](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2411-smallest-subarrays-with-maximum-bitwise-or/) | Medium |
+| [3013-divide-an-array-into-subarrays-with-minimum-cost-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3013-divide-an-array-into-subarrays-with-minimum-cost-ii/) | Hard |
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3318-find-x-sum-of-all-k-long-subarrays-i/) | Easy |
 | [3652-best-time-to-buy-and-sell-stock-using-strategy](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3652-best-time-to-buy-and-sell-stock-using-strategy/) | Medium |
 ## Sort
