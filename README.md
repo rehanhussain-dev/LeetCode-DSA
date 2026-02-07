@@ -302,6 +302,7 @@ My LeetCode solutions in C++
 | [1458-max-dot-product-of-two-subsequences](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1458-max-dot-product-of-two-subsequences/) | Hard |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium |
 | [1504-count-submatrices-with-all-ones](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1504-count-submatrices-with-all-ones/) | Medium |
+| [1653-minimum-deletions-to-make-string-balanced](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1653-minimum-deletions-to-make-string-balanced/) | Medium |
 | [1900-the-earliest-and-latest-rounds-where-players-compete](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1900-the-earliest-and-latest-rounds-where-players-compete/) | Hard |
 | [2054-two-best-non-overlapping-events](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2054-two-best-non-overlapping-events/) | Medium |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2110-number-of-smooth-descent-periods-of-a-stock/) | Medium |
@@ -708,6 +709,7 @@ My LeetCode solutions in C++
 | [0084-largest-rectangle-in-histogram](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0085-maximal-rectangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0085-maximal-rectangle/) | Hard |
 | [1504-count-submatrices-with-all-ones](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1504-count-submatrices-with-all-ones/) | Medium |
+| [1653-minimum-deletions-to-make-string-balanced](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1653-minimum-deletions-to-make-string-balanced/) | Medium |
 | [1717-maximum-score-from-removing-substrings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1717-maximum-score-from-removing-substrings/) | Medium |
 | [2197-replace-non-coprime-numbers-in-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2197-replace-non-coprime-numbers-in-array/) | Hard |
 ## String
@@ -727,6 +729,7 @@ My LeetCode solutions in C++
 | [0966-vowel-spellchecker](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0966-vowel-spellchecker/) | Medium |
 | [1233-remove-sub-folders-from-the-filesystem](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1233-remove-sub-folders-from-the-filesystem/) | Medium |
 | [1625-lexicographically-smallest-string-after-applying-operations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1625-lexicographically-smallest-string-after-applying-operations/) | Medium |
+| [1653-minimum-deletions-to-make-string-balanced](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1653-minimum-deletions-to-make-string-balanced/) | Medium |
 | [1717-maximum-score-from-removing-substrings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1717-maximum-score-from-removing-substrings/) | Medium |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1935-maximum-number-of-words-you-can-type/) | Easy |
 | [1948-delete-duplicate-folders-in-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1948-delete-duplicate-folders-in-system/) | Hard |
