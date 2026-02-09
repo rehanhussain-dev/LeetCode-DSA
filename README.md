@@ -180,6 +180,10 @@ My LeetCode solutions in C++
 | [3479-fruits-into-baskets-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3479-fruits-into-baskets-iii/) | Medium |
 | [3508-implement-router](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3508-implement-router/) | Medium |
 | [3634-minimum-removals-to-balance-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3634-minimum-removals-to-balance-array/) | Medium |
+## Binary Search Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1382-balance-a-binary-search-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -187,6 +191,7 @@ My LeetCode solutions in C++
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0865-smallest-subtree-with-all-the-deepest-nodes/) | Medium |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1339-maximum-product-of-splitted-binary-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1339-maximum-product-of-splitted-binary-tree/) | Medium |
+| [1382-balance-a-binary-search-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -263,6 +268,7 @@ My LeetCode solutions in C++
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1233-remove-sub-folders-from-the-filesystem](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1233-remove-sub-folders-from-the-filesystem/) | Medium |
 | [1339-maximum-product-of-splitted-binary-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1339-maximum-product-of-splitted-binary-tree/) | Medium |
+| [1382-balance-a-binary-search-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [1625-lexicographically-smallest-string-after-applying-operations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1625-lexicographically-smallest-string-after-applying-operations/) | Medium |
 | [1948-delete-duplicate-folders-in-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1948-delete-duplicate-folders-in-system/) | Hard |
 | [1970-last-day-where-you-can-still-cross](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1970-last-day-where-you-can-still-cross/) | Hard |
@@ -281,6 +287,10 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0778-swim-in-rising-water](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0778-swim-in-rising-water/) | Hard |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1382-balance-a-binary-search-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 ## Doubly-Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -373,6 +383,7 @@ My LeetCode solutions in C++
 | [0955-delete-columns-to-make-sorted-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0955-delete-columns-to-make-sorted-ii/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1323-maximum-69-number](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1323-maximum-69-number/) | Easy |
+| [1382-balance-a-binary-search-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [1488-avoid-flood-in-the-city](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1488-avoid-flood-in-the-city/) | Medium |
 | [1717-maximum-score-from-removing-substrings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1717-maximum-score-from-removing-substrings/) | Medium |
 | [1733-minimum-number-of-people-to-teach](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1733-minimum-number-of-people-to-teach/) | Medium |
@@ -761,6 +772,7 @@ My LeetCode solutions in C++
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0865-smallest-subtree-with-all-the-deepest-nodes/) | Medium |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1339-maximum-product-of-splitted-binary-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1339-maximum-product-of-splitted-binary-tree/) | Medium |
+| [1382-balance-a-binary-search-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [2322-minimum-score-after-removals-on-a-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2322-minimum-score-after-removals-on-a-tree/) | Hard |
 | [3562-maximum-profit-from-trading-stocks-with-discounts](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3562-maximum-profit-from-trading-stocks-with-discounts/) | Hard |
 ## Triangulation
