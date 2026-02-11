@@ -18,6 +18,7 @@ My LeetCode solutions in C++
 | [0037-sudoku-solver](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0037-sudoku-solver/) | Hard |
 | [0039-combination-sum](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0040-combination-sum-ii/) | Medium |
+| [0042-trapping-rain-water](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0042-trapping-rain-water/) | Hard |
 | [0051-n-queens](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0051-n-queens/) | Hard |
 | [0066-plus-one](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0066-plus-one/) | Easy |
 | [0078-subsets](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0078-subsets/) | Medium |
@@ -304,6 +305,7 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0022-generate-parentheses/) | Medium |
+| [0042-trapping-rain-water](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0042-trapping-rain-water/) | Hard |
 | [0085-maximal-rectangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0085-maximal-rectangle/) | Hard |
 | [0118-pascals-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0118-pascals-triangle/) | Easy |
 | [0120-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0120-triangle/) | Medium |
@@ -566,6 +568,7 @@ My LeetCode solutions in C++
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0042-trapping-rain-water/) | Hard |
 | [0084-largest-rectangle-in-histogram](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0085-maximal-rectangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0085-maximal-rectangle/) | Hard |
 | [1504-count-submatrices-with-all-ones](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1504-count-submatrices-with-all-ones/) | Medium |
@@ -729,6 +732,7 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0020-valid-parentheses/) | Easy |
+| [0042-trapping-rain-water](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0042-trapping-rain-water/) | Hard |
 | [0084-largest-rectangle-in-histogram](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0085-maximal-rectangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0085-maximal-rectangle/) | Hard |
 | [1504-count-submatrices-with-all-ones](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1504-count-submatrices-with-all-ones/) | Medium |
@@ -800,6 +804,7 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0011-container-with-most-water/) | Medium |
+| [0042-trapping-rain-water](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0042-trapping-rain-water/) | Hard |
 | [0165-compare-version-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0165-compare-version-numbers/) | Medium |
 | [0611-valid-triangle-number](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0611-valid-triangle-number/) | Medium |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
