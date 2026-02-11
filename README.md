@@ -141,6 +141,7 @@ My LeetCode solutions in C++
 | [3651-minimum-cost-path-with-teleportations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3651-minimum-cost-path-with-teleportations/) | Hard |
 | [3652-best-time-to-buy-and-sell-stock-using-strategy](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3652-best-time-to-buy-and-sell-stock-using-strategy/) | Medium |
 | [3719-longest-balanced-subarray-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3719-longest-balanced-subarray-i/) | Medium |
+| [3721-longest-balanced-subarray-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3721-longest-balanced-subarray-ii/) | Hard |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -293,6 +294,7 @@ My LeetCode solutions in C++
 | ------- | ------- |
 | [1382-balance-a-binary-search-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [3719-longest-balanced-subarray-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3719-longest-balanced-subarray-i/) | Medium |
+| [3721-longest-balanced-subarray-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3721-longest-balanced-subarray-ii/) | Hard |
 ## Doubly-Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -444,6 +446,7 @@ My LeetCode solutions in C++
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 | [3606-coupon-code-validator](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3606-coupon-code-validator/) | Easy |
 | [3719-longest-balanced-subarray-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3719-longest-balanced-subarray-i/) | Medium |
+| [3721-longest-balanced-subarray-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3721-longest-balanced-subarray-ii/) | Hard |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -607,6 +610,7 @@ My LeetCode solutions in C++
 | [3494-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3494-find-the-minimum-amount-of-time-to-brew-potions/) | Medium |
 | [3652-best-time-to-buy-and-sell-stock-using-strategy](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3652-best-time-to-buy-and-sell-stock-using-strategy/) | Medium |
 | [3719-longest-balanced-subarray-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3719-longest-balanced-subarray-i/) | Medium |
+| [3721-longest-balanced-subarray-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3721-longest-balanced-subarray-ii/) | Hard |
 ## Prime Factorization
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -644,6 +648,7 @@ My LeetCode solutions in C++
 | [3479-fruits-into-baskets-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3479-fruits-into-baskets-iii/) | Medium |
 | [3480-maximize-subarrays-after-removing-one-conflicting-pair](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3480-maximize-subarrays-after-removing-one-conflicting-pair/) | Hard |
 | [3719-longest-balanced-subarray-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3719-longest-balanced-subarray-i/) | Medium |
+| [3721-longest-balanced-subarray-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3721-longest-balanced-subarray-ii/) | Hard |
 ## Shortest Path
 | Problem Name | Difficulty |
 | ------- | ------- |
