@@ -198,6 +198,7 @@ My LeetCode solutions in C++
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0067-add-binary](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0067-add-binary/) | Medium |
 | [0078-subsets](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0078-subsets/) | Medium |
 | [0231-power-of-two](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0231-power-of-two/) | Easy |
 | [0342-power-of-four](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0342-power-of-four/) | Easy |
@@ -500,6 +501,7 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0066-plus-one](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0066-plus-one/) | Easy |
+| [0067-add-binary](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0067-add-binary/) | Medium |
 | [0166-fraction-to-recurring-decimal](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0166-fraction-to-recurring-decimal/) | Medium |
 | [0231-power-of-two](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0231-power-of-two/) | Easy |
 | [0326-power-of-three](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0326-power-of-three/) | Easy |
@@ -671,6 +673,7 @@ My LeetCode solutions in C++
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0067-add-binary](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0067-add-binary/) | Medium |
 | [0498-diagonal-traverse](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0498-diagonal-traverse/) | Medium |
 | [1518-water-bottles](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1518-water-bottles/) | Easy |
 | [2221-find-triangular-sum-of-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
@@ -752,6 +755,7 @@ My LeetCode solutions in C++
 | [0014-longest-common-prefix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0014-longest-common-prefix/) | Easy |
 | [0020-valid-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0022-generate-parentheses/) | Medium |
+| [0067-add-binary](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0067-add-binary/) | Medium |
 | [0165-compare-version-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0165-compare-version-numbers/) | Medium |
 | [0166-fraction-to-recurring-decimal](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0166-fraction-to-recurring-decimal/) | Medium |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0712-minimum-ascii-delete-sum-for-two-strings/) | Medium |
