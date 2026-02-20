@@ -300,6 +300,7 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0190-reverse-bits](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0190-reverse-bits/) | Easy |
+| [0761-special-binary-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0761-special-binary-string/) | Hard |
 | [1382-balance-a-binary-search-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [3719-longest-balanced-subarray-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3719-longest-balanced-subarray-i/) | Medium |
 | [3721-longest-balanced-subarray-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3721-longest-balanced-subarray-ii/) | Hard |
@@ -717,6 +718,7 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0611-valid-triangle-number](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0611-valid-triangle-number/) | Medium |
+| [0761-special-binary-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0761-special-binary-string/) | Hard |
 | [0869-reordered-power-of-2](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0869-reordered-power-of-2/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1200-minimum-absolute-difference](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1200-minimum-absolute-difference/) | Easy |
@@ -766,6 +768,7 @@ My LeetCode solutions in C++
 | [0696-count-binary-substrings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0696-count-binary-substrings/) | Easy |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0712-minimum-ascii-delete-sum-for-two-strings/) | Medium |
 | [0756-pyramid-transition-matrix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0756-pyramid-transition-matrix/) | Medium |
+| [0761-special-binary-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0761-special-binary-string/) | Hard |
 | [0944-delete-columns-to-make-sorted](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0944-delete-columns-to-make-sorted/) | Easy |
 | [0955-delete-columns-to-make-sorted-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0955-delete-columns-to-make-sorted-ii/) | Medium |
 | [0960-delete-columns-to-make-sorted-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0960-delete-columns-to-make-sorted-iii/) | Hard |
