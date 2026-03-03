@@ -675,6 +675,7 @@ My LeetCode solutions in C++
 | [0231-power-of-two](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0231-power-of-two/) | Easy |
 | [0326-power-of-three](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0326-power-of-three/) | Easy |
 | [0342-power-of-four](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0342-power-of-four/) | Easy |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1545-find-kth-bit-in-nth-binary-string/) | Medium |
 | [1922-count-good-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1922-count-good-numbers/) | Medium |
 ## Rolling Hash
 | Problem Name | Difficulty |
@@ -706,6 +707,7 @@ My LeetCode solutions in C++
 | [0498-diagonal-traverse](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0498-diagonal-traverse/) | Medium |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one/) | Medium |
 | [1518-water-bottles](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1518-water-bottles/) | Easy |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1545-find-kth-bit-in-nth-binary-string/) | Medium |
 | [1680-concatenation-of-consecutive-binary-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1680-concatenation-of-consecutive-binary-numbers/) | Medium |
 | [2221-find-triangular-sum-of-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [2327-number-of-people-aware-of-a-secret](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2327-number-of-people-aware-of-a-secret/) | Medium |
@@ -802,6 +804,7 @@ My LeetCode solutions in C++
 | [1233-remove-sub-folders-from-the-filesystem](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1233-remove-sub-folders-from-the-filesystem/) | Medium |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one/) | Medium |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1461-check-if-a-string-contains-all-binary-codes-of-size-k/) | Medium |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1545-find-kth-bit-in-nth-binary-string/) | Medium |
 | [1625-lexicographically-smallest-string-after-applying-operations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1625-lexicographically-smallest-string-after-applying-operations/) | Medium |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1653-minimum-deletions-to-make-string-balanced/) | Medium |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1689-partitioning-into-minimum-number-of-deci-binary-numbers/) | Medium |
