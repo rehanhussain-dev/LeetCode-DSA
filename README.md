@@ -326,6 +326,7 @@ My LeetCode solutions in C++
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0022-generate-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0022-generate-parentheses/) | Medium |
 | [0042-trapping-rain-water](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0042-trapping-rain-water/) | Hard |
 | [0085-maximal-rectangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0085-maximal-rectangle/) | Hard |
@@ -523,6 +524,10 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0865-smallest-subtree-with-all-the-deepest-nodes/) | Medium |
+## Manacher
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0005-longest-palindromic-substring/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -793,6 +798,7 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0005-longest-palindromic-substring](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0013-roman-to-integer](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0013-roman-to-integer/) | Easy |
 | [0014-longest-common-prefix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0014-longest-common-prefix/) | Easy |
 | [0020-valid-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0020-valid-parentheses/) | Easy |
@@ -867,6 +873,7 @@ My LeetCode solutions in C++
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0011-container-with-most-water](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0011-container-with-most-water/) | Medium |
 | [0042-trapping-rain-water](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0042-trapping-rain-water/) | Hard |
 | [0165-compare-version-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0165-compare-version-numbers/) | Medium |
