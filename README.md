@@ -304,6 +304,7 @@ My LeetCode solutions in C++
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1622-fancy-sequence](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1622-fancy-sequence/) | Hard |
 | [1912-design-movie-rental-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1912-design-movie-rental-system/) | Hard |
 | [2353-design-a-food-rating-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2353-design-a-food-rating-system/) | Medium |
 | [3408-design-task-manager](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3408-design-task-manager/) | Medium |
@@ -389,6 +390,10 @@ My LeetCode solutions in C++
 | [3197-find-the-minimum-area-to-cover-all-ones-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3197-find-the-minimum-area-to-cover-all-ones-ii/) | Hard |
 | [3480-maximize-subarrays-after-removing-one-conflicting-pair](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3480-maximize-subarrays-after-removing-one-conflicting-pair/) | Hard |
 | [3713-longest-balanced-substring-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3713-longest-balanced-substring-i/) | Medium |
+## Fermat's Little Theorem
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1622-fancy-sequence](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1622-fancy-sequence/) | Hard |
 ## Game Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -566,6 +571,7 @@ My LeetCode solutions in C++
 | [1323-maximum-69-number](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1323-maximum-69-number/) | Easy |
 | [1390-four-divisors](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1390-four-divisors/) | Medium |
 | [1518-water-bottles](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1518-water-bottles/) | Easy |
+| [1622-fancy-sequence](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1622-fancy-sequence/) | Hard |
 | [1680-concatenation-of-consecutive-binary-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1680-concatenation-of-consecutive-binary-numbers/) | Medium |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1716-calculate-money-in-leetcode-bank/) | Easy |
 | [1922-count-good-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1922-count-good-numbers/) | Medium |
@@ -636,6 +642,7 @@ My LeetCode solutions in C++
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1622-fancy-sequence](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1622-fancy-sequence/) | Hard |
 | [2197-replace-non-coprime-numbers-in-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2197-replace-non-coprime-numbers-in-array/) | Hard |
 | [2221-find-triangular-sum-of-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 ## Ordered Set
@@ -715,6 +722,7 @@ My LeetCode solutions in C++
 ## Segment Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1622-fancy-sequence](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1622-fancy-sequence/) | Hard |
 | [3454-separate-squares-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3454-separate-squares-ii/) | Hard |
 | [3477-fruits-into-baskets-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 | [3479-fruits-into-baskets-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3479-fruits-into-baskets-iii/) | Medium |
