@@ -106,6 +106,7 @@ My LeetCode solutions in C++
 | [3025-find-the-number-of-ways-to-place-people-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3025-find-the-number-of-ways-to-place-people-i/) | Medium |
 | [3027-find-the-number-of-ways-to-place-people-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3027-find-the-number-of-ways-to-place-people-ii/) | Hard |
 | [3047-find-the-largest-area-of-square-inside-two-rectangles](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3047-find-the-largest-area-of-square-inside-two-rectangles/) | Medium |
+| [3070-count-submatrices-with-top-left-element-and-sum-less-than-k](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3070-count-submatrices-with-top-left-element-and-sum-less-than-k/) | Medium |
 | [3074-apple-redistribution-into-boxes](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3074-apple-redistribution-into-boxes/) | Easy |
 | [3075-maximize-happiness-of-selected-children](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3075-maximize-happiness-of-selected-children/) | Medium |
 | [3147-taking-maximum-energy-from-the-mystic-dungeon](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3147-taking-maximum-energy-from-the-mystic-dungeon/) | Medium |
@@ -619,6 +620,7 @@ My LeetCode solutions in C++
 | [1895-largest-magic-square](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1895-largest-magic-square/) | Medium |
 | [1970-last-day-where-you-can-still-cross](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1970-last-day-where-you-can-still-cross/) | Hard |
 | [1975-maximum-matrix-sum](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1975-maximum-matrix-sum/) | Medium |
+| [3070-count-submatrices-with-top-left-element-and-sum-less-than-k](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3070-count-submatrices-with-top-left-element-and-sum-less-than-k/) | Medium |
 | [3195-find-the-minimum-area-to-cover-all-ones-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3195-find-the-minimum-area-to-cover-all-ones-i/) | Medium |
 | [3197-find-the-minimum-area-to-cover-all-ones-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3197-find-the-minimum-area-to-cover-all-ones-ii/) | Hard |
 | [3363-find-the-maximum-number-of-fruits-collected](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3363-find-the-maximum-number-of-fruits-collected/) | Hard |
@@ -684,6 +686,7 @@ My LeetCode solutions in C++
 | [2106-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2106-maximum-fruits-harvested-after-at-most-k-steps/) | Hard |
 | [2438-range-product-queries-of-powers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2438-range-product-queries-of-powers/) | Medium |
 | [2483-minimum-penalty-for-a-shop](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2483-minimum-penalty-for-a-shop/) | Medium |
+| [3070-count-submatrices-with-top-left-element-and-sum-less-than-k](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3070-count-submatrices-with-top-left-element-and-sum-less-than-k/) | Medium |
 | [3129-find-all-possible-stable-binary-arrays-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3129-find-all-possible-stable-binary-arrays-i/) | Medium |
 | [3130-find-all-possible-stable-binary-arrays-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3130-find-all-possible-stable-binary-arrays-ii/) | Hard |
 | [3147-taking-maximum-energy-from-the-mystic-dungeon](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3147-taking-maximum-energy-from-the-mystic-dungeon/) | Medium |
