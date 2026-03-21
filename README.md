@@ -149,6 +149,7 @@ My LeetCode solutions in C++
 | [3634-minimum-removals-to-balance-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3634-minimum-removals-to-balance-array/) | Medium |
 | [3637-trionic-array-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3637-trionic-array-i/) | Easy |
 | [3640-trionic-array-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3640-trionic-array-ii/) | Hard |
+| [3643-flip-square-submatrix-vertically](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3643-flip-square-submatrix-vertically/) | Easy |
 | [3651-minimum-cost-path-with-teleportations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3651-minimum-cost-path-with-teleportations/) | Hard |
 | [3652-best-time-to-buy-and-sell-stock-using-strategy](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3652-best-time-to-buy-and-sell-stock-using-strategy/) | Medium |
 | [3719-longest-balanced-subarray-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3719-longest-balanced-subarray-i/) | Medium |
@@ -631,6 +632,7 @@ My LeetCode solutions in C++
 | [3459-length-of-longest-v-shaped-diagonal-segment](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3459-length-of-longest-v-shaped-diagonal-segment/) | Hard |
 | [3484-design-spreadsheet](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3484-design-spreadsheet/) | Medium |
 | [3567-minimum-absolute-difference-in-sliding-submatrix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3567-minimum-absolute-difference-in-sliding-submatrix/) | Medium |
+| [3643-flip-square-submatrix-vertically](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3643-flip-square-submatrix-vertically/) | Easy |
 | [3651-minimum-cost-path-with-teleportations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3651-minimum-cost-path-with-teleportations/) | Hard |
 ## Memoization
 | Problem Name | Difficulty |
@@ -934,6 +936,7 @@ My LeetCode solutions in C++
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2410-maximum-matching-of-players-with-trainers/) | Medium |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3186-maximum-total-damage-with-spell-casting/) | Medium |
+| [3643-flip-square-submatrix-vertically](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3643-flip-square-submatrix-vertically/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
