@@ -68,6 +68,7 @@ My LeetCode solutions in C++
 | [1792-maximum-average-pass-ratio](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1792-maximum-average-pass-ratio/) | Medium |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1878-get-biggest-three-rhombus-sums-in-a-grid/) | Medium |
+| [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1886-determine-whether-matrix-can-be-obtained-by-rotation/) | Easy |
 | [1895-largest-magic-square](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1895-largest-magic-square/) | Medium |
 | [1912-design-movie-rental-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1912-design-movie-rental-system/) | Hard |
 | [1948-delete-duplicate-folders-in-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1948-delete-duplicate-folders-in-system/) | Hard |
@@ -620,6 +621,7 @@ My LeetCode solutions in C++
 | [1582-special-positions-in-a-binary-matrix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1582-special-positions-in-a-binary-matrix/) | Easy |
 | [1727-largest-submatrix-with-rearrangements](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1727-largest-submatrix-with-rearrangements/) | Medium |
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1878-get-biggest-three-rhombus-sums-in-a-grid/) | Medium |
+| [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1886-determine-whether-matrix-can-be-obtained-by-rotation/) | Easy |
 | [1895-largest-magic-square](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1895-largest-magic-square/) | Medium |
 | [1970-last-day-where-you-can-still-cross](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1970-last-day-where-you-can-still-cross/) | Hard |
 | [1975-maximum-matrix-sum](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1975-maximum-matrix-sum/) | Medium |
