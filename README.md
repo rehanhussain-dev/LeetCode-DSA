@@ -99,6 +99,7 @@ My LeetCode solutions in C++
 | [2598-smallest-missing-non-negative-integer-after-operations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2598-smallest-missing-non-negative-integer-after-operations/) | Medium |
 | [2906-construct-product-matrix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2906-construct-product-matrix/) | Medium |
 | [2943-maximize-area-of-square-hole-in-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2943-maximize-area-of-square-hole-in-grid/) | Medium |
+| [2946-matrix-similarity-after-cyclic-shifts](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
 | [2975-maximum-square-area-by-removing-fences-from-a-field](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2975-maximum-square-area-by-removing-fences-from-a-field/) | Medium |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2976-minimum-cost-to-convert-string-i/) | Medium |
 | [2977-minimum-cost-to-convert-string-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2977-minimum-cost-to-convert-string-ii/) | Hard |
@@ -599,6 +600,7 @@ My LeetCode solutions in C++
 | [2221-find-triangular-sum-of-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [2348-number-of-zero-filled-subarrays](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2348-number-of-zero-filled-subarrays/) | Medium |
 | [2598-smallest-missing-non-negative-integer-after-operations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2598-smallest-missing-non-negative-integer-after-operations/) | Medium |
+| [2946-matrix-similarity-after-cyclic-shifts](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
 | [3021-alice-and-bob-playing-flower-game](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3021-alice-and-bob-playing-flower-game/) | Medium |
 | [3025-find-the-number-of-ways-to-place-people-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3025-find-the-number-of-ways-to-place-people-i/) | Medium |
 | [3027-find-the-number-of-ways-to-place-people-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3027-find-the-number-of-ways-to-place-people-ii/) | Hard |
@@ -635,6 +637,7 @@ My LeetCode solutions in C++
 | [1970-last-day-where-you-can-still-cross](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1970-last-day-where-you-can-still-cross/) | Hard |
 | [1975-maximum-matrix-sum](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1975-maximum-matrix-sum/) | Medium |
 | [2906-construct-product-matrix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2906-construct-product-matrix/) | Medium |
+| [2946-matrix-similarity-after-cyclic-shifts](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
 | [3070-count-submatrices-with-top-left-element-and-sum-less-than-k](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3070-count-submatrices-with-top-left-element-and-sum-less-than-k/) | Medium |
 | [3195-find-the-minimum-area-to-cover-all-ones-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3195-find-the-minimum-area-to-cover-all-ones-i/) | Medium |
 | [3197-find-the-minimum-area-to-cover-all-ones-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3197-find-the-minimum-area-to-cover-all-ones-ii/) | Hard |
@@ -786,6 +789,7 @@ My LeetCode solutions in C++
 | [2221-find-triangular-sum-of-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [2327-number-of-people-aware-of-a-secret](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2327-number-of-people-aware-of-a-secret/) | Medium |
 | [2402-meeting-rooms-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2402-meeting-rooms-iii/) | Hard |
+| [2946-matrix-similarity-after-cyclic-shifts](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
 | [3100-water-bottles-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3100-water-bottles-ii/) | Medium |
 | [3379-transformed-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3379-transformed-array/) | Easy |
 | [3433-count-mentions-per-user](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3433-count-mentions-per-user/) | Medium |
