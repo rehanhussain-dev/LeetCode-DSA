@@ -161,6 +161,7 @@ My LeetCode solutions in C++
 | [3643-flip-square-submatrix-vertically](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3643-flip-square-submatrix-vertically/) | Easy |
 | [3651-minimum-cost-path-with-teleportations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3651-minimum-cost-path-with-teleportations/) | Hard |
 | [3652-best-time-to-buy-and-sell-stock-using-strategy](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3652-best-time-to-buy-and-sell-stock-using-strategy/) | Medium |
+| [3661-maximum-walls-destroyed-by-robots](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3661-maximum-walls-destroyed-by-robots/) | Hard |
 | [3719-longest-balanced-subarray-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3719-longest-balanced-subarray-i/) | Medium |
 | [3721-longest-balanced-subarray-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3721-longest-balanced-subarray-ii/) | Hard |
 ## Backtracking
@@ -208,6 +209,7 @@ My LeetCode solutions in C++
 | [3508-implement-router](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3508-implement-router/) | Medium |
 | [3600-maximize-spanning-tree-stability-with-upgrades](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3600-maximize-spanning-tree-stability-with-upgrades/) | Hard |
 | [3634-minimum-removals-to-balance-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3634-minimum-removals-to-balance-array/) | Medium |
+| [3661-maximum-walls-destroyed-by-robots](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3661-maximum-walls-destroyed-by-robots/) | Hard |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -393,6 +395,7 @@ My LeetCode solutions in C++
 | [3573-best-time-to-buy-and-sell-stock-v](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3573-best-time-to-buy-and-sell-stock-v/) | Medium |
 | [3640-trionic-array-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3640-trionic-array-ii/) | Hard |
 | [3651-minimum-cost-path-with-teleportations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3651-minimum-cost-path-with-teleportations/) | Hard |
+| [3661-maximum-walls-destroyed-by-robots](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3661-maximum-walls-destroyed-by-robots/) | Hard |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -867,6 +870,7 @@ My LeetCode solutions in C++
 | [3567-minimum-absolute-difference-in-sliding-submatrix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3567-minimum-absolute-difference-in-sliding-submatrix/) | Medium |
 | [3606-coupon-code-validator](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3606-coupon-code-validator/) | Easy |
 | [3634-minimum-removals-to-balance-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3634-minimum-removals-to-balance-array/) | Medium |
+| [3661-maximum-walls-destroyed-by-robots](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3661-maximum-walls-destroyed-by-robots/) | Hard |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
