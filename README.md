@@ -324,6 +324,7 @@ My LeetCode solutions in C++
 | ------- | ------- |
 | [1622-fancy-sequence](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1622-fancy-sequence/) | Hard |
 | [1912-design-movie-rental-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1912-design-movie-rental-system/) | Hard |
+| [2069-walking-robot-simulation-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2069-walking-robot-simulation-ii/) | Medium |
 | [2353-design-a-food-rating-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2353-design-a-food-rating-system/) | Medium |
 | [3408-design-task-manager](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3408-design-task-manager/) | Medium |
 | [3484-design-spreadsheet](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3484-design-spreadsheet/) | Medium |
@@ -803,6 +804,7 @@ My LeetCode solutions in C++
 | [1518-water-bottles](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1518-water-bottles/) | Easy |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1545-find-kth-bit-in-nth-binary-string/) | Medium |
 | [1680-concatenation-of-consecutive-binary-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1680-concatenation-of-consecutive-binary-numbers/) | Medium |
+| [2069-walking-robot-simulation-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2069-walking-robot-simulation-ii/) | Medium |
 | [2075-decode-the-slanted-ciphertext](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2075-decode-the-slanted-ciphertext/) | Medium |
 | [2221-find-triangular-sum-of-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [2327-number-of-people-aware-of-a-secret](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2327-number-of-people-aware-of-a-secret/) | Medium |
