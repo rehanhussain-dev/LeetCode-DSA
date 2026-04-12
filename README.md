@@ -373,6 +373,7 @@ My LeetCode solutions in C++
 | [0960-delete-columns-to-make-sorted-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0960-delete-columns-to-make-sorted-iii/) | Hard |
 | [1039-minimum-score-triangulation-of-polygon](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1039-minimum-score-triangulation-of-polygon/) | Medium |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
+| [1320-minimum-distance-to-type-a-word-using-two-fingers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1320-minimum-distance-to-type-a-word-using-two-fingers/) | Hard |
 | [1411-number-of-ways-to-paint-n-3-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1411-number-of-ways-to-paint-n-3-grid/) | Hard |
 | [1458-max-dot-product-of-two-subsequences](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1458-max-dot-product-of-two-subsequences/) | Hard |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium |
@@ -923,6 +924,7 @@ My LeetCode solutions in C++
 | [0960-delete-columns-to-make-sorted-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0960-delete-columns-to-make-sorted-iii/) | Hard |
 | [0966-vowel-spellchecker](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0966-vowel-spellchecker/) | Medium |
 | [1233-remove-sub-folders-from-the-filesystem](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1233-remove-sub-folders-from-the-filesystem/) | Medium |
+| [1320-minimum-distance-to-type-a-word-using-two-fingers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1320-minimum-distance-to-type-a-word-using-two-fingers/) | Hard |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one/) | Medium |
 | [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/) | Medium |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1461-check-if-a-string-contains-all-binary-codes-of-size-k/) | Medium |
