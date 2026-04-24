@@ -305,6 +305,7 @@ My LeetCode solutions in C++
 | ------- | ------- |
 | [0869-reordered-power-of-2](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0869-reordered-power-of-2/) | Medium |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
+| [2833-furthest-point-from-origin](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2833-furthest-point-from-origin/) | Easy |
 | [3005-count-elements-with-maximum-frequency](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3186-maximum-total-damage-with-spell-casting/) | Medium |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
@@ -971,6 +972,7 @@ My LeetCode solutions in C++
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2515-shortest-distance-to-target-string-in-a-circular-array/) | Easy |
 | [2573-find-the-string-with-lcp](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2573-find-the-string-with-lcp/) | Hard |
 | [2785-sort-vowels-in-a-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2785-sort-vowels-in-a-string/) | Medium |
+| [2833-furthest-point-from-origin](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2833-furthest-point-from-origin/) | Easy |
 | [2839-check-if-strings-can-be-made-equal-with-operations-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2839-check-if-strings-can-be-made-equal-with-operations-i/) | Easy |
 | [2840-check-if-strings-can-be-made-equal-with-operations-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2840-check-if-strings-can-be-made-equal-with-operations-ii/) | Medium |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2976-minimum-cost-to-convert-string-i/) | Medium |
