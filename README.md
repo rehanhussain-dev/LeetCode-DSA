@@ -26,6 +26,7 @@ My LeetCode solutions in C++
 | [0085-maximal-rectangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0085-maximal-rectangle/) | Hard |
 | [0118-pascals-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0118-pascals-triangle/) | Easy |
 | [0120-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0120-triangle/) | Medium |
+| [0396-rotate-function](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0396-rotate-function/) | Medium |
 | [0407-trapping-rain-water-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0407-trapping-rain-water-ii/) | Hard |
 | [0417-pacific-atlantic-water-flow](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
 | [0498-diagonal-traverse](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0498-diagonal-traverse/) | Medium |
@@ -390,6 +391,7 @@ My LeetCode solutions in C++
 | [0085-maximal-rectangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0085-maximal-rectangle/) | Hard |
 | [0118-pascals-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0118-pascals-triangle/) | Easy |
 | [0120-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0120-triangle/) | Medium |
+| [0396-rotate-function](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0396-rotate-function/) | Medium |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0712-minimum-ascii-delete-sum-for-two-strings/) | Medium |
 | [0799-champagne-tower](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0799-champagne-tower/) | Medium |
 | [0808-soup-servings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0808-soup-servings/) | Medium |
@@ -631,6 +633,7 @@ My LeetCode solutions in C++
 | [0231-power-of-two](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0231-power-of-two/) | Easy |
 | [0326-power-of-three](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0326-power-of-three/) | Easy |
 | [0342-power-of-four](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0342-power-of-four/) | Easy |
+| [0396-rotate-function](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0396-rotate-function/) | Medium |
 | [0679-24-game](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0679-24-game/) | Hard |
 | [0808-soup-servings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0808-soup-servings/) | Medium |
 | [0812-largest-triangle-area](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0812-largest-triangle-area/) | Easy |
