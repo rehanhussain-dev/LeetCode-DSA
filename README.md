@@ -604,6 +604,7 @@ My LeetCode solutions in C++
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0061-rotate-list](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0061-rotate-list/) | Medium |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
@@ -1058,6 +1059,7 @@ My LeetCode solutions in C++
 | [0005-longest-palindromic-substring](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0011-container-with-most-water](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0011-container-with-most-water/) | Medium |
 | [0042-trapping-rain-water](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0042-trapping-rain-water/) | Hard |
+| [0061-rotate-list](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0061-rotate-list/) | Medium |
 | [0165-compare-version-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0165-compare-version-numbers/) | Medium |
 | [0611-valid-triangle-number](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0611-valid-triangle-number/) | Medium |
 | [0696-count-binary-substrings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0696-count-binary-substrings/) | Easy |
