@@ -181,6 +181,7 @@ My LeetCode solutions in C++
 | [3652-best-time-to-buy-and-sell-stock-using-strategy](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3652-best-time-to-buy-and-sell-stock-using-strategy/) | Medium |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3653-xor-after-range-multiplication-queries-i/) | Medium |
 | [3655-xor-after-range-multiplication-queries-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3655-xor-after-range-multiplication-queries-ii/) | Hard |
+| [3660-jump-game-ix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3660-jump-game-ix/) | Medium |
 | [3661-maximum-walls-destroyed-by-robots](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3661-maximum-walls-destroyed-by-robots/) | Hard |
 | [3719-longest-balanced-subarray-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3719-longest-balanced-subarray-i/) | Medium |
 | [3721-longest-balanced-subarray-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3721-longest-balanced-subarray-ii/) | Hard |
@@ -436,6 +437,7 @@ My LeetCode solutions in C++
 | [3573-best-time-to-buy-and-sell-stock-v](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3573-best-time-to-buy-and-sell-stock-v/) | Medium |
 | [3640-trionic-array-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3640-trionic-array-ii/) | Hard |
 | [3651-minimum-cost-path-with-teleportations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3651-minimum-cost-path-with-teleportations/) | Hard |
+| [3660-jump-game-ix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3660-jump-game-ix/) | Medium |
 | [3661-maximum-walls-destroyed-by-robots](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3661-maximum-walls-destroyed-by-robots/) | Hard |
 | [3742-maximum-path-score-in-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3742-maximum-path-score-in-a-grid/) | Medium |
 ## Enumeration
