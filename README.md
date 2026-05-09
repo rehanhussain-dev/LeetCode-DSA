@@ -81,6 +81,7 @@ My LeetCode solutions in C++
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1886-determine-whether-matrix-can-be-obtained-by-rotation/) | Easy |
 | [1895-largest-magic-square](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1895-largest-magic-square/) | Medium |
 | [1912-design-movie-rental-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1912-design-movie-rental-system/) | Hard |
+| [1914-cyclically-rotating-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1914-cyclically-rotating-a-grid/) | Medium |
 | [1948-delete-duplicate-folders-in-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1948-delete-duplicate-folders-in-system/) | Hard |
 | [1970-last-day-where-you-can-still-cross](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1970-last-day-where-you-can-still-cross/) | Hard |
 | [1975-maximum-matrix-sum](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1975-maximum-matrix-sum/) | Medium |
@@ -713,6 +714,7 @@ My LeetCode solutions in C++
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1878-get-biggest-three-rhombus-sums-in-a-grid/) | Medium |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1886-determine-whether-matrix-can-be-obtained-by-rotation/) | Easy |
 | [1895-largest-magic-square](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1895-largest-magic-square/) | Medium |
+| [1914-cyclically-rotating-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1914-cyclically-rotating-a-grid/) | Medium |
 | [1970-last-day-where-you-can-still-cross](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1970-last-day-where-you-can-still-cross/) | Hard |
 | [1975-maximum-matrix-sum](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1975-maximum-matrix-sum/) | Medium |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2033-minimum-operations-to-make-a-uni-value-grid/) | Medium |
@@ -877,6 +879,7 @@ My LeetCode solutions in C++
 | [1518-water-bottles](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1518-water-bottles/) | Easy |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1545-find-kth-bit-in-nth-binary-string/) | Medium |
 | [1680-concatenation-of-consecutive-binary-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1680-concatenation-of-consecutive-binary-numbers/) | Medium |
+| [1914-cyclically-rotating-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1914-cyclically-rotating-a-grid/) | Medium |
 | [2069-walking-robot-simulation-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2069-walking-robot-simulation-ii/) | Medium |
 | [2075-decode-the-slanted-ciphertext](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2075-decode-the-slanted-ciphertext/) | Medium |
 | [2221-find-triangular-sum-of-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
