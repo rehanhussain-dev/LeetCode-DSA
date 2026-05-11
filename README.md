@@ -110,6 +110,7 @@ My LeetCode solutions in C++
 | [2452-words-within-two-edits-of-dictionary](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2452-words-within-two-edits-of-dictionary/) | Medium |
 | [2463-minimum-total-distance-traveled](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2463-minimum-total-distance-traveled/) | Hard |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2515-shortest-distance-to-target-string-in-a-circular-array/) | Easy |
+| [2553-separate-the-digits-in-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
 | [2561-rearranging-fruits](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2561-rearranging-fruits/) | Hard |
 | [2573-find-the-string-with-lcp](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2573-find-the-string-with-lcp/) | Hard |
 | [2598-smallest-missing-non-negative-integer-after-operations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2598-smallest-missing-non-negative-integer-after-operations/) | Medium |
@@ -887,6 +888,7 @@ My LeetCode solutions in C++
 | [2221-find-triangular-sum-of-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [2327-number-of-people-aware-of-a-secret](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2327-number-of-people-aware-of-a-secret/) | Medium |
 | [2402-meeting-rooms-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2402-meeting-rooms-iii/) | Hard |
+| [2553-separate-the-digits-in-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
 | [2751-robot-collisions](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2751-robot-collisions/) | Hard |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
 | [3100-water-bottles-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3100-water-bottles-ii/) | Medium |
