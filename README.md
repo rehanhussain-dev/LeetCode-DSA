@@ -68,6 +68,7 @@ My LeetCode solutions in C++
 | [1559-detect-cycles-in-2d-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1559-detect-cycles-in-2d-grid/) | Medium |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1582-special-positions-in-a-binary-matrix/) | Easy |
 | [1594-maximum-non-negative-product-in-a-matrix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1594-maximum-non-negative-product-in-a-matrix/) | Medium |
+| [1665-minimum-initial-energy-to-finish-tasks](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1665-minimum-initial-energy-to-finish-tasks/) | Hard |
 | [1695-maximum-erasure-value](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1695-maximum-erasure-value/) | Medium |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1722-minimize-hamming-distance-after-swap-operations/) | Medium |
 | [1727-largest-submatrix-with-rearrangements](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1727-largest-submatrix-with-rearrangements/) | Medium |
@@ -507,6 +508,7 @@ My LeetCode solutions in C++
 | [1382-balance-a-binary-search-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [1488-avoid-flood-in-the-city](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1488-avoid-flood-in-the-city/) | Medium |
 | [1536-minimum-swaps-to-arrange-a-binary-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1536-minimum-swaps-to-arrange-a-binary-grid/) | Medium |
+| [1665-minimum-initial-energy-to-finish-tasks](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1665-minimum-initial-energy-to-finish-tasks/) | Hard |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1689-partitioning-into-minimum-number-of-deci-binary-numbers/) | Medium |
 | [1717-maximum-score-from-removing-substrings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1717-maximum-score-from-removing-substrings/) | Medium |
 | [1727-largest-submatrix-with-rearrangements](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1727-largest-submatrix-with-rearrangements/) | Medium |
@@ -931,6 +933,7 @@ My LeetCode solutions in C++
 | [0976-largest-perimeter-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1200-minimum-absolute-difference](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1200-minimum-absolute-difference/) | Easy |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
+| [1665-minimum-initial-energy-to-finish-tasks](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1665-minimum-initial-energy-to-finish-tasks/) | Hard |
 | [1727-largest-submatrix-with-rearrangements](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1727-largest-submatrix-with-rearrangements/) | Medium |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1878-get-biggest-three-rhombus-sums-in-a-grid/) | Medium |
