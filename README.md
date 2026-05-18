@@ -58,6 +58,7 @@ My LeetCode solutions in C++
 | [1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold/) | Medium |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1304-find-n-unique-integers-sum-up-to-zero/) | Easy |
 | [1306-jump-game-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1306-jump-game-iii/) | Medium |
+| [1345-jump-game-iv](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1345-jump-game-iv/) | Hard |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
 | [1390-four-divisors](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1390-four-divisors/) | Medium |
@@ -316,6 +317,7 @@ My LeetCode solutions in C++
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0865-smallest-subtree-with-all-the-deepest-nodes/) | Medium |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1306-jump-game-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1306-jump-game-iii/) | Medium |
+| [1345-jump-game-iv](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1345-jump-game-iv/) | Hard |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1391-check-if-there-is-a-valid-path-in-a-grid/) | Medium |
 | [1559-detect-cycles-in-2d-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1559-detect-cycles-in-2d-grid/) | Medium |
 | [1625-lexicographically-smallest-string-after-applying-operations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1625-lexicographically-smallest-string-after-applying-operations/) | Medium |
@@ -558,6 +560,7 @@ My LeetCode solutions in C++
 | [0904-fruit-into-baskets](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0961-n-repeated-element-in-size-2n-array/) | Easy |
 | [0966-vowel-spellchecker](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0966-vowel-spellchecker/) | Medium |
+| [1345-jump-game-iv](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1345-jump-game-iv/) | Hard |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1461-check-if-a-string-contains-all-binary-codes-of-size-k/) | Medium |
 | [1488-avoid-flood-in-the-city](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1488-avoid-flood-in-the-city/) | Medium |
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1674-minimum-moves-to-make-array-complementary/) | Medium |
