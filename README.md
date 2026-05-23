@@ -79,6 +79,7 @@ My LeetCode solutions in C++
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1722-minimize-hamming-distance-after-swap-operations/) | Medium |
 | [1727-largest-submatrix-with-rearrangements](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1727-largest-submatrix-with-rearrangements/) | Medium |
 | [1733-minimum-number-of-people-to-teach](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1733-minimum-number-of-people-to-teach/) | Medium |
+| [1752-check-if-array-is-sorted-and-rotated](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [1792-maximum-average-pass-ratio](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1792-maximum-average-pass-ratio/) | Medium |
 | [1848-minimum-distance-to-the-target-element](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1848-minimum-distance-to-the-target-element/) | Easy |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1855-maximum-distance-between-a-pair-of-values/) | Medium |
