@@ -146,6 +146,7 @@ My LeetCode solutions in C++
 | [3070-count-submatrices-with-top-left-element-and-sum-less-than-k](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3070-count-submatrices-with-top-left-element-and-sum-less-than-k/) | Medium |
 | [3074-apple-redistribution-into-boxes](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3074-apple-redistribution-into-boxes/) | Easy |
 | [3075-maximize-happiness-of-selected-children](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3075-maximize-happiness-of-selected-children/) | Medium |
+| [3093-longest-common-suffix-queries](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3093-longest-common-suffix-queries/) | Hard |
 | [3147-taking-maximum-energy-from-the-mystic-dungeon](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3147-taking-maximum-energy-from-the-mystic-dungeon/) | Medium |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3186-maximum-total-damage-with-spell-casting/) | Medium |
 | [3195-find-the-minimum-area-to-cover-all-ones-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3195-find-the-minimum-area-to-cover-all-ones-i/) | Medium |
@@ -1068,6 +1069,7 @@ My LeetCode solutions in C++
 | [2977-minimum-cost-to-convert-string-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2977-minimum-cost-to-convert-string-ii/) | Hard |
 | [3003-maximize-the-number-of-partitions-after-operations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3003-maximize-the-number-of-partitions-after-operations/) | Hard |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3043-find-the-length-of-the-longest-common-prefix/) | Medium |
+| [3093-longest-common-suffix-queries](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3093-longest-common-suffix-queries/) | Hard |
 | [3120-count-the-number-of-special-characters-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3121-count-the-number-of-special-characters-ii/) | Medium |
 | [3136-valid-word](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3136-valid-word/) | Easy |
@@ -1112,6 +1114,7 @@ My LeetCode solutions in C++
 | [2452-words-within-two-edits-of-dictionary](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2452-words-within-two-edits-of-dictionary/) | Medium |
 | [2977-minimum-cost-to-convert-string-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2977-minimum-cost-to-convert-string-ii/) | Hard |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3043-find-the-length-of-the-longest-common-prefix/) | Medium |
+| [3093-longest-common-suffix-queries](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3093-longest-common-suffix-queries/) | Hard |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
