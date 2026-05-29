@@ -157,6 +157,7 @@ My LeetCode solutions in C++
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
 | [3225-maximum-score-from-grid-operations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3225-maximum-score-from-grid-operations/) | Hard |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3296-minimum-number-of-seconds-to-make-mountain-height-zero/) | Medium |
+| [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3300-minimum-element-after-replacement-with-digit-sum/) | Easy |
 | [3314-construct-the-minimum-bitwise-array-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3314-construct-the-minimum-bitwise-array-i/) | Easy |
 | [3315-construct-the-minimum-bitwise-array-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3315-construct-the-minimum-bitwise-array-ii/) | Medium |
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3318-find-x-sum-of-all-k-long-subarrays-i/) | Easy |
@@ -716,6 +717,7 @@ My LeetCode solutions in C++
 | [3100-water-bottles-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3100-water-bottles-ii/) | Medium |
 | [3227-vowels-game-in-a-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3227-vowels-game-in-a-string/) | Medium |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3296-minimum-number-of-seconds-to-make-mountain-height-zero/) | Medium |
+| [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3300-minimum-element-after-replacement-with-digit-sum/) | Easy |
 | [3433-count-mentions-per-user](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3433-count-mentions-per-user/) | Medium |
 | [3464-maximize-the-distance-between-points-on-a-square](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3464-maximize-the-distance-between-points-on-a-square/) | Hard |
 | [3495-minimum-operations-to-make-array-elements-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3495-minimum-operations-to-make-array-elements-zero/) | Hard |
