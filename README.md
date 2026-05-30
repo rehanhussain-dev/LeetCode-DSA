@@ -148,6 +148,7 @@ My LeetCode solutions in C++
 | [3075-maximize-happiness-of-selected-children](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3075-maximize-happiness-of-selected-children/) | Medium |
 | [3093-longest-common-suffix-queries](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3093-longest-common-suffix-queries/) | Hard |
 | [3147-taking-maximum-energy-from-the-mystic-dungeon](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3147-taking-maximum-energy-from-the-mystic-dungeon/) | Medium |
+| [3161-block-placement-queries](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3161-block-placement-queries/) | Hard |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3186-maximum-total-damage-with-spell-casting/) | Medium |
 | [3195-find-the-minimum-area-to-cover-all-ones-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3195-find-the-minimum-area-to-cover-all-ones-i/) | Medium |
 | [3197-find-the-minimum-area-to-cover-all-ones-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3197-find-the-minimum-area-to-cover-all-ones-ii/) | Hard |
@@ -223,6 +224,10 @@ My LeetCode solutions in C++
 | [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/) | Medium |
 | [1980-find-unique-binary-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1980-find-unique-binary-string/) | Medium |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2044-count-number-of-maximum-bitwise-or-subsets/) | Medium |
+## Binary Indexed Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3161-block-placement-queries](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3161-block-placement-queries/) | Hard |
 ## Binary Lifting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -248,6 +253,7 @@ My LeetCode solutions in C++
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
 | [2411-smallest-subarrays-with-maximum-bitwise-or](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2411-smallest-subarrays-with-maximum-bitwise-or/) | Medium |
 | [2540-minimum-common-value](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2540-minimum-common-value/) | Easy |
+| [3161-block-placement-queries](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3161-block-placement-queries/) | Hard |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3186-maximum-total-damage-with-spell-casting/) | Medium |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3296-minimum-number-of-seconds-to-make-mountain-height-zero/) | Medium |
 | [3350-adjacent-increasing-subarrays-detection-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3350-adjacent-increasing-subarrays-detection-ii/) | Medium |
@@ -807,6 +813,7 @@ My LeetCode solutions in C++
 | ------- | ------- |
 | [1912-design-movie-rental-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1912-design-movie-rental-system/) | Hard |
 | [2353-design-a-food-rating-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2353-design-a-food-rating-system/) | Medium |
+| [3161-block-placement-queries](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3161-block-placement-queries/) | Hard |
 | [3408-design-task-manager](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3408-design-task-manager/) | Medium |
 | [3477-fruits-into-baskets-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 | [3479-fruits-into-baskets-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3479-fruits-into-baskets-iii/) | Medium |
@@ -892,6 +899,7 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1622-fancy-sequence](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1622-fancy-sequence/) | Hard |
+| [3161-block-placement-queries](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3161-block-placement-queries/) | Hard |
 | [3454-separate-squares-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3454-separate-squares-ii/) | Hard |
 | [3477-fruits-into-baskets-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 | [3479-fruits-into-baskets-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3479-fruits-into-baskets-iii/) | Medium |
