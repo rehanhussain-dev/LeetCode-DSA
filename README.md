@@ -210,6 +210,7 @@ My LeetCode solutions in C++
 | [3655-xor-after-range-multiplication-queries-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3655-xor-after-range-multiplication-queries-ii/) | Hard |
 | [3660-jump-game-ix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3660-jump-game-ix/) | Medium |
 | [3661-maximum-walls-destroyed-by-robots](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3661-maximum-walls-destroyed-by-robots/) | Hard |
+| [3689-maximum-total-subarray-value-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3689-maximum-total-subarray-value-i/) | Medium |
 | [3719-longest-balanced-subarray-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3719-longest-balanced-subarray-i/) | Medium |
 | [3721-longest-balanced-subarray-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3721-longest-balanced-subarray-ii/) | Hard |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3740-minimum-distance-between-three-equal-elements-i/) | Easy |
@@ -574,6 +575,7 @@ My LeetCode solutions in C++
 | [3600-maximize-spanning-tree-stability-with-upgrades](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3600-maximize-spanning-tree-stability-with-upgrades/) | Hard |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3635-earliest-finish-time-for-land-and-water-rides-ii/) | Medium |
+| [3689-maximum-total-subarray-value-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3689-maximum-total-subarray-value-i/) | Medium |
 ## Hash Function
 | Problem Name | Difficulty |
 | ------- | ------- |
