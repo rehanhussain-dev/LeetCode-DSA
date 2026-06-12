@@ -193,6 +193,7 @@ My LeetCode solutions in C++
 | [3539-find-sum-of-array-product-of-magical-sequences](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3539-find-sum-of-array-product-of-magical-sequences/) | Hard |
 | [3546-equal-sum-grid-partition-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3546-equal-sum-grid-partition-i/) | Medium |
 | [3548-equal-sum-grid-partition-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3548-equal-sum-grid-partition-ii/) | Hard |
+| [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3559-number-of-ways-to-assign-edge-weights-ii/) | Hard |
 | [3562-maximum-profit-from-trading-stocks-with-discounts](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3562-maximum-profit-from-trading-stocks-with-discounts/) | Hard |
 | [3567-minimum-absolute-difference-in-sliding-submatrix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3567-minimum-absolute-difference-in-sliding-submatrix/) | Medium |
 | [3573-best-time-to-buy-and-sell-stock-v](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3573-best-time-to-buy-and-sell-stock-v/) | Medium |
@@ -321,6 +322,7 @@ My LeetCode solutions in C++
 | [3315-construct-the-minimum-bitwise-array-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3315-construct-the-minimum-bitwise-array-ii/) | Medium |
 | [3495-minimum-operations-to-make-array-elements-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3495-minimum-operations-to-make-array-elements-zero/) | Hard |
 | [3539-find-sum-of-array-product-of-magical-sequences](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3539-find-sum-of-array-product-of-magical-sequences/) | Hard |
+| [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3559-number-of-ways-to-assign-edge-weights-ii/) | Hard |
 ## Bitmask
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -398,6 +400,7 @@ My LeetCode solutions in C++
 | [2092-find-all-people-with-secret](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2092-find-all-people-with-secret/) | Hard |
 | [2322-minimum-score-after-removals-on-a-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2322-minimum-score-after-removals-on-a-tree/) | Hard |
 | [3558-number-of-ways-to-assign-edge-weights-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3558-number-of-ways-to-assign-edge-weights-i/) | Medium |
+| [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3559-number-of-ways-to-assign-edge-weights-ii/) | Hard |
 | [3562-maximum-profit-from-trading-stocks-with-discounts](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3562-maximum-profit-from-trading-stocks-with-discounts/) | Hard |
 ## Design
 | Problem Name | Difficulty |
@@ -483,6 +486,7 @@ My LeetCode solutions in C++
 | [3418-maximum-amount-of-money-robot-can-earn](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3418-maximum-amount-of-money-robot-can-earn/) | Medium |
 | [3459-length-of-longest-v-shaped-diagonal-segment](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3459-length-of-longest-v-shaped-diagonal-segment/) | Hard |
 | [3539-find-sum-of-array-product-of-magical-sequences](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3539-find-sum-of-array-product-of-magical-sequences/) | Hard |
+| [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3559-number-of-ways-to-assign-edge-weights-ii/) | Hard |
 | [3562-maximum-profit-from-trading-stocks-with-discounts](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3562-maximum-profit-from-trading-stocks-with-discounts/) | Hard |
 | [3573-best-time-to-buy-and-sell-stock-v](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3573-best-time-to-buy-and-sell-stock-v/) | Medium |
 | [3640-trionic-array-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3640-trionic-array-ii/) | Hard |
@@ -754,6 +758,7 @@ My LeetCode solutions in C++
 | [3516-find-closest-person](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3516-find-closest-person/) | Easy |
 | [3539-find-sum-of-array-product-of-magical-sequences](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3539-find-sum-of-array-product-of-magical-sequences/) | Hard |
 | [3558-number-of-ways-to-assign-edge-weights-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3558-number-of-ways-to-assign-edge-weights-i/) | Medium |
+| [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3559-number-of-ways-to-assign-edge-weights-ii/) | Hard |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3629-minimum-jumps-to-reach-end-via-prime-teleportation/) | Medium |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3751-total-waviness-of-numbers-in-range-i/) | Medium |
 | [3753-total-waviness-of-numbers-in-range-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3753-total-waviness-of-numbers-in-range-ii/) | Hard |
@@ -1146,6 +1151,7 @@ My LeetCode solutions in C++
 | [2196-create-binary-tree-from-descriptions](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
 | [2322-minimum-score-after-removals-on-a-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2322-minimum-score-after-removals-on-a-tree/) | Hard |
 | [3558-number-of-ways-to-assign-edge-weights-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3558-number-of-ways-to-assign-edge-weights-i/) | Medium |
+| [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3559-number-of-ways-to-assign-edge-weights-ii/) | Hard |
 | [3562-maximum-profit-from-trading-stocks-with-discounts](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3562-maximum-profit-from-trading-stocks-with-discounts/) | Hard |
 ## Triangulation
 | Problem Name | Difficulty |
