@@ -219,6 +219,7 @@ My LeetCode solutions in C++
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3741-minimum-distance-between-three-equal-elements-ii/) | Medium |
 | [3742-maximum-path-score-in-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3742-maximum-path-score-in-a-grid/) | Medium |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3761-minimum-absolute-distance-between-mirror-pairs/) | Medium |
+| [3838-weighted-word-mapping](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3838-weighted-word-mapping/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -979,6 +980,7 @@ My LeetCode solutions in C++
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 | [3510-minimum-pair-removal-to-sort-array-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3510-minimum-pair-removal-to-sort-array-ii/) | Hard |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3653-xor-after-range-multiplication-queries-i/) | Medium |
+| [3838-weighted-word-mapping](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3838-weighted-word-mapping/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1130,6 +1132,7 @@ My LeetCode solutions in C++
 | [3606-coupon-code-validator](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3606-coupon-code-validator/) | Easy |
 | [3713-longest-balanced-substring-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3713-longest-balanced-substring-i/) | Medium |
 | [3714-longest-balanced-substring-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3714-longest-balanced-substring-ii/) | Medium |
+| [3838-weighted-word-mapping](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3838-weighted-word-mapping/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
