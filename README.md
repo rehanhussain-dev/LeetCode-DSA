@@ -685,6 +685,7 @@ My LeetCode solutions in C++
 | ------- | ------- |
 | [0061-rotate-list](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0061-rotate-list/) | Medium |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
@@ -1185,6 +1186,7 @@ My LeetCode solutions in C++
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1855-maximum-distance-between-a-pair-of-values/) | Medium |
 | [1861-rotating-the-box](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1861-rotating-the-box/) | Medium |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2110-number-of-smooth-descent-periods-of-a-stock/) | Medium |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [2161-partition-array-according-to-given-pivot](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
