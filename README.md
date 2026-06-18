@@ -732,6 +732,7 @@ My LeetCode solutions in C++
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1304-find-n-unique-integers-sum-up-to-zero/) | Easy |
 | [1317-convert-integer-to-the-sum-of-two-no-zero-integers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1317-convert-integer-to-the-sum-of-two-no-zero-integers/) | Easy |
 | [1323-maximum-69-number](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1323-maximum-69-number/) | Easy |
+| [1344-angle-between-hands-of-a-clock](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1344-angle-between-hands-of-a-clock/) | Medium |
 | [1390-four-divisors](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1390-four-divisors/) | Medium |
 | [1518-water-bottles](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1518-water-bottles/) | Easy |
 | [1622-fancy-sequence](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1622-fancy-sequence/) | Hard |
