@@ -139,6 +139,7 @@ My LeetCode solutions in C++
 | [2751-robot-collisions](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2751-robot-collisions/) | Hard |
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2770-maximum-number-of-jumps-to-reach-the-last-index/) | Medium |
 | [2784-check-if-array-is-good](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2784-check-if-array-is-good/) | Easy |
+| [2812-find-the-safest-path-in-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
 | [2906-construct-product-matrix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2906-construct-product-matrix/) | Medium |
 | [2943-maximize-area-of-square-hole-in-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2943-maximize-area-of-square-hole-in-grid/) | Medium |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
@@ -272,6 +273,7 @@ My LeetCode solutions in C++
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
 | [2411-smallest-subarrays-with-maximum-bitwise-or](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2411-smallest-subarrays-with-maximum-bitwise-or/) | Medium |
 | [2540-minimum-common-value](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2540-minimum-common-value/) | Easy |
+| [2812-find-the-safest-path-in-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
 | [3161-block-placement-queries](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3161-block-placement-queries/) | Hard |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3186-maximum-total-damage-with-spell-casting/) | Medium |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3296-minimum-number-of-seconds-to-make-mountain-height-zero/) | Medium |
@@ -363,6 +365,7 @@ My LeetCode solutions in C++
 | [1625-lexicographically-smallest-string-after-applying-operations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1625-lexicographically-smallest-string-after-applying-operations/) | Medium |
 | [1970-last-day-where-you-can-still-cross](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1970-last-day-where-you-can-still-cross/) | Hard |
 | [2092-find-all-people-with-secret](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2092-find-all-people-with-secret/) | Hard |
+| [2812-find-the-safest-path-in-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3629-minimum-jumps-to-reach-end-via-prime-teleportation/) | Medium |
 ## Combinatorics
 | Problem Name | Difficulty |
@@ -694,6 +697,7 @@ My LeetCode solutions in C++
 | [2163-minimum-difference-in-sums-after-removal-of-elements](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2163-minimum-difference-in-sums-after-removal-of-elements/) | Hard |
 | [2353-design-a-food-rating-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2353-design-a-food-rating-system/) | Medium |
 | [2402-meeting-rooms-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2402-meeting-rooms-iii/) | Hard |
+| [2812-find-the-safest-path-in-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
 | [3013-divide-an-array-into-subarrays-with-minimum-cost-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3013-divide-an-array-into-subarrays-with-minimum-cost-ii/) | Hard |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3296-minimum-number-of-seconds-to-make-mountain-height-zero/) | Medium |
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3318-find-x-sum-of-all-k-long-subarrays-i/) | Easy |
@@ -827,6 +831,7 @@ My LeetCode solutions in C++
 | [1975-maximum-matrix-sum](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1975-maximum-matrix-sum/) | Medium |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2033-minimum-operations-to-make-a-uni-value-grid/) | Medium |
 | [2573-find-the-string-with-lcp](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2573-find-the-string-with-lcp/) | Hard |
+| [2812-find-the-safest-path-in-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
 | [2906-construct-product-matrix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2906-construct-product-matrix/) | Medium |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
 | [3070-count-submatrices-with-top-left-element-and-sum-less-than-k](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3070-count-submatrices-with-top-left-element-and-sum-less-than-k/) | Medium |
@@ -1258,5 +1263,6 @@ My LeetCode solutions in C++
 | [1970-last-day-where-you-can-still-cross](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1970-last-day-where-you-can-still-cross/) | Hard |
 | [2092-find-all-people-with-secret](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2092-find-all-people-with-secret/) | Hard |
 | [2573-find-the-string-with-lcp](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2573-find-the-string-with-lcp/) | Hard |
+| [2812-find-the-safest-path-in-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
 | [3600-maximize-spanning-tree-stability-with-upgrades](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3600-maximize-spanning-tree-stability-with-upgrades/) | Hard |
 <!---LeetCode Topics End-->
