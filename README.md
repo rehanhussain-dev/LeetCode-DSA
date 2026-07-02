@@ -169,6 +169,7 @@ My LeetCode solutions in C++
 | [3212-count-submatrices-with-equal-frequency-of-x-and-y](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3212-count-submatrices-with-equal-frequency-of-x-and-y/) | Medium |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
 | [3225-maximum-score-from-grid-operations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3225-maximum-score-from-grid-operations/) | Hard |
+| [3286-find-a-safe-walk-through-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3286-find-a-safe-walk-through-a-grid/) | Medium |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3296-minimum-number-of-seconds-to-make-mountain-height-zero/) | Medium |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3300-minimum-element-after-replacement-with-digit-sum/) | Easy |
 | [3314-construct-the-minimum-bitwise-array-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3314-construct-the-minimum-bitwise-array-i/) | Easy |
@@ -366,6 +367,7 @@ My LeetCode solutions in C++
 | [1970-last-day-where-you-can-still-cross](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1970-last-day-where-you-can-still-cross/) | Hard |
 | [2092-find-all-people-with-secret](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2092-find-all-people-with-secret/) | Hard |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
+| [3286-find-a-safe-walk-through-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3286-find-a-safe-walk-through-a-grid/) | Medium |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3629-minimum-jumps-to-reach-end-via-prime-teleportation/) | Medium |
 ## Combinatorics
 | Problem Name | Difficulty |
@@ -564,6 +566,7 @@ My LeetCode solutions in C++
 | [2092-find-all-people-with-secret](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2092-find-all-people-with-secret/) | Hard |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2976-minimum-cost-to-convert-string-i/) | Medium |
 | [2977-minimum-cost-to-convert-string-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2977-minimum-cost-to-convert-string-ii/) | Hard |
+| [3286-find-a-safe-walk-through-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3286-find-a-safe-walk-through-a-grid/) | Medium |
 | [3600-maximize-spanning-tree-stability-with-upgrades](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3600-maximize-spanning-tree-stability-with-upgrades/) | Hard |
 | [3650-minimum-cost-path-with-edge-reversals](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3650-minimum-cost-path-with-edge-reversals/) | Medium |
 ## Greatest Common Divisor
@@ -699,6 +702,7 @@ My LeetCode solutions in C++
 | [2402-meeting-rooms-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2402-meeting-rooms-iii/) | Hard |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
 | [3013-divide-an-array-into-subarrays-with-minimum-cost-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3013-divide-an-array-into-subarrays-with-minimum-cost-ii/) | Hard |
+| [3286-find-a-safe-walk-through-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3286-find-a-safe-walk-through-a-grid/) | Medium |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3296-minimum-number-of-seconds-to-make-mountain-height-zero/) | Medium |
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3318-find-x-sum-of-all-k-long-subarrays-i/) | Easy |
 | [3408-design-task-manager](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3408-design-task-manager/) | Medium |
@@ -839,6 +843,7 @@ My LeetCode solutions in C++
 | [3197-find-the-minimum-area-to-cover-all-ones-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3197-find-the-minimum-area-to-cover-all-ones-ii/) | Hard |
 | [3212-count-submatrices-with-equal-frequency-of-x-and-y](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3212-count-submatrices-with-equal-frequency-of-x-and-y/) | Medium |
 | [3225-maximum-score-from-grid-operations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3225-maximum-score-from-grid-operations/) | Hard |
+| [3286-find-a-safe-walk-through-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3286-find-a-safe-walk-through-a-grid/) | Medium |
 | [3363-find-the-maximum-number-of-fruits-collected](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3363-find-the-maximum-number-of-fruits-collected/) | Hard |
 | [3418-maximum-amount-of-money-robot-can-earn](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3418-maximum-amount-of-money-robot-can-earn/) | Medium |
 | [3446-sort-matrix-by-diagonals](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3446-sort-matrix-by-diagonals/) | Medium |
@@ -993,6 +998,7 @@ My LeetCode solutions in C++
 | ------- | ------- |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2976-minimum-cost-to-convert-string-i/) | Medium |
 | [2977-minimum-cost-to-convert-string-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2977-minimum-cost-to-convert-string-ii/) | Hard |
+| [3286-find-a-safe-walk-through-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3286-find-a-safe-walk-through-a-grid/) | Medium |
 | [3650-minimum-cost-path-with-edge-reversals](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3650-minimum-cost-path-with-edge-reversals/) | Medium |
 ## Sieve Theory
 | Problem Name | Difficulty |
