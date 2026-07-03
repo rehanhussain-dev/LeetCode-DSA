@@ -206,6 +206,7 @@ My LeetCode solutions in C++
 | [3567-minimum-absolute-difference-in-sliding-submatrix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3567-minimum-absolute-difference-in-sliding-submatrix/) | Medium |
 | [3573-best-time-to-buy-and-sell-stock-v](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3573-best-time-to-buy-and-sell-stock-v/) | Medium |
 | [3606-coupon-code-validator](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3606-coupon-code-validator/) | Easy |
+| [3620-network-recovery-pathways](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3620-network-recovery-pathways/) | Hard |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3629-minimum-jumps-to-reach-end-via-prime-teleportation/) | Medium |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
 | [3634-minimum-removals-to-balance-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3634-minimum-removals-to-balance-array/) | Medium |
@@ -287,6 +288,7 @@ My LeetCode solutions in C++
 | [3488-closest-equal-element-queries](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3488-closest-equal-element-queries/) | Medium |
 | [3508-implement-router](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3508-implement-router/) | Medium |
 | [3600-maximize-spanning-tree-stability-with-upgrades](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3600-maximize-spanning-tree-stability-with-upgrades/) | Hard |
+| [3620-network-recovery-pathways](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3620-network-recovery-pathways/) | Hard |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
 | [3634-minimum-removals-to-balance-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3634-minimum-removals-to-balance-array/) | Medium |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3635-earliest-finish-time-for-land-and-water-rides-ii/) | Medium |
@@ -511,6 +513,7 @@ My LeetCode solutions in C++
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3559-number-of-ways-to-assign-edge-weights-ii/) | Hard |
 | [3562-maximum-profit-from-trading-stocks-with-discounts](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3562-maximum-profit-from-trading-stocks-with-discounts/) | Hard |
 | [3573-best-time-to-buy-and-sell-stock-v](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3573-best-time-to-buy-and-sell-stock-v/) | Medium |
+| [3620-network-recovery-pathways](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3620-network-recovery-pathways/) | Hard |
 | [3640-trionic-array-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3640-trionic-array-ii/) | Hard |
 | [3651-minimum-cost-path-with-teleportations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3651-minimum-cost-path-with-teleportations/) | Hard |
 | [3660-jump-game-ix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3660-jump-game-ix/) | Medium |
@@ -568,6 +571,7 @@ My LeetCode solutions in C++
 | [2977-minimum-cost-to-convert-string-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2977-minimum-cost-to-convert-string-ii/) | Hard |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3286-find-a-safe-walk-through-a-grid/) | Medium |
 | [3600-maximize-spanning-tree-stability-with-upgrades](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3600-maximize-spanning-tree-stability-with-upgrades/) | Hard |
+| [3620-network-recovery-pathways](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3620-network-recovery-pathways/) | Hard |
 | [3650-minimum-cost-path-with-edge-reversals](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3650-minimum-cost-path-with-edge-reversals/) | Medium |
 ## Greatest Common Divisor
 | Problem Name | Difficulty |
@@ -708,6 +712,7 @@ My LeetCode solutions in C++
 | [3408-design-task-manager](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3408-design-task-manager/) | Medium |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 | [3510-minimum-pair-removal-to-sort-array-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3510-minimum-pair-removal-to-sort-array-ii/) | Hard |
+| [3620-network-recovery-pathways](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3620-network-recovery-pathways/) | Hard |
 | [3650-minimum-cost-path-with-edge-reversals](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3650-minimum-cost-path-with-edge-reversals/) | Medium |
 | [3691-maximum-total-subarray-value-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3691-maximum-total-subarray-value-ii/) | Hard |
 ## Least Common Multiple
@@ -999,6 +1004,7 @@ My LeetCode solutions in C++
 | [2976-minimum-cost-to-convert-string-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2976-minimum-cost-to-convert-string-i/) | Medium |
 | [2977-minimum-cost-to-convert-string-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2977-minimum-cost-to-convert-string-ii/) | Hard |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3286-find-a-safe-walk-through-a-grid/) | Medium |
+| [3620-network-recovery-pathways](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3620-network-recovery-pathways/) | Hard |
 | [3650-minimum-cost-path-with-edge-reversals](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3650-minimum-cost-path-with-edge-reversals/) | Medium |
 ## Sieve Theory
 | Problem Name | Difficulty |
@@ -1207,6 +1213,10 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3454-separate-squares-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3454-separate-squares-ii/) | Hard |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3620-network-recovery-pathways](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3620-network-recovery-pathways/) | Hard |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
