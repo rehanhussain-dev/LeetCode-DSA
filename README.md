@@ -56,6 +56,7 @@ My LeetCode solutions in C++
 | [1233-remove-sub-folders-from-the-filesystem](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1233-remove-sub-folders-from-the-filesystem/) | Medium |
 | [1266-minimum-time-visiting-all-points](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1266-minimum-time-visiting-all-points/) | Easy |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
+| [1288-remove-covered-intervals](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1288-remove-covered-intervals/) | Medium |
 | [1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold/) | Medium |
 | [1301-number-of-paths-with-max-score](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1301-number-of-paths-with-max-score/) | Hard |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1304-find-n-unique-integers-sum-up-to-zero/) | Easy |
@@ -1081,6 +1082,7 @@ My LeetCode solutions in C++
 | [0869-reordered-power-of-2](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0869-reordered-power-of-2/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1200-minimum-absolute-difference](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1200-minimum-absolute-difference/) | Easy |
+| [1288-remove-covered-intervals](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1288-remove-covered-intervals/) | Medium |
 | [1340-jump-game-v](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1340-jump-game-v/) | Hard |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
 | [1665-minimum-initial-energy-to-finish-tasks](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1665-minimum-initial-energy-to-finish-tasks/) | Hard |
