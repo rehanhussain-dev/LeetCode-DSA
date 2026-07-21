@@ -562,6 +562,7 @@ My LeetCode solutions in C++
 | [3027-find-the-number-of-ways-to-place-people-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3027-find-the-number-of-ways-to-place-people-ii/) | Hard |
 | [3197-find-the-minimum-area-to-cover-all-ones-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3197-find-the-minimum-area-to-cover-all-ones-ii/) | Hard |
 | [3480-maximize-subarrays-after-removing-one-conflicting-pair](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3480-maximize-subarrays-after-removing-one-conflicting-pair/) | Hard |
+| [3499-maximize-active-section-with-trade-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3499-maximize-active-section-with-trade-i/) | Medium |
 | [3546-equal-sum-grid-partition-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3546-equal-sum-grid-partition-i/) | Medium |
 | [3548-equal-sum-grid-partition-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3548-equal-sum-grid-partition-ii/) | Hard |
 | [3713-longest-balanced-substring-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3713-longest-balanced-substring-i/) | Medium |
@@ -1264,6 +1265,7 @@ My LeetCode solutions in C++
 | [3330-find-the-original-typed-string-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3330-find-the-original-typed-string-i/) | Easy |
 | [3474-lexicographically-smallest-generated-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3474-lexicographically-smallest-generated-string/) | Hard |
 | [3484-design-spreadsheet](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3484-design-spreadsheet/) | Medium |
+| [3499-maximize-active-section-with-trade-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3499-maximize-active-section-with-trade-i/) | Medium |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 | [3606-coupon-code-validator](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3606-coupon-code-validator/) | Easy |
 | [3612-process-string-with-special-operations-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3612-process-string-with-special-operations-i/) | Medium |
