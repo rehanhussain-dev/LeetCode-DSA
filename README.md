@@ -201,6 +201,7 @@ My LeetCode solutions in C++
 | [3488-closest-equal-element-queries](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3488-closest-equal-element-queries/) | Medium |
 | [3494-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3494-find-the-minimum-amount-of-time-to-brew-potions/) | Medium |
 | [3495-minimum-operations-to-make-array-elements-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3495-minimum-operations-to-make-array-elements-zero/) | Hard |
+| [3501-maximize-active-section-with-trade-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 | [3508-implement-router](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3508-implement-router/) | Medium |
 | [3510-minimum-pair-removal-to-sort-array-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3510-minimum-pair-removal-to-sort-array-ii/) | Hard |
@@ -297,6 +298,7 @@ My LeetCode solutions in C++
 | [3477-fruits-into-baskets-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 | [3479-fruits-into-baskets-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3479-fruits-into-baskets-iii/) | Medium |
 | [3488-closest-equal-element-queries](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3488-closest-equal-element-queries/) | Medium |
+| [3501-maximize-active-section-with-trade-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 | [3508-implement-router](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3508-implement-router/) | Medium |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3532-path-existence-queries-in-a-graph-i/) | Medium |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
@@ -1053,6 +1055,7 @@ My LeetCode solutions in C++
 | [3477-fruits-into-baskets-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 | [3479-fruits-into-baskets-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3479-fruits-into-baskets-iii/) | Medium |
 | [3480-maximize-subarrays-after-removing-one-conflicting-pair](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3480-maximize-subarrays-after-removing-one-conflicting-pair/) | Hard |
+| [3501-maximize-active-section-with-trade-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 | [3691-maximum-total-subarray-value-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3691-maximum-total-subarray-value-ii/) | Hard |
 | [3719-longest-balanced-subarray-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3719-longest-balanced-subarray-i/) | Medium |
 | [3721-longest-balanced-subarray-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3721-longest-balanced-subarray-ii/) | Hard |
@@ -1266,6 +1269,7 @@ My LeetCode solutions in C++
 | [3474-lexicographically-smallest-generated-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3474-lexicographically-smallest-generated-string/) | Hard |
 | [3484-design-spreadsheet](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3484-design-spreadsheet/) | Medium |
 | [3499-maximize-active-section-with-trade-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3499-maximize-active-section-with-trade-i/) | Medium |
+| [3501-maximize-active-section-with-trade-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 | [3606-coupon-code-validator](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3606-coupon-code-validator/) | Easy |
 | [3612-process-string-with-special-operations-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3612-process-string-with-special-operations-i/) | Medium |
