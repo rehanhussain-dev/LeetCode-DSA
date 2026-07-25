@@ -855,6 +855,7 @@ My LeetCode solutions in C++
 | [3513-number-of-unique-xor-triplets-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3513-number-of-unique-xor-triplets-i/) | Medium |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3514-number-of-unique-xor-triplets-ii/) | Medium |
 | [3516-find-closest-person](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3516-find-closest-person/) | Easy |
+| [3536-maximum-product-of-two-digits](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3536-maximum-product-of-two-digits/) | Easy |
 | [3539-find-sum-of-array-product-of-magical-sequences](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3539-find-sum-of-array-product-of-magical-sequences/) | Hard |
 | [3558-number-of-ways-to-assign-edge-weights-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3558-number-of-ways-to-assign-edge-weights-i/) | Medium |
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3559-number-of-ways-to-assign-edge-weights-ii/) | Hard |
@@ -1186,6 +1187,7 @@ My LeetCode solutions in C++
 | [3464-maximize-the-distance-between-points-on-a-square](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3464-maximize-the-distance-between-points-on-a-square/) | Hard |
 | [3531-count-covered-buildings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3531-count-covered-buildings/) | Medium |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
+| [3536-maximum-product-of-two-digits](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3536-maximum-product-of-two-digits/) | Easy |
 | [3567-minimum-absolute-difference-in-sliding-submatrix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3567-minimum-absolute-difference-in-sliding-submatrix/) | Medium |
 | [3606-coupon-code-validator](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3606-coupon-code-validator/) | Easy |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
