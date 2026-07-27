@@ -72,6 +72,7 @@ My LeetCode solutions in C++
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1391-check-if-there-is-a-valid-path-in-a-grid/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 | [1458-max-dot-product-of-two-subsequences](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1458-max-dot-product-of-two-subsequences/) | Hard |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1488-avoid-flood-in-the-city](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1488-avoid-flood-in-the-city/) | Medium |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium |
 | [1504-count-submatrices-with-all-ones](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1504-count-submatrices-with-all-ones/) | Medium |
@@ -747,6 +748,7 @@ My LeetCode solutions in C++
 | ------- | ------- |
 | [0407-trapping-rain-water-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0407-trapping-rain-water-ii/) | Hard |
 | [0778-swim-in-rising-water](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0778-swim-in-rising-water/) | Hard |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1488-avoid-flood-in-the-city](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1488-avoid-flood-in-the-city/) | Medium |
 | [1792-maximum-average-pass-ratio](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1792-maximum-average-pass-ratio/) | Medium |
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1878-get-biggest-three-rhombus-sums-in-a-grid/) | Medium |
@@ -1155,6 +1157,7 @@ My LeetCode solutions in C++
 | [1331-rank-transform-of-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1340-jump-game-v](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1340-jump-game-v/) | Hard |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1665-minimum-initial-energy-to-finish-tasks](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1665-minimum-initial-energy-to-finish-tasks/) | Hard |
 | [1727-largest-submatrix-with-rearrangements](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1727-largest-submatrix-with-rearrangements/) | Medium |
 | [1833-maximum-ice-cream-bars](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1833-maximum-ice-cream-bars/) | Medium |
