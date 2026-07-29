@@ -400,6 +400,7 @@ My LeetCode solutions in C++
 | ------- | ------- |
 | [2221-find-triangular-sum-of-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [3312-sorted-gcd-pair-queries](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
+| [3518-smallest-palindromic-rearrangement-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3518-smallest-palindromic-rearrangement-ii/) | Hard |
 | [3539-find-sum-of-array-product-of-magical-sequences](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3539-find-sum-of-array-product-of-magical-sequences/) | Hard |
 ## Counting
 | Problem Name | Difficulty |
@@ -411,6 +412,7 @@ My LeetCode solutions in C++
 | [3005-count-elements-with-maximum-frequency](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3186-maximum-total-damage-with-spell-casting/) | Medium |
 | [3312-sorted-gcd-pair-queries](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
+| [3518-smallest-palindromic-rearrangement-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3518-smallest-palindromic-rearrangement-ii/) | Hard |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 | [3713-longest-balanced-substring-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3713-longest-balanced-substring-i/) | Medium |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
@@ -729,6 +731,7 @@ My LeetCode solutions in C++
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 | [3508-implement-router](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3508-implement-router/) | Medium |
 | [3510-minimum-pair-removal-to-sort-array-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3510-minimum-pair-removal-to-sort-array-ii/) | Hard |
+| [3518-smallest-palindromic-rearrangement-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3518-smallest-palindromic-rearrangement-ii/) | Hard |
 | [3531-count-covered-buildings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3531-count-covered-buildings/) | Medium |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3532-path-existence-queries-in-a-graph-i/) | Medium |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
@@ -860,6 +863,7 @@ My LeetCode solutions in C++
 | [3513-number-of-unique-xor-triplets-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3513-number-of-unique-xor-triplets-i/) | Medium |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3514-number-of-unique-xor-triplets-ii/) | Medium |
 | [3516-find-closest-person](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3516-find-closest-person/) | Easy |
+| [3518-smallest-palindromic-rearrangement-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3518-smallest-palindromic-rearrangement-ii/) | Hard |
 | [3536-maximum-product-of-two-digits](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3536-maximum-product-of-two-digits/) | Easy |
 | [3539-find-sum-of-array-product-of-magical-sequences](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3539-find-sum-of-array-product-of-magical-sequences/) | Hard |
 | [3558-number-of-ways-to-assign-edge-weights-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3558-number-of-ways-to-assign-edge-weights-i/) | Medium |
@@ -1288,6 +1292,7 @@ My LeetCode solutions in C++
 | [3499-maximize-active-section-with-trade-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3499-maximize-active-section-with-trade-i/) | Medium |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
+| [3518-smallest-palindromic-rearrangement-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3518-smallest-palindromic-rearrangement-ii/) | Hard |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 | [3606-coupon-code-validator](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3606-coupon-code-validator/) | Easy |
 | [3612-process-string-with-special-operations-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3612-process-string-with-special-operations-i/) | Medium |
