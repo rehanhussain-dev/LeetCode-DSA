@@ -44,6 +44,7 @@ My LeetCode solutions in C++
 | [0840-magic-squares-in-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0840-magic-squares-in-grid/) | Medium |
 | [0874-walking-robot-simulation](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0874-walking-robot-simulation/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0875-koko-eating-bananas/) | Medium |
+| [0877-stone-game](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0877-stone-game/) | Medium |
 | [0898-bitwise-ors-of-subarrays](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0898-bitwise-ors-of-subarrays/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0944-delete-columns-to-make-sorted](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0944-delete-columns-to-make-sorted/) | Easy |
@@ -508,6 +509,7 @@ My LeetCode solutions in C++
 | [0799-champagne-tower](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0799-champagne-tower/) | Medium |
 | [0808-soup-servings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0808-soup-servings/) | Medium |
 | [0837-new-21-game](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0837-new-21-game/) | Medium |
+| [0877-stone-game](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0877-stone-game/) | Medium |
 | [0898-bitwise-ors-of-subarrays](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0898-bitwise-ors-of-subarrays/) | Medium |
 | [0960-delete-columns-to-make-sorted-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0960-delete-columns-to-make-sorted-iii/) | Hard |
 | [1039-minimum-score-triangulation-of-polygon](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1039-minimum-score-triangulation-of-polygon/) | Medium |
@@ -596,6 +598,7 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0486-predict-the-winner](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0486-predict-the-winner/) | Medium |
+| [0877-stone-game](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0877-stone-game/) | Medium |
 | [3227-vowels-game-in-a-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3227-vowels-game-in-a-string/) | Medium |
 ## Geometry
 | Problem Name | Difficulty |
@@ -831,6 +834,7 @@ My LeetCode solutions in C++
 | [0837-new-21-game](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0837-new-21-game/) | Medium |
 | [0840-magic-squares-in-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0840-magic-squares-in-grid/) | Medium |
 | [0869-reordered-power-of-2](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0869-reordered-power-of-2/) | Medium |
+| [0877-stone-game](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0877-stone-game/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1266-minimum-time-visiting-all-points](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1266-minimum-time-visiting-all-points/) | Easy |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
@@ -955,6 +959,7 @@ My LeetCode solutions in C++
 | ------- | ------- |
 | [0486-predict-the-winner](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0486-predict-the-winner/) | Medium |
 | [0778-swim-in-rising-water](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0778-swim-in-rising-water/) | Hard |
+| [0877-stone-game](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0877-stone-game/) | Medium |
 ## Minimum Spanning Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1401,4 +1406,5 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0486-predict-the-winner](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0486-predict-the-winner/) | Medium |
+| [0877-stone-game](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0877-stone-game/) | Medium |
 <!---LeetCode Topics End-->
