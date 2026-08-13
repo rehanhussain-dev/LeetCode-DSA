@@ -125,6 +125,7 @@ My LeetCode solutions in C++
 | [2196-create-binary-tree-from-descriptions](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
 | [2197-replace-non-coprime-numbers-in-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2197-replace-non-coprime-numbers-in-array/) | Hard |
 | [2210-count-hills-and-valleys-in-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2210-count-hills-and-valleys-in-an-array/) | Easy |
+| [2213-longest-substring-of-one-repeating-character](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2221-find-triangular-sum-of-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
@@ -1023,6 +1024,7 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1912-design-movie-rental-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1912-design-movie-rental-system/) | Hard |
+| [2213-longest-substring-of-one-repeating-character](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2353-design-a-food-rating-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2353-design-a-food-rating-system/) | Medium |
 | [3161-block-placement-queries](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3161-block-placement-queries/) | Hard |
 | [3408-design-task-manager](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3408-design-task-manager/) | Medium |
@@ -1119,6 +1121,7 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1622-fancy-sequence](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1622-fancy-sequence/) | Hard |
+| [2213-longest-substring-of-one-repeating-character](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [3161-block-placement-queries](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3161-block-placement-queries/) | Hard |
 | [3454-separate-squares-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3454-separate-squares-ii/) | Hard |
 | [3477-fruits-into-baskets-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3477-fruits-into-baskets-ii/) | Easy |
@@ -1326,6 +1329,7 @@ My LeetCode solutions in C++
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [1980-find-unique-binary-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1980-find-unique-binary-string/) | Medium |
 | [2075-decode-the-slanted-ciphertext](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2075-decode-the-slanted-ciphertext/) | Medium |
+| [2213-longest-substring-of-one-repeating-character](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2264-largest-3-same-digit-number-in-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2264-largest-3-same-digit-number-in-string/) | Easy |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 | [2353-design-a-food-rating-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2353-design-a-food-rating-system/) | Medium |
