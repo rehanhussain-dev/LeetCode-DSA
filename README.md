@@ -112,6 +112,7 @@ My LeetCode solutions in C++
 | [1979-find-greatest-common-divisor-of-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [1980-find-unique-binary-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1980-find-unique-binary-string/) | Medium |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1984-minimum-difference-between-highest-and-lowest-of-k-scores/) | Easy |
+| [2029-stone-game-ix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2029-stone-game-ix/) | Medium |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2033-minimum-operations-to-make-a-uni-value-grid/) | Medium |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2044-count-number-of-maximum-bitwise-or-subsets/) | Medium |
 | [2054-two-best-non-overlapping-events](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2054-two-best-non-overlapping-events/) | Medium |
@@ -420,6 +421,7 @@ My LeetCode solutions in C++
 | [0869-reordered-power-of-2](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0869-reordered-power-of-2/) | Medium |
 | [1189-maximum-number-of-balloons](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
+| [2029-stone-game-ix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2029-stone-game-ix/) | Medium |
 | [2833-furthest-point-from-origin](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2833-furthest-point-from-origin/) | Easy |
 | [3005-count-elements-with-maximum-frequency](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
@@ -618,6 +620,7 @@ My LeetCode solutions in C++
 | [1140-stone-game-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1140-stone-game-ii/) | Medium |
 | [1406-stone-game-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1406-stone-game-iii/) | Hard |
 | [1510-stone-game-iv](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1510-stone-game-iv/) | Hard |
+| [2029-stone-game-ix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2029-stone-game-ix/) | Medium |
 | [3227-vowels-game-in-a-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3227-vowels-game-in-a-string/) | Medium |
 ## Geometry
 | Problem Name | Difficulty |
@@ -676,6 +679,7 @@ My LeetCode solutions in C++
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1846-maximum-element-after-decreasing-and-rearranging/) | Medium |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
 | [1975-maximum-matrix-sum](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1975-maximum-matrix-sum/) | Medium |
+| [2029-stone-game-ix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2029-stone-game-ix/) | Medium |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2078-two-furthest-houses-with-different-colors/) | Easy |
 | [2126-destroying-asteroids](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2126-destroying-asteroids/) | Medium |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
@@ -881,6 +885,7 @@ My LeetCode solutions in C++
 | [1922-count-good-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1922-count-good-numbers/) | Medium |
 | [1925-count-square-sum-triples](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1925-count-square-sum-triples/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
+| [2029-stone-game-ix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2029-stone-game-ix/) | Medium |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2033-minimum-operations-to-make-a-uni-value-grid/) | Medium |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2110-number-of-smooth-descent-periods-of-a-stock/) | Medium |
 | [2197-replace-non-coprime-numbers-in-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2197-replace-non-coprime-numbers-in-array/) | Hard |
@@ -994,6 +999,7 @@ My LeetCode solutions in C++
 | [1140-stone-game-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1140-stone-game-ii/) | Medium |
 | [1406-stone-game-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1406-stone-game-iii/) | Hard |
 | [1510-stone-game-iv](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1510-stone-game-iv/) | Hard |
+| [2029-stone-game-ix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2029-stone-game-ix/) | Medium |
 ## Minimum Spanning Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1010,6 +1016,7 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1510-stone-game-iv](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1510-stone-game-iv/) | Hard |
+| [2029-stone-game-ix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2029-stone-game-ix/) | Medium |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1465,4 +1472,5 @@ My LeetCode solutions in C++
 | [1140-stone-game-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1140-stone-game-ii/) | Medium |
 | [1406-stone-game-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1406-stone-game-iii/) | Hard |
 | [1510-stone-game-iv](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1510-stone-game-iv/) | Hard |
+| [2029-stone-game-ix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2029-stone-game-ix/) | Medium |
 <!---LeetCode Topics End-->
