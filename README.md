@@ -413,6 +413,7 @@ My LeetCode solutions in C++
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0062-unique-paths](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0062-unique-paths/) | Medium |
 | [2221-find-triangular-sum-of-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [3312-sorted-gcd-pair-queries](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3518-smallest-palindromic-rearrangement-ii/) | Hard |
@@ -514,6 +515,7 @@ My LeetCode solutions in C++
 | [0005-longest-palindromic-substring](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0022-generate-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0022-generate-parentheses/) | Medium |
 | [0042-trapping-rain-water](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0042-trapping-rain-water/) | Hard |
+| [0062-unique-paths](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0062-unique-paths/) | Medium |
 | [0064-minimum-path-sum](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0064-minimum-path-sum/) | Medium |
 | [0085-maximal-rectangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0085-maximal-rectangle/) | Hard |
 | [0118-pascals-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0118-pascals-triangle/) | Easy |
@@ -853,6 +855,7 @@ My LeetCode solutions in C++
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0013-roman-to-integer/) | Easy |
 | [0048-rotate-image](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0048-rotate-image/) | Medium |
+| [0062-unique-paths](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0062-unique-paths/) | Medium |
 | [0066-plus-one](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0066-plus-one/) | Easy |
 | [0067-add-binary](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0067-add-binary/) | Medium |
 | [0166-fraction-to-recurring-decimal](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0166-fraction-to-recurring-decimal/) | Medium |
