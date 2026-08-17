@@ -82,6 +82,7 @@ My LeetCode solutions in C++
 | [1504-count-submatrices-with-all-ones](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1504-count-submatrices-with-all-ones/) | Medium |
 | [1536-minimum-swaps-to-arrange-a-binary-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1536-minimum-swaps-to-arrange-a-binary-grid/) | Medium |
 | [1559-detect-cycles-in-2d-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1559-detect-cycles-in-2d-grid/) | Medium |
+| [1563-stone-game-v](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1563-stone-game-v/) | Hard |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1582-special-positions-in-a-binary-matrix/) | Easy |
 | [1594-maximum-non-negative-product-in-a-matrix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1594-maximum-non-negative-product-in-a-matrix/) | Medium |
 | [1665-minimum-initial-energy-to-finish-tasks](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1665-minimum-initial-energy-to-finish-tasks/) | Hard |
@@ -537,6 +538,7 @@ My LeetCode solutions in C++
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium |
 | [1504-count-submatrices-with-all-ones](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1504-count-submatrices-with-all-ones/) | Medium |
 | [1510-stone-game-iv](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1510-stone-game-iv/) | Hard |
+| [1563-stone-game-v](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1563-stone-game-v/) | Hard |
 | [1594-maximum-non-negative-product-in-a-matrix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1594-maximum-non-negative-product-in-a-matrix/) | Medium |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1653-minimum-deletions-to-make-string-balanced/) | Medium |
 | [1871-jump-game-vii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1871-jump-game-vii/) | Medium |
@@ -620,6 +622,7 @@ My LeetCode solutions in C++
 | [1140-stone-game-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1140-stone-game-ii/) | Medium |
 | [1406-stone-game-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1406-stone-game-iii/) | Hard |
 | [1510-stone-game-iv](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1510-stone-game-iv/) | Hard |
+| [1563-stone-game-v](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1563-stone-game-v/) | Hard |
 | [2029-stone-game-ix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2029-stone-game-ix/) | Medium |
 | [3227-vowels-game-in-a-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3227-vowels-game-in-a-string/) | Medium |
 ## Geometry
@@ -877,6 +880,7 @@ My LeetCode solutions in C++
 | [1406-stone-game-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1406-stone-game-iii/) | Hard |
 | [1510-stone-game-iv](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1510-stone-game-iv/) | Hard |
 | [1518-water-bottles](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1518-water-bottles/) | Easy |
+| [1563-stone-game-v](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1563-stone-game-v/) | Hard |
 | [1622-fancy-sequence](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1622-fancy-sequence/) | Hard |
 | [1680-concatenation-of-consecutive-binary-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1680-concatenation-of-consecutive-binary-numbers/) | Medium |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1716-calculate-money-in-leetcode-bank/) | Easy |
