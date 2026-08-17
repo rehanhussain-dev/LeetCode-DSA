@@ -22,6 +22,7 @@ My LeetCode solutions in C++
 | [0042-trapping-rain-water](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0042-trapping-rain-water/) | Hard |
 | [0048-rotate-image](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0048-rotate-image/) | Medium |
 | [0051-n-queens](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0051-n-queens/) | Hard |
+| [0064-minimum-path-sum](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0064-minimum-path-sum/) | Medium |
 | [0066-plus-one](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0066-plus-one/) | Easy |
 | [0078-subsets](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0078-subsets/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
@@ -513,6 +514,7 @@ My LeetCode solutions in C++
 | [0005-longest-palindromic-substring](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0022-generate-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0022-generate-parentheses/) | Medium |
 | [0042-trapping-rain-water](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0042-trapping-rain-water/) | Hard |
+| [0064-minimum-path-sum](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0064-minimum-path-sum/) | Medium |
 | [0085-maximal-rectangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0085-maximal-rectangle/) | Hard |
 | [0118-pascals-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0118-pascals-triangle/) | Easy |
 | [0120-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0120-triangle/) | Medium |
@@ -937,6 +939,7 @@ My LeetCode solutions in C++
 | [0036-valid-sudoku](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0036-valid-sudoku/) | Medium |
 | [0037-sudoku-solver](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0037-sudoku-solver/) | Hard |
 | [0048-rotate-image](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0048-rotate-image/) | Medium |
+| [0064-minimum-path-sum](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0064-minimum-path-sum/) | Medium |
 | [0085-maximal-rectangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0085-maximal-rectangle/) | Hard |
 | [0407-trapping-rain-water-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0407-trapping-rain-water-ii/) | Hard |
 | [0417-pacific-atlantic-water-flow](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
