@@ -32,6 +32,7 @@ My LeetCode solutions in C++
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
 | [0198-house-robber](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0198-house-robber/) | Medium |
+| [0213-house-robber-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0213-house-robber-ii/) | Medium |
 | [0396-rotate-function](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0396-rotate-function/) | Medium |
 | [0407-trapping-rain-water-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0407-trapping-rain-water-ii/) | Hard |
 | [0417-pacific-atlantic-water-flow](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
@@ -523,6 +524,7 @@ My LeetCode solutions in C++
 | [0118-pascals-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0118-pascals-triangle/) | Easy |
 | [0120-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0120-triangle/) | Medium |
 | [0198-house-robber](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0198-house-robber/) | Medium |
+| [0213-house-robber-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0213-house-robber-ii/) | Medium |
 | [0396-rotate-function](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0396-rotate-function/) | Medium |
 | [0486-predict-the-winner](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0486-predict-the-winner/) | Medium |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0712-minimum-ascii-delete-sum-for-two-strings/) | Medium |
