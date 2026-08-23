@@ -640,6 +640,7 @@ My LeetCode solutions in C++
 | [1406-stone-game-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1406-stone-game-iii/) | Hard |
 | [1510-stone-game-iv](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1510-stone-game-iv/) | Hard |
 | [1563-stone-game-v](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1563-stone-game-v/) | Hard |
+| [1927-sum-game](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1927-sum-game/) | Medium |
 | [2029-stone-game-ix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2029-stone-game-ix/) | Medium |
 | [3227-vowels-game-in-a-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3227-vowels-game-in-a-string/) | Medium |
 ## Geometry
@@ -699,6 +700,7 @@ My LeetCode solutions in C++
 | [1833-maximum-ice-cream-bars](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1833-maximum-ice-cream-bars/) | Medium |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1846-maximum-element-after-decreasing-and-rearranging/) | Medium |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
+| [1927-sum-game](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1927-sum-game/) | Medium |
 | [1975-maximum-matrix-sum](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1975-maximum-matrix-sum/) | Medium |
 | [2029-stone-game-ix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2029-stone-game-ix/) | Medium |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2078-two-furthest-houses-with-different-colors/) | Easy |
@@ -909,6 +911,7 @@ My LeetCode solutions in C++
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1878-get-biggest-three-rhombus-sums-in-a-grid/) | Medium |
 | [1922-count-good-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1922-count-good-numbers/) | Medium |
 | [1925-count-square-sum-triples](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1925-count-square-sum-triples/) | Easy |
+| [1927-sum-game](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1927-sum-game/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2029-stone-game-ix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2029-stone-game-ix/) | Medium |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2033-minimum-operations-to-make-a-uni-value-grid/) | Medium |
@@ -1365,6 +1368,7 @@ My LeetCode solutions in C++
 | [1784-check-if-binary-string-has-at-most-one-segment-of-ones](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1784-check-if-binary-string-has-at-most-one-segment-of-ones/) | Easy |
 | [1871-jump-game-vii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1871-jump-game-vii/) | Medium |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1888-minimum-number-of-flips-to-make-the-binary-string-alternating/) | Medium |
+| [1927-sum-game](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1927-sum-game/) | Medium |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1935-maximum-number-of-words-you-can-type/) | Easy |
 | [1948-delete-duplicate-folders-in-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1948-delete-duplicate-folders-in-system/) | Hard |
 | [1957-delete-characters-to-make-fancy-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1957-delete-characters-to-make-fancy-string/) | Easy |
