@@ -445,6 +445,7 @@ My LeetCode solutions in C++
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3518-smallest-palindromic-rearrangement-ii/) | Hard |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 | [3713-longest-balanced-substring-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3713-longest-balanced-substring-i/) | Medium |
+| [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
 ## Counting Sort
 | Problem Name | Difficulty |
@@ -623,6 +624,7 @@ My LeetCode solutions in C++
 | [3546-equal-sum-grid-partition-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3546-equal-sum-grid-partition-i/) | Medium |
 | [3548-equal-sum-grid-partition-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3548-equal-sum-grid-partition-ii/) | Hard |
 | [3713-longest-balanced-substring-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3713-longest-balanced-substring-i/) | Medium |
+| [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3751-total-waviness-of-numbers-in-range-i/) | Medium |
 ## Euclidean Algorithm
 | Problem Name | Difficulty |
@@ -729,6 +731,7 @@ My LeetCode solutions in C++
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3635-earliest-finish-time-for-land-and-water-rides-ii/) | Medium |
 | [3689-maximum-total-subarray-value-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3689-maximum-total-subarray-value-i/) | Medium |
 | [3691-maximum-total-subarray-value-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3691-maximum-total-subarray-value-ii/) | Hard |
+| [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 ## Hash Function
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -810,6 +813,7 @@ My LeetCode solutions in C++
 | [3714-longest-balanced-substring-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3714-longest-balanced-substring-ii/) | Medium |
 | [3718-smallest-missing-multiple-of-k](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3719-longest-balanced-subarray-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3719-longest-balanced-subarray-i/) | Medium |
+| [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3721-longest-balanced-subarray-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3721-longest-balanced-subarray-ii/) | Hard |
 | [3731-find-missing-elements](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3731-find-missing-elements/) | Easy |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
@@ -1424,6 +1428,7 @@ My LeetCode solutions in C++
 | [3614-process-string-with-special-operations-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3614-process-string-with-special-operations-ii/) | Hard |
 | [3713-longest-balanced-substring-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3713-longest-balanced-substring-i/) | Medium |
 | [3714-longest-balanced-substring-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3714-longest-balanced-substring-ii/) | Medium |
+| [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3838-weighted-word-mapping/) | Easy |
 ## String Matching
