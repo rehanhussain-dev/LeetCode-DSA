@@ -123,6 +123,7 @@ My LeetCode solutions in C++
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2044-count-number-of-maximum-bitwise-or-subsets/) | Medium |
 | [2054-two-best-non-overlapping-events](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2054-two-best-non-overlapping-events/) | Medium |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2078-two-furthest-houses-with-different-colors/) | Easy |
+| [2091-removing-minimum-and-maximum-from-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2106-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2106-maximum-fruits-harvested-after-at-most-k-steps/) | Hard |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2110-number-of-smooth-descent-periods-of-a-stock/) | Medium |
 | [2126-destroying-asteroids](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2126-destroying-asteroids/) | Medium |
@@ -712,6 +713,7 @@ My LeetCode solutions in C++
 | [1975-maximum-matrix-sum](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1975-maximum-matrix-sum/) | Medium |
 | [2029-stone-game-ix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2029-stone-game-ix/) | Medium |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2078-two-furthest-houses-with-different-colors/) | Easy |
+| [2091-removing-minimum-and-maximum-from-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2126-destroying-asteroids](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2126-destroying-asteroids/) | Medium |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2410-maximum-matching-of-players-with-trainers/) | Medium |
