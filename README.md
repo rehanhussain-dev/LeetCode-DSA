@@ -272,6 +272,7 @@ My LeetCode solutions in C++
 | [3875-construct-uniform-parity-array-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3903-smallest-stable-index-i/) | Easy |
+| [3904-smallest-stable-index-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3904-smallest-stable-index-ii/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1152,6 +1153,7 @@ My LeetCode solutions in C++
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3739-count-subarrays-with-majority-element-ii/) | Hard |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3903-smallest-stable-index-i/) | Easy |
+| [3904-smallest-stable-index-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3904-smallest-stable-index-ii/) | Medium |
 ## Prime Factorization
 | Problem Name | Difficulty |
 | ------- | ------- |
