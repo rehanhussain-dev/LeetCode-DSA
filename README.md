@@ -541,6 +541,7 @@ My LeetCode solutions in C++
 | [0064-minimum-path-sum](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0064-minimum-path-sum/) | Medium |
 | [0072-edit-distance](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0072-edit-distance/) | Medium |
 | [0085-maximal-rectangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0085-maximal-rectangle/) | Hard |
+| [0115-distinct-subsequences](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0115-distinct-subsequences/) | Hard |
 | [0118-pascals-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0118-pascals-triangle/) | Easy |
 | [0120-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0120-triangle/) | Medium |
 | [0198-house-robber](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0198-house-robber/) | Medium |
@@ -1371,6 +1372,7 @@ My LeetCode solutions in C++
 | [0022-generate-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0022-generate-parentheses/) | Medium |
 | [0067-add-binary](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0067-add-binary/) | Medium |
 | [0072-edit-distance](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0072-edit-distance/) | Medium |
+| [0115-distinct-subsequences](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0115-distinct-subsequences/) | Hard |
 | [0165-compare-version-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0165-compare-version-numbers/) | Medium |
 | [0166-fraction-to-recurring-decimal](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0166-fraction-to-recurring-decimal/) | Medium |
 | [0657-robot-return-to-origin](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0657-robot-return-to-origin/) | Easy |
