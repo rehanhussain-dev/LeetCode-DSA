@@ -555,6 +555,7 @@ My LeetCode solutions in C++
 | [0837-new-21-game](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0837-new-21-game/) | Medium |
 | [0877-stone-game](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0877-stone-game/) | Medium |
 | [0898-bitwise-ors-of-subarrays](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0898-bitwise-ors-of-subarrays/) | Medium |
+| [0940-distinct-subsequences-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0940-distinct-subsequences-ii/) | Hard |
 | [0960-delete-columns-to-make-sorted-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0960-delete-columns-to-make-sorted-iii/) | Hard |
 | [1039-minimum-score-triangulation-of-polygon](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1039-minimum-score-triangulation-of-polygon/) | Medium |
 | [1140-stone-game-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1140-stone-game-ii/) | Medium |
@@ -1381,6 +1382,7 @@ My LeetCode solutions in C++
 | [0756-pyramid-transition-matrix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0756-pyramid-transition-matrix/) | Medium |
 | [0761-special-binary-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0761-special-binary-string/) | Hard |
 | [0796-rotate-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0796-rotate-string/) | Easy |
+| [0940-distinct-subsequences-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0940-distinct-subsequences-ii/) | Hard |
 | [0944-delete-columns-to-make-sorted](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0944-delete-columns-to-make-sorted/) | Easy |
 | [0955-delete-columns-to-make-sorted-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0955-delete-columns-to-make-sorted-ii/) | Medium |
 | [0960-delete-columns-to-make-sorted-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0960-delete-columns-to-make-sorted-iii/) | Hard |
