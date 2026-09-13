@@ -44,6 +44,7 @@ My LeetCode solutions in C++
 | [0744-find-smallest-letter-greater-than-target](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0778-swim-in-rising-water](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0778-swim-in-rising-water/) | Hard |
 | [0812-largest-triangle-area](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0812-largest-triangle-area/) | Easy |
+| [0835-image-overlap](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0835-image-overlap/) | Medium |
 | [0840-magic-squares-in-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0840-magic-squares-in-grid/) | Medium |
 | [0874-walking-robot-simulation](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0874-walking-robot-simulation/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0875-koko-eating-bananas/) | Medium |
@@ -1006,6 +1007,7 @@ My LeetCode solutions in C++
 | [0417-pacific-atlantic-water-flow](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
 | [0498-diagonal-traverse](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0498-diagonal-traverse/) | Medium |
 | [0778-swim-in-rising-water](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0778-swim-in-rising-water/) | Hard |
+| [0835-image-overlap](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0835-image-overlap/) | Medium |
 | [0840-magic-squares-in-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0840-magic-squares-in-grid/) | Medium |
 | [1260-shift-2d-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1260-shift-2d-grid/) | Easy |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
