@@ -439,6 +439,7 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0062-unique-paths](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0062-unique-paths/) | Medium |
+| [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1621-number-of-sets-of-k-non-overlapping-line-segments/) | Medium |
 | [2221-find-triangular-sum-of-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3116-kth-smallest-amount-with-single-denomination-combination/) | Hard |
 | [3312-sorted-gcd-pair-queries](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
@@ -577,6 +578,7 @@ My LeetCode solutions in C++
 | [1510-stone-game-iv](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1510-stone-game-iv/) | Hard |
 | [1563-stone-game-v](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1563-stone-game-v/) | Hard |
 | [1594-maximum-non-negative-product-in-a-matrix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1594-maximum-non-negative-product-in-a-matrix/) | Medium |
+| [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1621-number-of-sets-of-k-non-overlapping-line-segments/) | Medium |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1653-minimum-deletions-to-make-string-balanced/) | Medium |
 | [1871-jump-game-vii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1871-jump-game-vii/) | Medium |
 | [1872-stone-game-viii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1872-stone-game-viii/) | Hard |
@@ -941,6 +943,7 @@ My LeetCode solutions in C++
 | [1510-stone-game-iv](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1510-stone-game-iv/) | Hard |
 | [1518-water-bottles](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1518-water-bottles/) | Easy |
 | [1563-stone-game-v](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1563-stone-game-v/) | Hard |
+| [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1621-number-of-sets-of-k-non-overlapping-line-segments/) | Medium |
 | [1622-fancy-sequence](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1622-fancy-sequence/) | Hard |
 | [1680-concatenation-of-consecutive-binary-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1680-concatenation-of-consecutive-binary-numbers/) | Medium |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1716-calculate-money-in-leetcode-bank/) | Easy |
@@ -1137,6 +1140,7 @@ My LeetCode solutions in C++
 | [1140-stone-game-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1140-stone-game-ii/) | Medium |
 | [1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
+| [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1621-number-of-sets-of-k-non-overlapping-line-segments/) | Medium |
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1674-minimum-moves-to-make-array-complementary/) | Medium |
 | [1732-find-the-highest-altitude](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1871-jump-game-vii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1871-jump-game-vii/) | Medium |
