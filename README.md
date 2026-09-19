@@ -681,6 +681,7 @@ My LeetCode solutions in C++
 | [0812-largest-triangle-area](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0812-largest-triangle-area/) | Easy |
 | [0836-rectangle-overlap](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0836-rectangle-overlap/) | Easy |
 | [1266-minimum-time-visiting-all-points](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1266-minimum-time-visiting-all-points/) | Easy |
+| [1401-circle-and-rectangle-overlapping](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
 | [3025-find-the-number-of-ways-to-place-people-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3025-find-the-number-of-ways-to-place-people-i/) | Medium |
 | [3027-find-the-number-of-ways-to-place-people-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3027-find-the-number-of-ways-to-place-people-ii/) | Hard |
 | [3047-find-the-largest-area-of-square-inside-two-rectangles](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3047-find-the-largest-area-of-square-inside-two-rectangles/) | Medium |
@@ -945,6 +946,7 @@ My LeetCode solutions in C++
 | [1323-maximum-69-number](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1323-maximum-69-number/) | Easy |
 | [1344-angle-between-hands-of-a-clock](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1344-angle-between-hands-of-a-clock/) | Medium |
 | [1390-four-divisors](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1390-four-divisors/) | Medium |
+| [1401-circle-and-rectangle-overlapping](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
 | [1406-stone-game-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1406-stone-game-iii/) | Hard |
 | [1510-stone-game-iv](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1510-stone-game-iv/) | Hard |
 | [1518-water-bottles](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1518-water-bottles/) | Easy |
