@@ -1276,6 +1276,7 @@ My LeetCode solutions in C++
 | [3433-count-mentions-per-user](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3433-count-mentions-per-user/) | Medium |
 | [3477-fruits-into-baskets-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 | [3494-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3494-find-the-minimum-amount-of-time-to-brew-potions/) | Medium |
+| [3498-reverse-degree-of-a-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 | [3510-minimum-pair-removal-to-sort-array-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3510-minimum-pair-removal-to-sort-array-ii/) | Hard |
 | [3612-process-string-with-special-operations-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3612-process-string-with-special-operations-i/) | Medium |
@@ -1475,6 +1476,7 @@ My LeetCode solutions in C++
 | [3348-smallest-divisible-digit-product-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3348-smallest-divisible-digit-product-ii/) | Hard |
 | [3474-lexicographically-smallest-generated-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3474-lexicographically-smallest-generated-string/) | Hard |
 | [3484-design-spreadsheet](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3484-design-spreadsheet/) | Medium |
+| [3498-reverse-degree-of-a-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3499-maximize-active-section-with-trade-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3499-maximize-active-section-with-trade-i/) | Medium |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
