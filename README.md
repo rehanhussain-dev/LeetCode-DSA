@@ -232,6 +232,7 @@ My LeetCode solutions in C++
 | [3510-minimum-pair-removal-to-sort-array-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3510-minimum-pair-removal-to-sort-array-ii/) | Hard |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3513-number-of-unique-xor-triplets-i/) | Medium |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3514-number-of-unique-xor-triplets-ii/) | Medium |
+| [3524-find-x-value-of-array-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3524-find-x-value-of-array-i/) | Medium |
 | [3531-count-covered-buildings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3531-count-covered-buildings/) | Medium |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3532-path-existence-queries-in-a-graph-i/) | Medium |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
@@ -611,6 +612,7 @@ My LeetCode solutions in C++
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3414-maximum-score-of-non-overlapping-intervals/) | Hard |
 | [3418-maximum-amount-of-money-robot-can-earn](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3418-maximum-amount-of-money-robot-can-earn/) | Medium |
 | [3459-length-of-longest-v-shaped-diagonal-segment](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3459-length-of-longest-v-shaped-diagonal-segment/) | Hard |
+| [3524-find-x-value-of-array-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3524-find-x-value-of-array-i/) | Medium |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
 | [3539-find-sum-of-array-product-of-magical-sequences](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3539-find-sum-of-array-product-of-magical-sequences/) | Hard |
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3559-number-of-ways-to-assign-edge-weights-ii/) | Hard |
@@ -991,6 +993,7 @@ My LeetCode solutions in C++
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3514-number-of-unique-xor-triplets-ii/) | Medium |
 | [3516-find-closest-person](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3516-find-closest-person/) | Easy |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3518-smallest-palindromic-rearrangement-ii/) | Hard |
+| [3524-find-x-value-of-array-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3524-find-x-value-of-array-i/) | Medium |
 | [3536-maximum-product-of-two-digits](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3536-maximum-product-of-two-digits/) | Easy |
 | [3539-find-sum-of-array-product-of-magical-sequences](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3539-find-sum-of-array-product-of-magical-sequences/) | Hard |
 | [3558-number-of-ways-to-assign-edge-weights-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3558-number-of-ways-to-assign-edge-weights-i/) | Medium |
