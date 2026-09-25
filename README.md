@@ -293,6 +293,7 @@ My LeetCode solutions in C++
 | [0401-binary-watch](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0401-binary-watch/) | Easy |
 | [0679-24-game](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0679-24-game/) | Hard |
 | [0756-pyramid-transition-matrix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0756-pyramid-transition-matrix/) | Medium |
+| [1096-brace-expansion-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/) | Medium |
 | [1980-find-unique-binary-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1980-find-unique-binary-string/) | Medium |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2044-count-number-of-maximum-bitwise-or-subsets/) | Medium |
@@ -427,6 +428,7 @@ My LeetCode solutions in C++
 | [0417-pacific-atlantic-water-flow](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
 | [0778-swim-in-rising-water](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0778-swim-in-rising-water/) | Hard |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0865-smallest-subtree-with-all-the-deepest-nodes/) | Medium |
+| [1096-brace-expansion-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1306-jump-game-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1306-jump-game-iii/) | Medium |
 | [1345-jump-game-iv](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1345-jump-game-iv/) | Hard |
@@ -791,6 +793,7 @@ My LeetCode solutions in C++
 | [0904-fruit-into-baskets](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0961-n-repeated-element-in-size-2n-array/) | Easy |
 | [0966-vowel-spellchecker](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0966-vowel-spellchecker/) | Medium |
+| [1096-brace-expansion-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1189-maximum-number-of-balloons](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1331-rank-transform-of-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1345-jump-game-iv](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1345-jump-game-iv/) | Hard |
@@ -1334,6 +1337,7 @@ My LeetCode solutions in C++
 | [0761-special-binary-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0761-special-binary-string/) | Hard |
 | [0869-reordered-power-of-2](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0869-reordered-power-of-2/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0976-largest-perimeter-triangle/) | Easy |
+| [1096-brace-expansion-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1200-minimum-absolute-difference](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1200-minimum-absolute-difference/) | Easy |
 | [1288-remove-covered-intervals](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1288-remove-covered-intervals/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1331-rank-transform-of-an-array/) | Easy |
@@ -1402,6 +1406,7 @@ My LeetCode solutions in C++
 | [0084-largest-rectangle-in-histogram](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0085-maximal-rectangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0085-maximal-rectangle/) | Hard |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
+| [1096-brace-expansion-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1504-count-submatrices-with-all-ones](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1504-count-submatrices-with-all-ones/) | Medium |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1653-minimum-deletions-to-make-string-balanced/) | Medium |
 | [1717-maximum-score-from-removing-substrings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1717-maximum-score-from-removing-substrings/) | Medium |
@@ -1434,6 +1439,7 @@ My LeetCode solutions in C++
 | [0960-delete-columns-to-make-sorted-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0960-delete-columns-to-make-sorted-iii/) | Hard |
 | [0966-vowel-spellchecker](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0966-vowel-spellchecker/) | Medium |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
+| [1096-brace-expansion-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1189-maximum-number-of-balloons](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1233-remove-sub-folders-from-the-filesystem](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1233-remove-sub-folders-from-the-filesystem/) | Medium |
 | [1320-minimum-distance-to-type-a-word-using-two-fingers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1320-minimum-distance-to-type-a-word-using-two-fingers/) | Hard |
