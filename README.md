@@ -139,6 +139,7 @@ My LeetCode solutions in C++
 | [2210-count-hills-and-valleys-in-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2210-count-hills-and-valleys-in-an-array/) | Easy |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2221-find-triangular-sum-of-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
+| [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
 | [2322-minimum-score-after-removals-on-a-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2322-minimum-score-after-removals-on-a-tree/) | Hard |
@@ -418,6 +419,7 @@ My LeetCode solutions in C++
 | [0022-generate-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0022-generate-parentheses/) | Medium |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -600,6 +602,7 @@ My LeetCode solutions in C++
 | [2054-two-best-non-overlapping-events](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2054-two-best-non-overlapping-events/) | Medium |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2110-number-of-smooth-descent-periods-of-a-stock/) | Medium |
 | [2163-minimum-difference-in-sums-after-removal-of-elements](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2163-minimum-difference-in-sums-after-removal-of-elements/) | Hard |
+| [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2327-number-of-people-aware-of-a-secret](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2327-number-of-people-aware-of-a-secret/) | Medium |
 | [2463-minimum-total-distance-traveled](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2463-minimum-total-distance-traveled/) | Hard |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
@@ -1061,6 +1064,7 @@ My LeetCode solutions in C++
 | [1970-last-day-where-you-can-still-cross](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1970-last-day-where-you-can-still-cross/) | Hard |
 | [1975-maximum-matrix-sum](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1975-maximum-matrix-sum/) | Medium |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2033-minimum-operations-to-make-a-uni-value-grid/) | Medium |
+| [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2573-find-the-string-with-lcp](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2573-find-the-string-with-lcp/) | Hard |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
 | [2906-construct-product-matrix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2906-construct-product-matrix/) | Medium |
