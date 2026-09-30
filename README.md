@@ -417,6 +417,7 @@ My LeetCode solutions in C++
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0022-generate-parentheses/) | Medium |
+| [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
@@ -1415,6 +1416,7 @@ My LeetCode solutions in C++
 | [0085-maximal-rectangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0085-maximal-rectangle/) | Hard |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1096-brace-expansion-ii/) | Hard |
+| [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [1504-count-submatrices-with-all-ones](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1504-count-submatrices-with-all-ones/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
@@ -1450,6 +1452,7 @@ My LeetCode solutions in C++
 | [0966-vowel-spellchecker](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0966-vowel-spellchecker/) | Medium |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1096-brace-expansion-ii/) | Hard |
+| [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1189-maximum-number-of-balloons](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [1233-remove-sub-folders-from-the-filesystem](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1233-remove-sub-folders-from-the-filesystem/) | Medium |
