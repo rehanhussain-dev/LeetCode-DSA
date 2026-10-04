@@ -418,6 +418,7 @@ My LeetCode solutions in C++
 | [0020-valid-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0022-generate-parentheses/) | Medium |
 | [0032-longest-valid-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0032-longest-valid-parentheses/) | Hard |
+| [0678-valid-parenthesis-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
@@ -572,6 +573,7 @@ My LeetCode solutions in C++
 | [0213-house-robber-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0213-house-robber-ii/) | Medium |
 | [0396-rotate-function](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0396-rotate-function/) | Medium |
 | [0486-predict-the-winner](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0486-predict-the-winner/) | Medium |
+| [0678-valid-parenthesis-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0712-minimum-ascii-delete-sum-for-two-strings/) | Medium |
 | [0788-rotated-digits](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0788-rotated-digits/) | Medium |
 | [0799-champagne-tower](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0799-champagne-tower/) | Medium |
@@ -734,6 +736,7 @@ My LeetCode solutions in C++
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0011-container-with-most-water/) | Medium |
 | [0611-valid-triangle-number](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0611-valid-triangle-number/) | Medium |
+| [0678-valid-parenthesis-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0955-delete-columns-to-make-sorted-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0955-delete-columns-to-make-sorted-ii/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
@@ -1417,6 +1420,7 @@ My LeetCode solutions in C++
 | [0042-trapping-rain-water](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0042-trapping-rain-water/) | Hard |
 | [0084-largest-rectangle-in-histogram](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0085-maximal-rectangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0085-maximal-rectangle/) | Hard |
+| [0678-valid-parenthesis-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
@@ -1444,6 +1448,7 @@ My LeetCode solutions in C++
 | [0165-compare-version-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0165-compare-version-numbers/) | Medium |
 | [0166-fraction-to-recurring-decimal](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0166-fraction-to-recurring-decimal/) | Medium |
 | [0657-robot-return-to-origin](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0657-robot-return-to-origin/) | Easy |
+| [0678-valid-parenthesis-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0696-count-binary-substrings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0696-count-binary-substrings/) | Easy |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0712-minimum-ascii-delete-sum-for-two-strings/) | Medium |
 | [0756-pyramid-transition-matrix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0756-pyramid-transition-matrix/) | Medium |
