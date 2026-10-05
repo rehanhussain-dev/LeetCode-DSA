@@ -419,6 +419,7 @@ My LeetCode solutions in C++
 | [0022-generate-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0022-generate-parentheses/) | Medium |
 | [0032-longest-valid-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0678-valid-parenthesis-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0678-valid-parenthesis-string/) | Medium |
+| [0856-score-of-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0856-score-of-parentheses/) | Medium |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
@@ -1421,6 +1422,7 @@ My LeetCode solutions in C++
 | [0084-largest-rectangle-in-histogram](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0085-maximal-rectangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0085-maximal-rectangle/) | Hard |
 | [0678-valid-parenthesis-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0678-valid-parenthesis-string/) | Medium |
+| [0856-score-of-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0856-score-of-parentheses/) | Medium |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
@@ -1454,6 +1456,7 @@ My LeetCode solutions in C++
 | [0756-pyramid-transition-matrix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0756-pyramid-transition-matrix/) | Medium |
 | [0761-special-binary-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0761-special-binary-string/) | Hard |
 | [0796-rotate-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0796-rotate-string/) | Easy |
+| [0856-score-of-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0856-score-of-parentheses/) | Medium |
 | [0940-distinct-subsequences-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0940-distinct-subsequences-ii/) | Hard |
 | [0944-delete-columns-to-make-sorted](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0944-delete-columns-to-make-sorted/) | Easy |
 | [0955-delete-columns-to-make-sorted-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0955-delete-columns-to-make-sorted-ii/) | Medium |
