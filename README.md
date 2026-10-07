@@ -292,6 +292,7 @@ My LeetCode solutions in C++
 | [0040-combination-sum-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0040-combination-sum-ii/) | Medium |
 | [0051-n-queens](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0051-n-queens/) | Hard |
 | [0078-subsets](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0078-subsets/) | Medium |
+| [0301-remove-invalid-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0401-binary-watch](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0401-binary-watch/) | Easy |
 | [0679-24-game](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0679-24-game/) | Hard |
 | [0756-pyramid-transition-matrix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0756-pyramid-transition-matrix/) | Medium |
@@ -434,6 +435,7 @@ My LeetCode solutions in C++
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0301-remove-invalid-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0407-trapping-rain-water-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0407-trapping-rain-water-ii/) | Hard |
 | [0417-pacific-atlantic-water-flow](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
 | [0778-swim-in-rising-water](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0778-swim-in-rising-water/) | Hard |
@@ -1452,6 +1454,7 @@ My LeetCode solutions in C++
 | [0115-distinct-subsequences](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0115-distinct-subsequences/) | Hard |
 | [0165-compare-version-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0165-compare-version-numbers/) | Medium |
 | [0166-fraction-to-recurring-decimal](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0166-fraction-to-recurring-decimal/) | Medium |
+| [0301-remove-invalid-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0657-robot-return-to-origin](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0657-robot-return-to-origin/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0696-count-binary-substrings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0696-count-binary-substrings/) | Easy |
