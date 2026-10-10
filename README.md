@@ -143,6 +143,7 @@ My LeetCode solutions in C++
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
 | [2322-minimum-score-after-removals-on-a-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2322-minimum-score-after-removals-on-a-tree/) | Hard |
+| [2333-minimum-sum-of-squared-difference](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2348-number-of-zero-filled-subarrays](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2348-number-of-zero-filled-subarrays/) | Medium |
 | [2353-design-a-food-rating-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2353-design-a-food-rating-system/) | Medium |
 | [2402-meeting-rooms-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2402-meeting-rooms-iii/) | Hard |
@@ -330,6 +331,7 @@ My LeetCode solutions in C++
 | [2054-two-best-non-overlapping-events](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2054-two-best-non-overlapping-events/) | Medium |
 | [2106-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2106-maximum-fruits-harvested-after-at-most-k-steps/) | Hard |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
+| [2333-minimum-sum-of-squared-difference](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2411-smallest-subarrays-with-maximum-bitwise-or](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2411-smallest-subarrays-with-maximum-bitwise-or/) | Medium |
 | [2540-minimum-common-value](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2540-minimum-common-value/) | Easy |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
@@ -770,6 +772,7 @@ My LeetCode solutions in C++
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2126-destroying-asteroids](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2126-destroying-asteroids/) | Medium |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
+| [2333-minimum-sum-of-squared-difference](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2410-maximum-matching-of-players-with-trainers/) | Medium |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2561-rearranging-fruits](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2561-rearranging-fruits/) | Hard |
@@ -899,6 +902,7 @@ My LeetCode solutions in C++
 | [1912-design-movie-rental-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1912-design-movie-rental-system/) | Hard |
 | [2054-two-best-non-overlapping-events](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2054-two-best-non-overlapping-events/) | Medium |
 | [2163-minimum-difference-in-sums-after-removal-of-elements](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2163-minimum-difference-in-sums-after-removal-of-elements/) | Hard |
+| [2333-minimum-sum-of-squared-difference](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2353-design-a-food-rating-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2353-design-a-food-rating-system/) | Medium |
 | [2402-meeting-rooms-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2402-meeting-rooms-iii/) | Hard |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
@@ -1383,6 +1387,7 @@ My LeetCode solutions in C++
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
+| [2333-minimum-sum-of-squared-difference](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2402-meeting-rooms-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2402-meeting-rooms-iii/) | Hard |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2410-maximum-matching-of-players-with-trainers/) | Medium |
 | [2463-minimum-total-distance-traveled](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2463-minimum-total-distance-traveled/) | Hard |
