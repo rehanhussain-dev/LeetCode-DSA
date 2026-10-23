@@ -266,6 +266,7 @@ My LeetCode solutions in C++
 | [3637-trionic-array-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3637-trionic-array-i/) | Easy |
 | [3640-trionic-array-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3640-trionic-array-ii/) | Hard |
 | [3643-flip-square-submatrix-vertically](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3643-flip-square-submatrix-vertically/) | Easy |
+| [3644-maximum-k-to-sort-a-permutation](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
 | [3651-minimum-cost-path-with-teleportations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3651-minimum-cost-path-with-teleportations/) | Hard |
 | [3652-best-time-to-buy-and-sell-stock-using-strategy](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3652-best-time-to-buy-and-sell-stock-using-strategy/) | Medium |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3653-xor-after-range-multiplication-queries-i/) | Medium |
@@ -425,6 +426,7 @@ My LeetCode solutions in C++
 | [3539-find-sum-of-array-product-of-magical-sequences](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3539-find-sum-of-array-product-of-magical-sequences/) | Hard |
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3559-number-of-ways-to-assign-edge-weights-ii/) | Hard |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
+| [3644-maximum-k-to-sort-a-permutation](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3702-longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
 ## Bitmask
 | Problem Name | Difficulty |
