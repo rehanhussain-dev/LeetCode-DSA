@@ -62,6 +62,7 @@ My LeetCode solutions in C++
 | [1140-stone-game-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1140-stone-game-ii/) | Medium |
 | [1200-minimum-absolute-difference](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1200-minimum-absolute-difference/) | Easy |
 | [1233-remove-sub-folders-from-the-filesystem](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1233-remove-sub-folders-from-the-filesystem/) | Medium |
+| [1254-number-of-closed-islands](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1260-shift-2d-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1260-shift-2d-grid/) | Easy |
 | [1266-minimum-time-visiting-all-points](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1266-minimum-time-visiting-all-points/) | Easy |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
@@ -464,6 +465,7 @@ My LeetCode solutions in C++
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0865-smallest-subtree-with-all-the-deepest-nodes/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
+| [1254-number-of-closed-islands](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1306-jump-game-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1306-jump-game-iii/) | Medium |
 | [1345-jump-game-iv](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1345-jump-game-iv/) | Hard |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1391-check-if-there-is-a-valid-path-in-a-grid/) | Medium |
@@ -529,6 +531,7 @@ My LeetCode solutions in C++
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1233-remove-sub-folders-from-the-filesystem](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1233-remove-sub-folders-from-the-filesystem/) | Medium |
+| [1254-number-of-closed-islands](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1306-jump-game-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1306-jump-game-iii/) | Medium |
 | [1339-maximum-product-of-splitted-binary-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1339-maximum-product-of-splitted-binary-tree/) | Medium |
 | [1382-balance-a-binary-search-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1382-balance-a-binary-search-tree/) | Medium |
@@ -1097,6 +1100,7 @@ My LeetCode solutions in C++
 | [0778-swim-in-rising-water](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0778-swim-in-rising-water/) | Hard |
 | [0835-image-overlap](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0835-image-overlap/) | Medium |
 | [0840-magic-squares-in-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0840-magic-squares-in-grid/) | Medium |
+| [1254-number-of-closed-islands](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1260-shift-2d-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1260-shift-2d-grid/) | Easy |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
 | [1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold/) | Medium |
@@ -1678,6 +1682,7 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0778-swim-in-rising-water](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0778-swim-in-rising-water/) | Hard |
+| [1254-number-of-closed-islands](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1391-check-if-there-is-a-valid-path-in-a-grid/) | Medium |
 | [1559-detect-cycles-in-2d-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1559-detect-cycles-in-2d-grid/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
