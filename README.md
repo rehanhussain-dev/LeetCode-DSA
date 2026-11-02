@@ -37,6 +37,7 @@ My LeetCode solutions in C++
 | [0407-trapping-rain-water-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0407-trapping-rain-water-ii/) | Hard |
 | [0417-pacific-atlantic-water-flow](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0486-predict-the-winner](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0486-predict-the-winner/) | Medium |
 | [0498-diagonal-traverse](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0498-diagonal-traverse/) | Medium |
 | [0611-valid-triangle-number](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0611-valid-triangle-number/) | Medium |
@@ -1012,6 +1013,7 @@ My LeetCode solutions in C++
 | [0342-power-of-four](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0342-power-of-four/) | Easy |
 | [0396-rotate-function](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0396-rotate-function/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0486-predict-the-winner](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0486-predict-the-winner/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0679-24-game](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0679-24-game/) | Hard |
@@ -1422,6 +1424,7 @@ My LeetCode solutions in C++
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0611-valid-triangle-number](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0611-valid-triangle-number/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0761-special-binary-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0761-special-binary-string/) | Hard |
