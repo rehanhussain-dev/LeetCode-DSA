@@ -240,6 +240,7 @@ My LeetCode solutions in C++
 | [3494-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3494-find-the-minimum-amount-of-time-to-brew-potions/) | Medium |
 | [3495-minimum-operations-to-make-array-elements-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3495-minimum-operations-to-make-array-elements-zero/) | Hard |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
+| [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 | [3508-implement-router](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3508-implement-router/) | Medium |
 | [3510-minimum-pair-removal-to-sort-array-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3510-minimum-pair-removal-to-sort-array-ii/) | Hard |
@@ -675,6 +676,7 @@ My LeetCode solutions in C++
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3414-maximum-score-of-non-overlapping-intervals/) | Hard |
 | [3418-maximum-amount-of-money-robot-can-earn](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3418-maximum-amount-of-money-robot-can-earn/) | Medium |
 | [3459-length-of-longest-v-shaped-diagonal-segment](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3459-length-of-longest-v-shaped-diagonal-segment/) | Hard |
+| [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3524-find-x-value-of-array-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3524-find-x-value-of-array-i/) | Medium |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
 | [3539-find-sum-of-array-product-of-magical-sequences](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3539-find-sum-of-array-product-of-magical-sequences/) | Hard |
@@ -917,6 +919,7 @@ My LeetCode solutions in C++
 | [3484-design-spreadsheet](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3484-design-spreadsheet/) | Medium |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3487-maximum-unique-subarray-sum-after-deletion/) | Easy |
 | [3488-closest-equal-element-queries](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3488-closest-equal-element-queries/) | Medium |
+| [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 | [3508-implement-router](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3508-implement-router/) | Medium |
 | [3510-minimum-pair-removal-to-sort-array-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3510-minimum-pair-removal-to-sort-array-ii/) | Hard |
@@ -962,6 +965,7 @@ My LeetCode solutions in C++
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3296-minimum-number-of-seconds-to-make-mountain-height-zero/) | Medium |
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3318-find-x-sum-of-all-k-long-subarrays-i/) | Easy |
 | [3408-design-task-manager](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3408-design-task-manager/) | Medium |
+| [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 | [3510-minimum-pair-removal-to-sort-array-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3510-minimum-pair-removal-to-sort-array-ii/) | Hard |
 | [3620-network-recovery-pathways](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3620-network-recovery-pathways/) | Hard |
@@ -1078,6 +1082,7 @@ My LeetCode solutions in C++
 | [3433-count-mentions-per-user](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3433-count-mentions-per-user/) | Medium |
 | [3464-maximize-the-distance-between-points-on-a-square](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3464-maximize-the-distance-between-points-on-a-square/) | Hard |
 | [3495-minimum-operations-to-make-array-elements-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3495-minimum-operations-to-make-array-elements-zero/) | Hard |
+| [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3513-number-of-unique-xor-triplets-i/) | Medium |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3514-number-of-unique-xor-triplets-ii/) | Medium |
 | [3516-find-closest-person](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3516-find-closest-person/) | Easy |
@@ -1417,6 +1422,7 @@ My LeetCode solutions in C++
 | [3013-divide-an-array-into-subarrays-with-minimum-cost-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3013-divide-an-array-into-subarrays-with-minimum-cost-ii/) | Hard |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3318-find-x-sum-of-all-k-long-subarrays-i/) | Easy |
+| [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3634-minimum-removals-to-balance-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3634-minimum-removals-to-balance-array/) | Medium |
 | [3652-best-time-to-buy-and-sell-stock-using-strategy](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3652-best-time-to-buy-and-sell-stock-using-strategy/) | Medium |
 ## Sort
