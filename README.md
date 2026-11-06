@@ -168,6 +168,7 @@ My LeetCode solutions in C++
 | [2598-smallest-missing-non-negative-integer-after-operations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2598-smallest-missing-non-negative-integer-after-operations/) | Medium |
 | [2615-sum-of-distances](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2615-sum-of-distances/) | Medium |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
+| [2747-count-zero-request-servers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2747-count-zero-request-servers/) | Medium |
 | [2751-robot-collisions](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2751-robot-collisions/) | Hard |
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2770-maximum-number-of-jumps-to-reach-the-last-index/) | Medium |
 | [2778-sum-of-squares-of-special-elements](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
@@ -895,6 +896,7 @@ My LeetCode solutions in C++
 | [2598-smallest-missing-non-negative-integer-after-operations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2598-smallest-missing-non-negative-integer-after-operations/) | Medium |
 | [2615-sum-of-distances](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2615-sum-of-distances/) | Medium |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
+| [2747-count-zero-request-servers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2747-count-zero-request-servers/) | Medium |
 | [2784-check-if-array-is-good](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2784-check-if-array-is-good/) | Easy |
 | [2840-check-if-strings-can-be-made-equal-with-operations-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2840-check-if-strings-can-be-made-equal-with-operations-ii/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
@@ -1419,6 +1421,7 @@ My LeetCode solutions in C++
 | [2106-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2106-maximum-fruits-harvested-after-at-most-k-steps/) | Hard |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2110-number-of-smooth-descent-periods-of-a-stock/) | Medium |
 | [2411-smallest-subarrays-with-maximum-bitwise-or](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2411-smallest-subarrays-with-maximum-bitwise-or/) | Medium |
+| [2747-count-zero-request-servers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2747-count-zero-request-servers/) | Medium |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2904-shortest-and-lexicographically-smallest-beautiful-string/) | Medium |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
 | [3013-divide-an-array-into-subarrays-with-minimum-cost-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3013-divide-an-array-into-subarrays-with-minimum-cost-ii/) | Hard |
@@ -1470,6 +1473,7 @@ My LeetCode solutions in C++
 | [2402-meeting-rooms-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2402-meeting-rooms-iii/) | Hard |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2410-maximum-matching-of-players-with-trainers/) | Medium |
 | [2463-minimum-total-distance-traveled](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2463-minimum-total-distance-traveled/) | Hard |
+| [2747-count-zero-request-servers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2747-count-zero-request-servers/) | Medium |
 | [2751-robot-collisions](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2751-robot-collisions/) | Hard |
 | [2784-check-if-array-is-good](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2784-check-if-array-is-good/) | Easy |
 | [2785-sort-vowels-in-a-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2785-sort-vowels-in-a-string/) | Medium |
