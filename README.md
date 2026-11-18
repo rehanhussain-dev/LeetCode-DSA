@@ -1649,6 +1649,7 @@ My LeetCode solutions in C++
 | [2840-check-if-strings-can-be-made-equal-with-operations-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2840-check-if-strings-can-be-made-equal-with-operations-ii/) | Medium |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2904-shortest-and-lexicographically-smallest-beautiful-string/) | Medium |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
+| [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2976-minimum-cost-to-convert-string-i/) | Medium |
 | [2977-minimum-cost-to-convert-string-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2977-minimum-cost-to-convert-string-ii/) | Hard |
 | [3003-maximize-the-number-of-partitions-after-operations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3003-maximize-the-number-of-partitions-after-operations/) | Hard |
