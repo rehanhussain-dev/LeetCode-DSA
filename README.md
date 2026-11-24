@@ -233,6 +233,7 @@ My LeetCode solutions in C++
 | [3363-find-the-maximum-number-of-fruits-collected](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3363-find-the-maximum-number-of-fruits-collected/) | Hard |
 | [3364-minimum-positive-sum-subarray](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3379-transformed-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3379-transformed-array/) | Easy |
+| [3411-maximum-subarray-with-equal-products](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3414-maximum-score-of-non-overlapping-intervals/) | Hard |
 | [3418-maximum-amount-of-money-robot-can-earn](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3418-maximum-amount-of-money-robot-can-earn/) | Medium |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
@@ -740,6 +741,7 @@ My LeetCode solutions in C++
 | [3027-find-the-number-of-ways-to-place-people-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3027-find-the-number-of-ways-to-place-people-ii/) | Hard |
 | [3197-find-the-minimum-area-to-cover-all-ones-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3197-find-the-minimum-area-to-cover-all-ones-ii/) | Hard |
 | [3345-smallest-divisible-digit-product-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
+| [3411-maximum-subarray-with-equal-products](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3480-maximize-subarrays-after-removing-one-conflicting-pair](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3480-maximize-subarrays-after-removing-one-conflicting-pair/) | Hard |
 | [3483-unique-3-digit-even-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 | [3499-maximize-active-section-with-trade-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3499-maximize-active-section-with-trade-i/) | Medium |
@@ -1115,6 +1117,7 @@ My LeetCode solutions in C++
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3336-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
 | [3345-smallest-divisible-digit-product-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3348-smallest-divisible-digit-product-ii/) | Hard |
+| [3411-maximum-subarray-with-equal-products](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3433-count-mentions-per-user](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3433-count-mentions-per-user/) | Medium |
 | [3464-maximize-the-distance-between-points-on-a-square](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3464-maximize-the-distance-between-points-on-a-square/) | Hard |
 | [3495-minimum-operations-to-make-array-elements-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3495-minimum-operations-to-make-array-elements-zero/) | Hard |
@@ -1266,6 +1269,7 @@ My LeetCode solutions in C++
 | [3312-sorted-gcd-pair-queries](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3336-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3348-smallest-divisible-digit-product-ii/) | Hard |
+| [3411-maximum-subarray-with-equal-products](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3629-minimum-jumps-to-reach-end-via-prime-teleportation/) | Medium |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
@@ -1475,6 +1479,7 @@ My LeetCode solutions in C++
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3318-find-x-sum-of-all-k-long-subarrays-i/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
+| [3411-maximum-subarray-with-equal-products](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3634-minimum-removals-to-balance-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3634-minimum-removals-to-balance-array/) | Medium |
