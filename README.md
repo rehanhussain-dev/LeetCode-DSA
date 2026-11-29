@@ -796,6 +796,7 @@ My LeetCode solutions in C++
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2092-find-all-people-with-secret](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2092-find-all-people-with-secret/) | Hard |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2685-count-the-number-of-complete-components/) | Medium |
@@ -1801,6 +1802,7 @@ My LeetCode solutions in C++
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1722-minimize-hamming-distance-after-swap-operations/) | Medium |
 | [1970-last-day-where-you-can-still-cross](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1970-last-day-where-you-can-still-cross/) | Hard |
+| [2076-process-restricted-friend-requests](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2092-find-all-people-with-secret](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2092-find-all-people-with-secret/) | Hard |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [2573-find-the-string-with-lcp](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2573-find-the-string-with-lcp/) | Hard |
