@@ -80,6 +80,7 @@ My LeetCode solutions in C++
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
+| [1357-apply-discount-every-n-orders](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1386-cinema-seat-allocation](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [1390-four-divisors](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1390-four-divisors/) | Medium |
@@ -593,6 +594,7 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+| [1357-apply-discount-every-n-orders](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1622-fancy-sequence](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1622-fancy-sequence/) | Hard |
 | [1912-design-movie-rental-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1912-design-movie-rental-system/) | Hard |
 | [2069-walking-robot-simulation-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2069-walking-robot-simulation-ii/) | Medium |
@@ -904,6 +906,7 @@ My LeetCode solutions in C++
 | [1189-maximum-number-of-balloons](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1331-rank-transform-of-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1345-jump-game-iv](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1345-jump-game-iv/) | Hard |
+| [1357-apply-discount-every-n-orders](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1386-cinema-seat-allocation](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1461-check-if-a-string-contains-all-binary-codes-of-size-k/) | Medium |
