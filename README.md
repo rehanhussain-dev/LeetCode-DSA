@@ -63,6 +63,7 @@ My LeetCode solutions in C++
 | [1039-minimum-score-triangulation-of-polygon](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1039-minimum-score-triangulation-of-polygon/) | Medium |
 | [1140-stone-game-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1140-stone-game-ii/) | Medium |
 | [1200-minimum-absolute-difference](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1200-minimum-absolute-difference/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1233-remove-sub-folders-from-the-filesystem](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1233-remove-sub-folders-from-the-filesystem/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1260-shift-2d-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1260-shift-2d-grid/) | Easy |
@@ -495,6 +496,7 @@ My LeetCode solutions in C++
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0865-smallest-subtree-with-all-the-deepest-nodes/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1306-jump-game-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1306-jump-game-iii/) | Medium |
@@ -568,6 +570,7 @@ My LeetCode solutions in C++
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0865-smallest-subtree-with-all-the-deepest-nodes/) | Medium |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1233-remove-sub-folders-from-the-filesystem](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1233-remove-sub-folders-from-the-filesystem/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1267-count-servers-that-communicate/) | Medium |
@@ -908,6 +911,7 @@ My LeetCode solutions in C++
 | [0966-vowel-spellchecker](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0966-vowel-spellchecker/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1189-maximum-number-of-balloons](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1189-maximum-number-of-balloons/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1345-jump-game-iv](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1345-jump-game-iv/) | Hard |
 | [1357-apply-discount-every-n-orders](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1357-apply-discount-every-n-orders/) | Medium |
@@ -1518,6 +1522,7 @@ My LeetCode solutions in C++
 | [0976-largest-perimeter-triangle](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1096-brace-expansion-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1200-minimum-absolute-difference](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1200-minimum-absolute-difference/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1288-remove-covered-intervals](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1288-remove-covered-intervals/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1340-jump-game-v](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1340-jump-game-v/) | Hard |
@@ -1648,6 +1653,7 @@ My LeetCode solutions in C++
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1189-maximum-number-of-balloons](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1233-remove-sub-folders-from-the-filesystem](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1233-remove-sub-folders-from-the-filesystem/) | Medium |
 | [1320-minimum-distance-to-type-a-word-using-two-fingers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1320-minimum-distance-to-type-a-word-using-two-fingers/) | Hard |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
@@ -1811,6 +1817,7 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0778-swim-in-rising-water](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0778-swim-in-rising-water/) | Hard |
+| [1202-smallest-string-with-swaps](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1391-check-if-there-is-a-valid-path-in-a-grid/) | Medium |
