@@ -1475,6 +1475,7 @@ My LeetCode solutions in C++
 | [3498-reverse-degree-of-a-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 | [3510-minimum-pair-removal-to-sort-array-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3510-minimum-pair-removal-to-sort-array-ii/) | Hard |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3612-process-string-with-special-operations-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3612-process-string-with-special-operations-i/) | Medium |
 | [3614-process-string-with-special-operations-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3614-process-string-with-special-operations-ii/) | Hard |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3653-xor-after-range-multiplication-queries-i/) | Medium |
@@ -1621,6 +1622,7 @@ My LeetCode solutions in C++
 | [2197-replace-non-coprime-numbers-in-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2197-replace-non-coprime-numbers-in-array/) | Hard |
 | [2751-robot-collisions](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2751-robot-collisions/) | Hard |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1727,6 +1729,7 @@ My LeetCode solutions in C++
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3518-smallest-palindromic-rearrangement-ii/) | Hard |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3606-coupon-code-validator](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3606-coupon-code-validator/) | Easy |
 | [3612-process-string-with-special-operations-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3612-process-string-with-special-operations-i/) | Medium |
 | [3614-process-string-with-special-operations-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3614-process-string-with-special-operations-ii/) | Hard |
