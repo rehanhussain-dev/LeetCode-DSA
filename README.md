@@ -141,6 +141,7 @@ My LeetCode solutions in C++
 | [2078-two-furthest-houses-with-different-colors](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2078-two-furthest-houses-with-different-colors/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
+| [2097-valid-arrangement-of-pairs](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2106-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2106-maximum-fruits-harvested-after-at-most-k-steps/) | Hard |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2110-number-of-smooth-descent-periods-of-a-stock/) | Medium |
 | [2126-destroying-asteroids](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2126-destroying-asteroids/) | Medium |
@@ -586,6 +587,7 @@ My LeetCode solutions in C++
 | [1948-delete-duplicate-folders-in-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1948-delete-duplicate-folders-in-system/) | Hard |
 | [1970-last-day-where-you-can-still-cross](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1970-last-day-where-you-can-still-cross/) | Hard |
 | [2092-find-all-people-with-secret](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2092-find-all-people-with-secret/) | Hard |
+| [2097-valid-arrangement-of-pairs](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [2322-minimum-score-after-removals-on-a-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2322-minimum-score-after-removals-on-a-tree/) | Hard |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
@@ -771,6 +773,14 @@ My LeetCode solutions in C++
 | [1979-find-greatest-common-divisor-of-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [3312-sorted-gcd-pair-queries](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3336-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
+## Eulerian Circuit
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Eulerian Path
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 ## Fermat's Little Theorem
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -810,6 +820,7 @@ My LeetCode solutions in C++
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [2076-process-restricted-friend-requests](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2092-find-all-people-with-secret](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2092-find-all-people-with-secret/) | Hard |
+| [2097-valid-arrangement-of-pairs](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2685-count-the-number-of-complete-components/) | Medium |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2976-minimum-cost-to-convert-string-i/) | Medium |
@@ -1429,6 +1440,10 @@ My LeetCode solutions in C++
 | [3737-count-subarrays-with-majority-element-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3739-count-subarrays-with-majority-element-ii/) | Hard |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
+## Semi-Eulerian Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 ## Shortest Path
 | Problem Name | Difficulty |
 | ------- | ------- |
