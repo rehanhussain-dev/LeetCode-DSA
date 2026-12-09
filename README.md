@@ -157,6 +157,7 @@ My LeetCode solutions in C++
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2322-minimum-score-after-removals-on-a-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2322-minimum-score-after-removals-on-a-tree/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2348-number-of-zero-filled-subarrays](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2348-number-of-zero-filled-subarrays/) | Medium |
@@ -950,6 +951,7 @@ My LeetCode solutions in C++
 | [1980-find-unique-binary-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1980-find-unique-binary-string/) | Medium |
 | [2196-create-binary-tree-from-descriptions](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
+| [2301-match-substring-after-replacement](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2353-design-a-food-rating-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2353-design-a-food-rating-system/) | Medium |
 | [2402-meeting-rooms-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2402-meeting-rooms-iii/) | Hard |
 | [2540-minimum-common-value](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2540-minimum-common-value/) | Easy |
@@ -1711,6 +1713,7 @@ My LeetCode solutions in C++
 | [2243-calculate-digit-sum-of-a-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2264-largest-3-same-digit-number-in-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2264-largest-3-same-digit-number-in-string/) | Easy |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
+| [2301-match-substring-after-replacement](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2353-design-a-food-rating-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2353-design-a-food-rating-system/) | Medium |
 | [2409-count-days-spent-together](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2409-count-days-spent-together/) | Easy |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2452-words-within-two-edits-of-dictionary/) | Medium |
@@ -1767,6 +1770,7 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0796-rotate-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0796-rotate-string/) | Easy |
+| [2301-match-substring-after-replacement](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3474-lexicographically-smallest-generated-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3474-lexicographically-smallest-generated-string/) | Hard |
 ## Sweep Line
 | Problem Name | Difficulty |
