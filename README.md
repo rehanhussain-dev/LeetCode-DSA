@@ -156,6 +156,7 @@ My LeetCode solutions in C++
 | [2256-minimum-average-difference](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2256-minimum-average-difference/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2322-minimum-score-after-removals-on-a-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2322-minimum-score-after-removals-on-a-tree/) | Hard |
@@ -951,6 +952,7 @@ My LeetCode solutions in C++
 | [1980-find-unique-binary-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1980-find-unique-binary-string/) | Medium |
 | [2196-create-binary-tree-from-descriptions](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2353-design-a-food-rating-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2353-design-a-food-rating-system/) | Medium |
 | [2402-meeting-rooms-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2402-meeting-rooms-iii/) | Hard |
@@ -1482,6 +1484,7 @@ My LeetCode solutions in C++
 | [2161-partition-array-according-to-given-pivot](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2221-find-triangular-sum-of-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2327-number-of-people-aware-of-a-secret](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2327-number-of-people-aware-of-a-secret/) | Medium |
 | [2402-meeting-rooms-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2402-meeting-rooms-iii/) | Hard |
 | [2553-separate-the-digits-in-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
