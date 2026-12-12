@@ -308,6 +308,7 @@ My LeetCode solutions in C++
 | [3721-longest-balanced-subarray-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3721-longest-balanced-subarray-ii/) | Hard |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3731-find-missing-elements](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3731-find-missing-elements/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3739-count-subarrays-with-majority-element-ii/) | Hard |
@@ -905,6 +906,7 @@ My LeetCode solutions in C++
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Hash Function
@@ -1182,6 +1184,7 @@ My LeetCode solutions in C++
 | [3658-gcd-of-odd-and-even-sums](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
 | [3700-number-of-zigzag-arrays-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3700-number-of-zigzag-arrays-ii/) | Hard |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3751-total-waviness-of-numbers-in-range-i/) | Medium |
 | [3753-total-waviness-of-numbers-in-range-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3753-total-waviness-of-numbers-in-range-ii/) | Hard |
@@ -1614,6 +1617,7 @@ My LeetCode solutions in C++
 | [3661-maximum-walls-destroyed-by-robots](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3661-maximum-walls-destroyed-by-robots/) | Hard |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3731-find-missing-elements](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3731-find-missing-elements/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3886-sum-of-sortable-integers/) | Hard |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
