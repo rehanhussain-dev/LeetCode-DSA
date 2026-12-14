@@ -139,6 +139,7 @@ My LeetCode solutions in C++
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2044-count-number-of-maximum-bitwise-or-subsets/) | Medium |
 | [2054-two-best-non-overlapping-events](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2054-two-best-non-overlapping-events/) | Medium |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2078-two-furthest-houses-with-different-colors/) | Easy |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
@@ -696,6 +697,7 @@ My LeetCode solutions in C++
 | [1900-the-earliest-and-latest-rounds-where-players-compete](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1900-the-earliest-and-latest-rounds-where-players-compete/) | Hard |
 | [2054-two-best-non-overlapping-events](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2054-two-best-non-overlapping-events/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2110-number-of-smooth-descent-periods-of-a-stock/) | Medium |
 | [2163-minimum-difference-in-sums-after-removal-of-elements](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2163-minimum-difference-in-sums-after-removal-of-elements/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
@@ -1235,6 +1237,7 @@ My LeetCode solutions in C++
 | [1970-last-day-where-you-can-still-cross](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1970-last-day-where-you-can-still-cross/) | Hard |
 | [1975-maximum-matrix-sum](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1975-maximum-matrix-sum/) | Medium |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2033-minimum-operations-to-make-a-uni-value-grid/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2573-find-the-string-with-lcp](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2573-find-the-string-with-lcp/) | Hard |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
