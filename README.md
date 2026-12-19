@@ -128,6 +128,7 @@ My LeetCode solutions in C++
 | [1912-design-movie-rental-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1912-design-movie-rental-system/) | Hard |
 | [1914-cyclically-rotating-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1914-cyclically-rotating-a-grid/) | Medium |
 | [1948-delete-duplicate-folders-in-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1948-delete-duplicate-folders-in-system/) | Hard |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [1970-last-day-where-you-can-still-cross](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1970-last-day-where-you-can-still-cross/) | Hard |
 | [1975-maximum-matrix-sum](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1975-maximum-matrix-sum/) | Medium |
@@ -1726,6 +1727,7 @@ My LeetCode solutions in C++
 | [1935-maximum-number-of-words-you-can-type](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1935-maximum-number-of-words-you-can-type/) | Easy |
 | [1948-delete-duplicate-folders-in-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1948-delete-duplicate-folders-in-system/) | Hard |
 | [1957-delete-characters-to-make-fancy-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1957-delete-characters-to-make-fancy-string/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [1980-find-unique-binary-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1980-find-unique-binary-string/) | Medium |
 | [2075-decode-the-slanted-ciphertext](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2075-decode-the-slanted-ciphertext/) | Medium |
@@ -1851,6 +1853,7 @@ My LeetCode solutions in C++
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1855-maximum-distance-between-a-pair-of-values/) | Medium |
 | [1861-rotating-the-box](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1861-rotating-the-box/) | Medium |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2110-number-of-smooth-descent-periods-of-a-stock/) | Medium |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
