@@ -704,6 +704,7 @@ My LeetCode solutions in C++
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1888-minimum-number-of-flips-to-make-the-binary-string-alternating/) | Medium |
 | [1900-the-earliest-and-latest-rounds-where-players-compete](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1900-the-earliest-and-latest-rounds-where-players-compete/) | Hard |
 | [2054-two-best-non-overlapping-events](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2054-two-best-non-overlapping-events/) | Medium |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2110-number-of-smooth-descent-periods-of-a-stock/) | Medium |
@@ -1733,6 +1734,7 @@ My LeetCode solutions in C++
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [1980-find-unique-binary-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1980-find-unique-binary-string/) | Medium |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2075-decode-the-slanted-ciphertext](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2075-decode-the-slanted-ciphertext/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
