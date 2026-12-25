@@ -440,6 +440,7 @@ My LeetCode solutions in C++
 | [0231-power-of-two](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0231-power-of-two/) | Easy |
 | [0342-power-of-four](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0342-power-of-four/) | Easy |
 | [0401-binary-watch](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0401-binary-watch/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0693-binary-number-with-alternating-bits](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0693-binary-number-with-alternating-bits/) | Easy |
 | [0756-pyramid-transition-matrix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0756-pyramid-transition-matrix/) | Medium |
 | [0898-bitwise-ors-of-subarrays](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0898-bitwise-ors-of-subarrays/) | Medium |
@@ -505,6 +506,7 @@ My LeetCode solutions in C++
 | [0301-remove-invalid-parentheses](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0407-trapping-rain-water-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0407-trapping-rain-water-ii/) | Hard |
 | [0417-pacific-atlantic-water-flow](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0778-swim-in-rising-water](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0778-swim-in-rising-water/) | Hard |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0865-smallest-subtree-with-all-the-deepest-nodes/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1096-brace-expansion-ii/) | Hard |
@@ -582,6 +584,7 @@ My LeetCode solutions in C++
 | ------- | ------- |
 | [0110-balanced-binary-tree](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0417-pacific-atlantic-water-flow](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0778-swim-in-rising-water](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0778-swim-in-rising-water/) | Hard |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0865-smallest-subtree-with-all-the-deepest-nodes/) | Medium |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
@@ -1123,6 +1126,7 @@ My LeetCode solutions in C++
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0486-predict-the-winner](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0486-predict-the-winner/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0679-24-game](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0679-24-game/) | Hard |
 | [0788-rotated-digits](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0788-rotated-digits/) | Medium |
 | [0808-soup-servings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/0808-soup-servings/) | Medium |
