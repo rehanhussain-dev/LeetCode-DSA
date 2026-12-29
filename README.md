@@ -273,6 +273,7 @@ My LeetCode solutions in C++
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3514-number-of-unique-xor-triplets-ii/) | Medium |
 | [3524-find-x-value-of-array-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3524-find-x-value-of-array-i/) | Medium |
 | [3525-find-x-value-of-array-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3525-find-x-value-of-array-ii/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3531-count-covered-buildings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3531-count-covered-buildings/) | Medium |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3532-path-existence-queries-in-a-graph-i/) | Medium |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
@@ -467,6 +468,7 @@ My LeetCode solutions in C++
 | [3495-minimum-operations-to-make-array-elements-zero](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3495-minimum-operations-to-make-array-elements-zero/) | Hard |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3513-number-of-unique-xor-triplets-i/) | Medium |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3514-number-of-unique-xor-triplets-ii/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
 | [3539-find-sum-of-array-product-of-magical-sequences](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3539-find-sum-of-array-product-of-magical-sequences/) | Hard |
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3559-number-of-ways-to-assign-edge-weights-ii/) | Hard |
@@ -479,6 +481,7 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3003-maximize-the-number-of-partitions-after-operations](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3003-maximize-the-number-of-partitions-after-operations/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3539-find-sum-of-array-product-of-magical-sequences](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3539-find-sum-of-array-product-of-magical-sequences/) | Hard |
 ## Bracket Sequences
 | Problem Name | Difficulty |
@@ -744,6 +747,7 @@ My LeetCode solutions in C++
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3524-find-x-value-of-array-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3524-find-x-value-of-array-i/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
 | [3539-find-sum-of-array-product-of-magical-sequences](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3539-find-sum-of-array-product-of-magical-sequences/) | Hard |
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3559-number-of-ways-to-assign-edge-weights-ii/) | Hard |
@@ -854,6 +858,7 @@ My LeetCode solutions in C++
 | [2977-minimum-cost-to-convert-string-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2977-minimum-cost-to-convert-string-ii/) | Hard |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3286-find-a-safe-walk-through-a-grid/) | Medium |
 | [3310-remove-methods-from-project](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3310-remove-methods-from-project/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3532-path-existence-queries-in-a-graph-i/) | Medium |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
 | [3600-maximize-spanning-tree-stability-with-upgrades](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3600-maximize-spanning-tree-stability-with-upgrades/) | Hard |
@@ -1833,6 +1838,7 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3620-network-recovery-pathways](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3620-network-recovery-pathways/) | Hard |
 ## Tree
 | Problem Name | Difficulty |
