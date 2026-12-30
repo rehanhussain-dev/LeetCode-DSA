@@ -139,6 +139,7 @@ My LeetCode solutions in C++
 | [2029-stone-game-ix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2029-stone-game-ix/) | Medium |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2033-minimum-operations-to-make-a-uni-value-grid/) | Medium |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2044-count-number-of-maximum-bitwise-or-subsets/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2054-two-best-non-overlapping-events](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2054-two-best-non-overlapping-events/) | Medium |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2078-two-furthest-houses-with-different-colors/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
@@ -556,6 +557,7 @@ My LeetCode solutions in C++
 | [1267-count-servers-that-communicate](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
 | [2029-stone-game-ix](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2029-stone-game-ix/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2833-furthest-point-from-origin](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2833-furthest-point-from-origin/) | Easy |
 | [3005-count-elements-with-maximum-frequency](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
@@ -980,6 +982,7 @@ My LeetCode solutions in C++
 | [1935-maximum-number-of-words-you-can-type](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1935-maximum-number-of-words-you-can-type/) | Easy |
 | [1948-delete-duplicate-folders-in-system](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1948-delete-duplicate-folders-in-system/) | Hard |
 | [1980-find-unique-binary-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1980-find-unique-binary-string/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2196-create-binary-tree-from-descriptions](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
 | [2262-total-appeal-of-a-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
@@ -1759,6 +1762,7 @@ My LeetCode solutions in C++
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [1980-find-unique-binary-string](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1980-find-unique-binary-string/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2075-decode-the-slanted-ciphertext](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2075-decode-the-slanted-ciphertext/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
