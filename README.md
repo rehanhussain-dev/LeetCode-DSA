@@ -851,6 +851,7 @@ My LeetCode solutions in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+| [1791-find-center-of-star-graph](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [2076-process-restricted-friend-requests](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2092-find-all-people-with-secret](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2092-find-all-people-with-secret/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/rehanhussain-dev/LeetCode-DSA/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
